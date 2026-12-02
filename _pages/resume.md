@@ -585,7 +585,7 @@ comments: false
           <li>
             <strong>The Effects of Personalisation in Exergames: A Systematic Review</strong><br>
             Dominik Lange-Nawka, Elliott Wen, <strong>Eunhye Choi</strong>, Jinah Park, Burkhard C. Wünsche<br>
-            User Modeling and User-Adapted Interaction (IF 4.5) · <span class="lang-en">Accepted</span><span class="lang-ko">게재 승인</span>
+            User Modeling and User-Adapted Interaction (IF 4.5) · <span class="lang-en">In Press</span><span class="lang-ko">게재 승인 및 출판 예정</span>
           </li>
         </ol>
       </div>
