@@ -24,6 +24,7 @@ stack: ["3D Gaussian Splatting", "ViewCrafter (video diffusion)", "DUSt3R", "Dep
 resultEn: "Better PSNR, SSIM, and LPIPS than GuidedVD (CVPR 2025) on Garden, Bicycle, and Truck"
 resultKo: "Garden·Bicycle·Truck에서 GuidedVD(CVPR 2025) 대비 PSNR·SSIM·LPIPS 모두 개선"
 contribution: 100
+hidden: true
 ---
 
 **Project Period:** 2026.03 – 2026.08 (6 months)<br>**참여 기간:** 2026.03 – 2026.08 (6개월)

@@ -22,6 +22,7 @@ const projects = defineCollection({
     resultEn: z.string().optional(),
     resultKo: z.string().optional(),
     contribution: z.number().min(0).max(100).optional(),
+    hidden: z.boolean().default(false),
   }),
 });
 

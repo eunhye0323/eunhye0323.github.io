@@ -12,6 +12,7 @@ const SECTIONS = [
 
 const entries = await getCollection('projects');
 const projects = entries
+  .filter((e) => !e.data.hidden)
   .sort((a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime())
   .map((e) => ({ slug: e.slug, ...e.data }));
 const groups = SECTIONS.map((s) => ({ ...s, items: projects.filter((p) => p.section === s.key) })).filter(
