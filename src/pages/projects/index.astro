@@ -10,12 +10,6 @@ const projectOrder = [
   'baekja-chaekgado-xr',
 ];
 
-const sectionLabels = {
-  research: { en: 'Generative Model Research', ko: '생성 모델 연구' },
-  multimodal: { en: 'Multimodal Generative AI Services', ko: '멀티모달 생성 AI 서비스' },
-  hci: { en: 'HCI & XR', ko: 'HCI·XR' },
-};
-
 const entries = await getCollection('projects', ({ data }) => !data.hidden);
 const projects = projectOrder.flatMap((slug) => {
   const entry = entries.find((project) => project.slug === slug);
@@ -118,22 +112,16 @@ function dateRange(p: (typeof projects)[number]) {
               <img src={p.thumbnail} alt="" class="w-full h-full object-contain group-hover:scale-[1.02] transition-transform duration-300" />
             </div>
             <div class="p-5 md:p-6 flex flex-col gap-3 flex-1">
-              <div class="flex flex-wrap items-center gap-2">
-                <span class="rounded-full bg-blue-100 px-2 py-0.5 text-xs font-medium text-blue-700">
-                  <span class="lang-en">{sectionLabels[p.section].en}</span>
-                  <span class="lang-ko">{sectionLabels[p.section].ko}</span>
-                </span>
-                <span class="text-[11px] text-slate-400">
-                  {p.periodEn && p.periodKo ? (
-                    <>
-                      <span class="lang-en">{p.periodEn}</span>
-                      <span class="lang-ko">{p.periodKo}</span>
-                    </>
-                  ) : (
-                    new Date(p.date).toLocaleDateString('en-US', { year: 'numeric', month: 'short' })
-                  )}
-                </span>
-              </div>
+              <span class="text-[11px] text-slate-400">
+                {p.periodEn && p.periodKo ? (
+                  <>
+                    <span class="lang-en">{p.periodEn}</span>
+                    <span class="lang-ko">{p.periodKo}</span>
+                  </>
+                ) : (
+                  new Date(p.date).toLocaleDateString('en-US', { year: 'numeric', month: 'short' })
+                )}
+              </span>
               <h2 class="text-lg md:text-xl font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors">
                 {p.titleKo ? (
                   <>
