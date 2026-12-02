@@ -7,6 +7,14 @@ badge: "Research"
 date: 2025-06-01
 periodEn: "2025.06 – 2025.07 (2 months)"
 periodKo: "2025.06 – 2025.07 (2개월)"
+section: "hci"
+shortTitle: "TouchArt"
+roleEn: "Built the haptic glove and Unity canvas (4-author team)"
+roleKo: "햅틱 장갑 하드웨어·Unity 캔버스 개발 (4인 공동연구)"
+stack: ["Unity", "Piezoelectric actuator", "Leap Motion Controller 2"]
+resultEn: "IEEE WHC 2025 Hands-On Demonstration"
+resultKo: "IEEE WHC 2025 Hands-On Demonstration 발표"
+contribution: 30
 ---
 
 **Project Period:** 2025.06 – 2025.07 (2 months)<br>**참여 기간:** 2025.06 – 2025.07 (2개월)

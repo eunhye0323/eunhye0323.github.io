@@ -7,6 +7,14 @@ date: 2024-08-01
 
 periodEn: "2024.01 – 2024.08 (8 months)"
 periodKo: "2024.01 – 2024.08 (8개월)"
+section: "hci"
+shortTitle: "BCI Neurofeedback Game"
+shortTitleKo: "BCI 뉴로피드백 게임"
+roleEn: "Analyzed prior work; built the Unity game with EEG-driven mechanics"
+roleKo: "선행 연구 분석, EEG 기반 Unity 게임 구현"
+stack: ["Unity", "C#", "EEG"]
+resultEn: "Korean Society for Game Science 2023 Spring paper and Best Paper Award; Encouragement Prize, 2024 Metaverse Developer Competition"
+resultKo: "한국게임학회 2023 춘계 논문·우수논문상, 2024 메타버스 개발자 경진대회 장려상"
 ---
 
 **Project Period:** 2024.01 – 2024.08 (8 months)<br>**참여 기간:** 2024.01 – 2024.08 (8개월)

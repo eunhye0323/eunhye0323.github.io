@@ -8,6 +8,11 @@ accent: "research"
 date: 2025-10-01
 periodEn: "2025.07 – 2025.10 (4 months)"
 periodKo: "2025.07 – 2025.10 (4개월)"
+section: "multimodal"
+shortTitle: "Walking in Painted Landscapes"
+roleEn: "Worked on the pipeline that turns paintings into walkable 3D spaces"
+roleKo: "회화를 걸어 다닐 수 있는 3D 공간으로 재구성하는 파이프라인 참여"
+stack: ["3D Gaussian Splatting", "Generative AI (characters, narrative)", "Unity XR", "Media Wall"]
 ---
 
 **Project Period:** 2025.07 – 2025.10 (4 months)<br>**참여 기간:** 2025.07 – 2025.10 (4개월)

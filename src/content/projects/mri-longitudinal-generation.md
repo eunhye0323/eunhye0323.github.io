@@ -16,6 +16,15 @@ accent: "research"
 date: 2026-03-01
 periodEn: "2025.06 – 2026.11"
 periodKo: "2025.06 – 2026.11"
+section: "research"
+shortTitle: "Brain MRI Generation & SSTDV"
+shortTitleKo: "뇌 MRI 생성 및 SSTDV"
+roleEn: "IITP project: MRI generation research, SSTDV platform development and operation, survey analysis"
+roleKo: "IITP 과제: MRI 생성 연구, SSTDV 플랫폼 기획·개발·운영, 설문 분석"
+stack: ["Conditional diffusion", "Astro", "TypeScript", "Tailwind CSS"]
+resultEn: "Analyzed 60 survey responses into a technical report; evaluated generated MRI with Dice and FID"
+resultKo: "설문 응답 60건 분석·기술보고서 작성, Dice·FID로 생성 MRI 평가"
+contribution: 40
 ---
 
 [SSTDV Platform](https://sstdv-project.github.io/en/) | [KAIST Technical Reports](https://cs.kaist.ac.kr/research/techReport)

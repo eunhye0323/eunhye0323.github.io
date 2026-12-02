@@ -6,6 +6,15 @@ thumbnail: /images/chi2025.jpg
 date: 2025-02-01
 periodEn: "2024.09 – 2025.02 (6 months)"
 periodKo: "2024.09 – 2025.02 (6개월)"
+section: "multimodal"
+shortTitle: "GAIA (Game AI Assistant)"
+shortTitleKo: "GAIA (게임 접근성 대화형 AI)"
+roleEn: "Built the RAG-based chatbot in a team project"
+roleKo: "팀 프로젝트에서 RAG 기반 챗봇 구현"
+stack: ["GPT-4 Turbo", "LangChain", "FAISS", "Discord bot", "STT/TTS"]
+resultEn: "Presented at CHI 2025 and HCIK 2025; evaluated on 19 novice-player questions (ROUGE-1, RDASS)"
+resultKo: "CHI 2025·HCIK 2025 발표, 초보 플레이어 질문 19개로 평가(ROUGE-1, RDASS)"
+contribution: 40
 ---
 
 **Project Period:** 2024.09 – 2025.02 (6 months)<br>**참여 기간:** 2024.09 – 2025.02 (6개월)

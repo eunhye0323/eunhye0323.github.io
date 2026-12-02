@@ -8,6 +8,13 @@ accent: "research"
 date: 2025-12-01
 periodEn: "2025.09 – 2025.12 (4 months)"
 periodKo: "2025.09 – 2025.12 (4개월)"
+section: "multimodal"
+shortTitle: "Baekja & Chaekgado XR"
+shortTitleKo: "백자·책가도 XR 전시"
+roleEn: "Worked on the speech → LLM → texture generation pipeline"
+roleKo: "음성 → LLM → 텍스처 생성 파이프라인 작업"
+stack: ["STT", "LLM", "Generative PBR textures", "Custom shader", "Multi-user XR"]
+contribution: 60
 ---
 
 **Project Period:** 2025.09 – 2025.12 (4 months)<br>**참여 기간:** 2025.09 – 2025.12 (4개월)

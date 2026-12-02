@@ -4,16 +4,33 @@ import Layout from '~/layouts/Layout.astro';
 import LangToggle from '~/components/LangToggle.astro';
 import { categoryColor } from '~/utils/categoryColors';
 
+const SECTIONS = [
+  { key: 'multimodal', en: 'Multimodal Generative AI Services', ko: '멀티모달 생성 AI 서비스' },
+  { key: 'research', en: 'Generative Model Research', ko: '생성 모델 연구' },
+  // { key: 'hci', en: 'HCI & XR', ko: 'HCI·XR' },
+];
+
 const entries = await getCollection('projects');
 const projects = entries
   .sort((a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime())
   .map((e) => ({ slug: e.slug, ...e.data }));
+const groups = SECTIONS.map((s) => ({ ...s, items: projects.filter((p) => p.section === s.key) })).filter(
+  (g) => g.items.length,
+);
+const showContribution = projects.some((p) => p.contribution !== undefined);
+const columnCount = showContribution ? 6 : 5;
 
 function splitSummary(html: string) {
   const parts = [...html.matchAll(/<span[^>]*>([\s\S]*?)<\/span>/g)].map((m) => m[1].trim());
   const ko = parts.find((p) => /[가-힣]/.test(p));
   const en = parts.find((p) => p !== ko);
   return en && ko ? { en, ko } : { en: html, ko: html };
+}
+
+function dateRange(p: (typeof projects)[number]) {
+  return p.periodEn
+    ? p.periodEn.replace(/\s*\(.*\)\s*$/, '')
+    : new Date(p.date).toLocaleDateString('en-US', { year: 'numeric', month: 'short' });
 }
 ---
 
@@ -32,57 +49,127 @@ function splitSummary(html: string) {
       </p>
     </header>
 
-    <div class="flex flex-col gap-6">
-      {projects.map((p) => (
-        <a
-          href={p.externalUrl || `/projects/${p.slug}/`}
-          target={p.externalUrl ? '_blank' : undefined}
-          rel={p.externalUrl ? 'noopener' : undefined}
-          class="group rounded-xl border border-gray-200 bg-white shadow-sm overflow-hidden hover:shadow-md hover:border-blue-300 transition-all flex flex-col md:flex-row"
-        >
-          <div class="aspect-video md:aspect-auto md:w-2/5 md:min-h-[240px] shrink-0 overflow-hidden bg-white flex items-center justify-center p-3 md:border-r md:border-gray-100">
-            <img src={p.thumbnail} alt="" class="w-full h-full object-contain group-hover:scale-[1.02] transition-transform duration-300" />
-          </div>
-          <div class="p-5 md:p-6 flex flex-col gap-3 flex-1">
-            <div class="flex items-center gap-2">
-              <span class="inline-block px-2 py-0.5 rounded-full bg-blue-100 text-blue-600 text-[10px] font-bold uppercase tracking-wide">{p.badge}</span>
-              <span class="text-[11px] text-slate-400">
-                {p.periodEn && p.periodKo ? (
-                  <>
-                    <span class="lang-en">{p.periodEn}</span>
-                    <span class="lang-ko">{p.periodKo}</span>
-                  </>
-                ) : (
-                  new Date(p.date).toLocaleDateString('en-US', { year: 'numeric', month: 'short' })
-                )}
-              </span>
-            </div>
-            <h2 class="text-lg md:text-xl font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors">
-              {p.titleKo ? (
-                <>
-                  <span class="lang-en">{p.title}</span>
-                  <span class="lang-ko">{p.titleKo}</span>
-                </>
-              ) : p.title}
-            </h2>
-            {p.summary && (
+    <section aria-labelledby="at-a-glance">
+      <h2 id="at-a-glance" class="text-2xl font-bold text-slate-900 mb-5 pb-2 border-b border-gray-200">
+        <span class="lang-en">At a Glance</span>
+        <span class="lang-ko">한눈에 보기</span>
+      </h2>
+      <div class="overflow-x-auto rounded-xl border border-gray-200">
+        <table class="w-full min-w-[760px] text-left text-[13px] leading-relaxed text-slate-600">
+          <thead class="bg-slate-50 text-xs text-slate-500">
+            <tr>
+              <th scope="col" class="px-4 py-2.5 font-semibold"><span class="lang-en">Project</span><span class="lang-ko">프로젝트</span></th>
+              <th scope="col" class="px-4 py-2.5 font-semibold"><span class="lang-en">Period</span><span class="lang-ko">기간</span></th>
+              {showContribution && (
+                <th scope="col" class="px-4 py-2.5 font-semibold"><span class="lang-en">Contribution</span><span class="lang-ko">기여도</span></th>
+              )}
+              <th scope="col" class="px-4 py-2.5 font-semibold"><span class="lang-en">Role</span><span class="lang-ko">역할</span></th>
+              <th scope="col" class="px-4 py-2.5 font-semibold"><span class="lang-en">Tech Stack</span><span class="lang-ko">기술 스택</span></th>
+              <th scope="col" class="px-4 py-2.5 font-semibold"><span class="lang-en">Key Results</span><span class="lang-ko">주요 성과</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            {groups.map((g) => (
               <>
-                <div class="lang-en">
-                  <p class="text-sm text-slate-500 leading-relaxed text-justify break-keep [&_br]:hidden" set:html={splitSummary(p.summary).en} />
-                </div>
-                <div class="lang-ko">
-                  <p class="text-sm text-slate-500 leading-relaxed text-justify break-keep [&_br]:hidden" set:html={splitSummary(p.summary).ko} />
-                </div>
+                <tr class="border-t border-gray-200 bg-slate-50/60">
+                  <th scope="colgroup" colspan={columnCount} class="px-4 py-1.5 text-[11px] font-bold uppercase tracking-wide text-blue-600">
+                    <a href={`#${g.key}`} class="hover:underline">
+                      <span class="lang-en">{g.en}</span><span class="lang-ko">{g.ko}</span>
+                    </a>
+                  </th>
+                </tr>
+                {g.items.map((p) => (
+                  <tr class="border-t border-gray-100 align-top">
+                    <th scope="row" class="px-4 py-3 min-w-[9rem] font-semibold text-slate-900 break-keep">
+                      <a href={`#${p.slug}`} class="underline decoration-slate-300 underline-offset-4 hover:text-blue-600 hover:decoration-blue-300 transition-colors">
+                        {p.shortTitleKo ? (
+                          <>
+                            <span class="lang-en">{p.shortTitle ?? p.title}</span>
+                            <span class="lang-ko">{p.shortTitleKo}</span>
+                          </>
+                        ) : (p.shortTitle ?? p.title)}
+                      </a>
+                    </th>
+                    <td class="px-4 py-3 whitespace-nowrap tabular-nums">{dateRange(p)}</td>
+                    {showContribution && (
+                      <td class="px-4 py-3 whitespace-nowrap tabular-nums">{p.contribution !== undefined ? `${p.contribution}%` : '—'}</td>
+                    )}
+                    <td class="px-4 py-3 break-keep">
+                      <span class="lang-en">{p.roleEn ?? '—'}</span><span class="lang-ko">{p.roleKo ?? '—'}</span>
+                    </td>
+                    <td class="px-4 py-3">{p.stack.length ? p.stack.join(', ') : '—'}</td>
+                    <td class="px-4 py-3 break-keep">
+                      <span class="lang-en">{p.resultEn ?? '—'}</span><span class="lang-ko">{p.resultKo ?? '—'}</span>
+                    </td>
+                  </tr>
+                ))}
               </>
-            )}
-            <div class="flex flex-wrap gap-1.5 mt-auto pt-2">
-              {p.categories.map((c) => (
-                <span class={`text-[10px] px-2 py-0.5 rounded-full font-medium ${categoryColor(c)}`}>{c}</span>
-              ))}
-            </div>
-          </div>
-        </a>
-      ))}
-    </div>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    {groups.map((g) => (
+      <section id={g.key} aria-labelledby={`${g.key}-title`} class="mt-16 scroll-mt-20">
+        <h2 id={`${g.key}-title`} class="text-2xl font-bold text-slate-900 mb-5 pb-2 border-b border-gray-200">
+          <span class="lang-en">{g.en}</span>
+          <span class="lang-ko">{g.ko}</span>
+        </h2>
+        <div class="flex flex-col gap-6">
+          {g.items.map((p) => (
+            <a
+              id={p.slug}
+              href={p.externalUrl || `/projects/${p.slug}/`}
+              target={p.externalUrl ? '_blank' : undefined}
+              rel={p.externalUrl ? 'noopener' : undefined}
+              class="group scroll-mt-20 rounded-xl border border-gray-200 bg-white shadow-sm overflow-hidden hover:shadow-md hover:border-blue-300 transition-all flex flex-col md:flex-row"
+            >
+              <div class="aspect-video md:aspect-auto md:w-2/5 md:min-h-[240px] shrink-0 overflow-hidden bg-white flex items-center justify-center p-3 md:border-r md:border-gray-100">
+                <img src={p.thumbnail} alt="" class="w-full h-full object-contain group-hover:scale-[1.02] transition-transform duration-300" />
+              </div>
+              <div class="p-5 md:p-6 flex flex-col gap-3 flex-1">
+                <div class="flex items-center gap-2">
+                  <span class="inline-block px-2 py-0.5 rounded-full bg-blue-100 text-blue-600 text-[10px] font-bold uppercase tracking-wide">{p.badge}</span>
+                  <span class="text-[11px] text-slate-400">
+                    {p.periodEn && p.periodKo ? (
+                      <>
+                        <span class="lang-en">{p.periodEn}</span>
+                        <span class="lang-ko">{p.periodKo}</span>
+                      </>
+                    ) : (
+                      new Date(p.date).toLocaleDateString('en-US', { year: 'numeric', month: 'short' })
+                    )}
+                  </span>
+                </div>
+                <h3 class="text-lg md:text-xl font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors">
+                  {p.titleKo ? (
+                    <>
+                      <span class="lang-en">{p.title}</span>
+                      <span class="lang-ko">{p.titleKo}</span>
+                    </>
+                  ) : p.title}
+                </h3>
+                {p.summary && (
+                  <>
+                    <div class="lang-en">
+                      <p class="text-sm text-slate-500 leading-relaxed text-justify break-keep [&_br]:hidden" set:html={splitSummary(p.summary).en} />
+                    </div>
+                    <div class="lang-ko">
+                      <p class="text-sm text-slate-500 leading-relaxed text-justify break-keep [&_br]:hidden" set:html={splitSummary(p.summary).ko} />
+                    </div>
+                  </>
+                )}
+                <div class="flex flex-wrap gap-1.5 mt-auto pt-2">
+                  {p.categories.map((c) => (
+                    <span class={`text-[10px] px-2 py-0.5 rounded-full font-medium ${categoryColor(c)}`}>{c}</span>
+                  ))}
+                </div>
+              </div>
+            </a>
+          ))}
+        </div>
+      </section>
+    ))}
   </div>
 </Layout>

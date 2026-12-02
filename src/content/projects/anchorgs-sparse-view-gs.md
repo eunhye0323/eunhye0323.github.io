@@ -16,6 +16,14 @@ date: 2026-09-01
 periodEn: "2026.09 – 2026.11 (3 months)"
 periodKo: "2026.09 – 2026.11 (3개월)"
 externalUrl: "https://eunhye0323.github.io/AnchorGS/"
+section: "research"
+shortTitle: "AnchorGS"
+roleEn: "M.S. thesis research (ongoing)"
+roleKo: "석사 학위 연구 (진행 중)"
+stack: ["Gaussian Splatting", "G4Splat", "Scale-invariant depth loss", "Plane fitting"]
+resultEn: "vs. G4Splat (12 scenes): Chamfer Distance 6.71 → 6.04 cm, F-Score 65.66 → 68.39%"
+resultKo: "G4Splat 대비(12개 장면): Chamfer Distance 6.71 → 6.04cm, F-Score 65.66 → 68.39%"
+contribution: 100
 ---
 
 ![AnchorGS teaser](/images/anchorgs_teaser.jpg)

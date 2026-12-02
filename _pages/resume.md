@@ -578,6 +578,19 @@ comments: false
 
       <div class="pub-group">
         <h3>
+          <span class="lang-en">Journals</span>
+          <span class="lang-ko">저널</span>
+        </h3>
+        <ol class="pub-list">
+          <li>
+            <strong>The Effects of Personalisation in Exergames: A Systematic Review</strong><br>
+            User Modeling and User-Adapted Interaction <span class="lang-en">(Accepted)</span><span class="lang-ko">(게재 승인)</span>
+          </li>
+        </ol>
+      </div>
+
+      <div class="pub-group">
+        <h3>
           <span class="lang-en">Conferences</span>
           <span class="lang-ko">학회</span>
         </h3>

@@ -8,6 +8,13 @@ accent: "award"
 date: 2023-12-01
 periodEn: "2023.10 – 2023.12 (3 months)"
 periodKo: "2023.10 – 2023.12 (3개월)"
+section: "hci"
+shortTitle: "Hi! Medi"
+roleEn: "Built the Unity (C#) breathing visualization for AR glasses"
+roleKo: "AR 글래스용 호흡 시각화 Unity(C#) 구현"
+stack: ["Unity", "C#", "Panacea AR Glasses GTM-200"]
+resultEn: "Excellence Award, 2023 XR Device Content Makeathon"
+resultKo: "2023 XR 디바이스 콘텐츠 메이커톤 우수상"
 ---
 
 **Project Period:** 2023.10 – 2023.12 (3 months)<br>**참여 기간:** 2023.10 – 2023.12 (3개월)
