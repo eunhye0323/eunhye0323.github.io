@@ -10,7 +10,6 @@ summary: |
   <span style="display:block; text-align:justify; word-break:keep-all;">
   전산학부 '리소스 효율적 AI 연구' 교과목의 개인 프로젝트로 Diffusion Model이 생성한 Pseudo-view를 3DGS 학습에 활용하는 GradeS를 개발했습니다. 생성 이미지의 Hallucination과 실제 장면과의 불일치를 줄이기 위해 RGB와 Depth 정보를 생성 과정에 반영하고, Pseudo-view의 신뢰도에 따라 학습 가중치를 조절했습니다. Mip-NeRF 360과 Tanks & Temples에서 입력 이미지 3~4장, 6장, 9장 조건으로 GuidedVD와 비교해 Novel View Synthesis의 Rendering 품질을 개선했습니다.
   </span>
-featured: true
 badge: "Research"
 accent: "research"
 date: 2026-06-01

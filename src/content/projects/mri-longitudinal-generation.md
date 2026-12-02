@@ -11,7 +11,6 @@ summary: |
   <span style="display:block; text-align:justify; word-break:keep-all;">
   IITP '목적 맞춤형 합성데이터 생성 및 평가기술 개발' 연구과제에서 현재 뇌 MRI와 Cortical Surface Mesh를 조건으로 미래 시점의 3D MRI를 생성하는 Conditional Diffusion 연구를 수행했습니다. 데이터 전처리부터 Conditioning 구성, 모델 학습과 평가까지 담당했습니다. 또한 기관별 공개 SW, 데이터셋, 실증 사례를 모은 SSTDV 플랫폼을 Astro, TypeScript, Tailwind CSS로 기획, 개발, 운영했습니다. 의료 합성 데이터 활용에 관한 설문 응답 60건을 분석하고, 활용 수요와 후속 개발 방향을 정리한 Technical Report를 작성했습니다.
   </span>
-featured: true
 badge: "Research"
 accent: "research"
 date: 2026-03-01

@@ -10,7 +10,6 @@ summary: |
   <span style="display:block; text-align:justify; word-break:keep-all;">
   석사 학위 연구로 Generative Prior를 활용한 Sparse-view 3D Reconstruction에서 깊이 정보의 오류를 줄이고 Surface Reconstruction 품질을 높이는 연구를 수행하고 있습니다. G4Splat을 기반으로 실제 입력 뷰와 생성 뷰의 Depth Supervision을 구분하고, 실제 관측의 3D Point로 추정한 평면을 이용해 생성 뷰의 깊이를 보정했습니다. ScanNet++와 Replica에서 입력 이미지 5장으로 평가한 결과, G4Splat과 유사한 Rendering 품질을 유지하면서 Reconstruction 품질을 개선했습니다.
   </span>
-featured: true
 badge: "Research"
 accent: "research"
 date: 2026-09-01
