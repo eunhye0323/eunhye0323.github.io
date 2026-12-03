@@ -8,7 +8,7 @@ const recentProjects = entries
   .filter((e) => !e.data.hidden)
   .sort((a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime())
   .slice(0, 3)
-  .map((e) => ({ slug: e.slug, ...e.data }));
+  .map(({ slug, data }) => ({ ...data, href: data.externalUrl || `/projects/${slug}/` }));
 ---
 
 <Layout title="Eunhye Choi">
@@ -410,7 +410,7 @@ const recentProjects = entries
             <p class="font-bold text-slate-900 mb-1">The Effects of Personalisation in Exergames: A Systematic Review</p>
             <p class="text-slate-800 mb-0.5">Dominik Lange-Nawka, Elliott Wen, <strong>Eunhye Choi</strong>, Jinah Park, Burkhard C. Wünsche</p>
             <p class="text-xs text-slate-400">
-              User Modeling and User-Adapted Interaction <span class="font-semibold text-slate-500">(IF 4.5)</span> ·
+              User Modeling and User-Adapted Interaction <span class="font-semibold text-slate-500">(IF 4.5)</span>,
               <span class="lang-en">In Press</span><span class="lang-ko">게재 승인 및 출판 예정</span>
             </p>
           </div>
@@ -581,7 +581,7 @@ const recentProjects = entries
       </div>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
         {recentProjects.map((p) => (
-          <a href={`/projects/${p.slug}/`} class="group rounded-xl border border-gray-200 bg-white shadow-sm overflow-hidden hover:shadow-md hover:border-blue-300 transition-all">
+          <a href={p.href} class="group rounded-xl border border-gray-200 bg-white shadow-sm overflow-hidden hover:shadow-md hover:border-blue-300 transition-all">
             <div class="aspect-video overflow-hidden bg-gray-50">
               <img src={p.thumbnail} alt="" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
             </div>
@@ -590,6 +590,12 @@ const recentProjects = entries
               <h3 class="text-sm font-bold text-slate-900 leading-snug mb-1 group-hover:text-blue-600 transition-colors">
                 {p.title}
               </h3>
+              {p.periodEn && p.periodKo && (
+                <p class="text-xs text-slate-500">
+                  <span class="lang-en">{p.periodEn}</span>
+                  <span class="lang-ko">{p.periodKo}</span>
+                </p>
+              )}
             </div>
           </a>
         ))}
@@ -597,8 +603,8 @@ const recentProjects = entries
     </section>
 
     <p class="text-right text-xs text-slate-400 mt-10">
-      <span class="lang-en">Updated: 2026.11.02</span>
-      <span class="lang-ko">업데이트: 2026.11.02</span>
+      <span class="lang-en">Updated: 2026.12.03</span>
+      <span class="lang-ko">업데이트: 2026.12.03</span>
     </p>
   </div>
 </Layout>

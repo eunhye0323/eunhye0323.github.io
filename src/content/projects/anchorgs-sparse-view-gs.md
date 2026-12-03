@@ -1,34 +1,34 @@
 ---
-title: "[M.S. Thesis, Ongoing] AnchorGS: Real-View-Guided Depth Refinement for Sparse-View Gaussian Splatting with a Generative Prior"
+title: "WarpinGS: Real-View-Guided Pseudo-View Generation and Supervision for Sparse-View Gaussian Splatting"
 categories: [Generative AI, Gaussian Splatting, 3D Reconstruction]
 thumbnail: /images/anchorgs_teaser.jpg
 summary: |
   <span style="display:block; text-align:justify; word-break:keep-all;">
-  AnchorGS is an ongoing master’s thesis project on improving surface reconstruction from sparse input views using a generative prior. Based on G4Splat, it uses different depth supervision strategies for real and generated views. Depths for generated views are refined using planes fitted to 3D points from real observations. Experiments on ScanNet++ and Replica with five input images showed better reconstruction quality with rendering quality comparable to G4Splat.
+  WarpinGS is my master’s thesis project on reconstructing surfaces from a small number of images. It uses real input views to guide the generation of additional views, then selects depth estimates from those views pixel by pixel for Gaussian initialization and optimization.
   </span>
   <br>
   <span style="display:block; text-align:justify; word-break:keep-all;">
-  석사 학위 연구로 Generative Prior를 활용한 Sparse-view 3D Reconstruction에서 깊이 정보의 오류를 줄이고 Surface Reconstruction 품질을 높이는 연구를 수행하고 있습니다. G4Splat을 기반으로 실제 입력 뷰와 생성 뷰의 Depth Supervision을 구분하고, 실제 관측의 3D Point로 추정한 평면을 이용해 생성 뷰의 깊이를 보정했습니다. ScanNet++와 Replica에서 입력 이미지 5장으로 평가한 결과, G4Splat과 유사한 Rendering 품질을 유지하면서 Reconstruction 품질을 개선했습니다.
+  WarpinGS는 적은 수의 사진으로 장면의 표면을 복원하는 석사 학위 연구입니다. 실제 입력 사진을 기준으로 새로운 시점의 영상을 생성하고, 생성된 영상의 깊이 추정값 중 가우시안의 초기화와 최적화에 사용할 값을 픽셀 단위로 선택합니다.
   </span>
 badge: "Research"
 accent: "research"
 date: 2026-09-01
 periodEn: "2026.09 – 2026.11 (3 months)"
 periodKo: "2026.09 – 2026.11 (3개월)"
-externalUrl: "https://eunhye0323.github.io/AnchorGS/"
+externalUrl: "https://eunhye0323.github.io/WarpinGS/"
 section: "research"
-shortTitle: "AnchorGS"
+shortTitle: "WarpinGS"
 roleEn: "M.S. thesis research (ongoing)"
 roleKo: "석사 학위 연구 (진행 중)"
 stack: ["Gaussian Splatting", "G4Splat", "Scale-invariant depth loss", "Plane fitting"]
-resultEn: "vs. G4Splat (12 scenes): Chamfer Distance 6.71 → 6.04 cm, F-Score 65.66 → 68.39%"
-resultKo: "G4Splat 대비(12개 장면): Chamfer Distance 6.71 → 6.04cm, F-Score 65.66 → 68.39%"
+resultEn: "Initial AnchorGS experiments vs. G4Splat (12 scenes): Chamfer Distance 6.71 → 6.04 cm, F-Score 65.66 → 68.39%"
+resultKo: "초기 AnchorGS 실험에서 G4Splat 대비(12개 장면): Chamfer Distance 6.71 → 6.04cm, F-Score 65.66 → 68.39%"
 contribution: 100
 ---
 
 ![AnchorGS teaser](/images/anchorgs_teaser.jpg)
 
-## Overview
+## Initial AnchorGS experiments
 
 Recent sparse-view Gaussian Splatting methods supplement limited input observations with pseudo-views synthesized by generative models, but inaccurate geometric supervision can degrade surface reconstruction. G4Splat refines depth from real and generated views with shared planar constraints; the resulting surfaces may look flat and plausible while their positions or orientations differ from the ground truth, and these errors persist across reconstruction rounds.
 
@@ -38,7 +38,7 @@ Recent sparse-view Gaussian Splatting methods supplement limited input observati
 2. **Real-anchored depth targets for generated views:** planes are fitted using only 3D points from real-view chart depths, and ray–plane intersections give the depth targets.
 3. **Geometry-gated use:** targets are used for depth supervision when real-view points lie close to the fitted plane, and for Gaussian initialization when they fit even more closely.
 
-## 개요
+## 초기 AnchorGS 실험
 
 최근 Sparse-View Gaussian Splatting 방법들은 부족한 입력 관측을 생성 모델로 합성한 pseudo-view로 보완하지만, 부정확한 기하 슈퍼비전은 표면 재구성 품질을 떨어뜨릴 수 있습니다. G4Splat은 실제 뷰와 생성된 뷰의 깊이를 공유 평면 제약으로 반복 보정하는데, 그 결과 표면이 평평하고 그럴듯해 보여도 위치나 방향이 실제와 다를 수 있으며, 이 오차가 이후 재구성 라운드까지 이어집니다.
 
@@ -48,7 +48,7 @@ Recent sparse-view Gaussian Splatting methods supplement limited input observati
 2. **실제 뷰 기반 생성 뷰 깊이 타깃:** 실제 뷰 chart depth에서 얻은 3D 점만으로 평면을 피팅하고, 광선과 평면의 교차점으로 깊이 타깃을 구합니다.
 3. **기하 적합도에 따른 선택적 사용:** 실제 뷰 점이 평면에 충분히 가까우면 깊이 슈퍼비전에, 더 가깝게 맞으면 Gaussian 초기 위치에도 사용합니다.
 
-## Results / 결과
+## AnchorGS results / 초기 실험 결과
 
 5 input views, all 12 scenes (6 ScanNet++ + 6 Replica). / 입력 5장, 전체 12개 장면(ScanNet++ 6 + Replica 6).
 
@@ -61,4 +61,4 @@ Recent sparse-view Gaussian Splatting methods supplement limited input observati
 
 ## Links
 
-- **Project Page:** [https://eunhye0323.github.io/AnchorGS/](https://eunhye0323.github.io/AnchorGS/)
+- [WarpinGS project page](https://eunhye0323.github.io/WarpinGS/)

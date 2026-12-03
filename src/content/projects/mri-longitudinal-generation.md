@@ -14,8 +14,8 @@ summary: |
 badge: "Research"
 accent: "research"
 date: 2026-03-01
-periodEn: "2025.06 – 2026.11"
-periodKo: "2025.06 – 2026.11"
+periodEn: "2025.06 – 2026.11 (18 months)"
+periodKo: "2025.06 – 2026.11 (18개월)"
 section: "research"
 shortTitle: "Brain MRI Generation & SSTDV"
 shortTitleKo: "뇌 MRI 생성 및 SSTDV"
