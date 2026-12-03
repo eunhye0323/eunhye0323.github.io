@@ -1,14 +1,15 @@
 ---
 title: "WarpinGS: Real-View-Guided Pseudo-View Generation and Supervision for Sparse-View Gaussian Splatting"
+titleKo: "관측 영상 기반 가상 시점 생성 및 감독을 활용한 희소 시점 가우시안 스플래팅"
 categories: [Generative AI, Gaussian Splatting, 3D Reconstruction]
 thumbnail: /images/anchorgs_teaser.jpg
 summary: |
   <span style="display:block; text-align:justify; word-break:keep-all;">
-  For my master’s thesis, I developed WarpinGS, a Gaussian splatting method that reconstructs 3D surfaces from a few photographs. I warped the input photos into each target view to preserve observed regions and used a generative model to fill only the missing areas. I then selected depth estimates from the synthesized views pixel by pixel to initialize and optimize the Gaussians. Across eight Replica scenes, WarpinGS reduced surface reconstruction error (Chamfer distance) from 6.47 cm with G4Splat to 5.47 cm.
+  For my master’s thesis, I developed WarpinGS, a Gaussian splatting method that reconstructs 3D surfaces from a few photographs. I warped the input photos into each target view to preserve observed regions and used a generative model to fill only the missing areas. I then selected depth estimates from the synthesized views pixel by pixel to initialize and optimize the Gaussians.
   </span>
   <br>
   <span style="display:block; text-align:justify; word-break:keep-all;">
-  석사 학위 연구로 몇 장의 사진에서 3D 표면을 복원하는 가우시안 스플래팅 방법인 WarpinGS를 개발했습니다. 입력 사진을 목표 시점으로 워핑해 이미 관측된 영역을 보존하고, 빈 영역만 생성 모델로 채웠습니다. 이렇게 합성한 영상에서 깊이 추정값을 픽셀 단위로 선별해 가우시안 초기화와 최적화에 사용했습니다. Replica 데이터셋 8개 장면에서 표면 복원 오차(Chamfer distance)는 5.47 cm로, G4Splat의 6.47 cm보다 1 cm 낮았습니다.
+  석사 학위 연구로 몇 장의 사진에서 3D 표면을 복원하는 가우시안 스플래팅 방법인 WarpinGS를 개발했습니다. 입력 사진을 목표 시점으로 워핑해 이미 관측된 영역을 보존하고, 빈 영역만 생성 모델로 채웠습니다. 이렇게 합성한 영상에서 깊이 추정값을 픽셀 단위로 선별해 가우시안 초기화와 최적화에 사용했습니다.
   </span>
 badge: "Research"
 accent: "research"

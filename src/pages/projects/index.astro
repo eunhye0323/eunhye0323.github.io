@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import Layout from '~/layouts/Layout.astro';
 import LangToggle from '~/components/LangToggle.astro';
+import ProjectLabel from '~/components/ProjectLabel.astro';
 import { categoryColor } from '~/utils/categoryColors';
 
 const projectOrder = [
@@ -42,7 +43,7 @@ function dateRange(p: (typeof projects)[number]) {
       </h1>
       <p class="text-sm text-slate-500">
         <span class="lang-en">Generative AI, 2D/3D Representation Reconstruction Research and Projects</span>
-        <span class="lang-ko">생성형 AI, 2D/3D Representation Reconstruction 연구 및 프로젝트</span>
+        <span class="lang-ko">생성형 AI와 2D·3D 표현 및 복원에 관한 연구와 프로젝트</span>
       </p>
     </header>
 
@@ -142,7 +143,7 @@ function dateRange(p: (typeof projects)[number]) {
               )}
               <div class="flex flex-wrap gap-1.5 mt-auto pt-2">
                 {p.categories.map((c) => (
-                  <span class={`text-[10px] px-2 py-0.5 rounded-full font-medium ${categoryColor(c)}`}>{c}</span>
+                  <span class={`text-[10px] px-2 py-0.5 rounded-full font-medium ${categoryColor(c)}`}><ProjectLabel label={c} /></span>
                 ))}
               </div>
             </div>

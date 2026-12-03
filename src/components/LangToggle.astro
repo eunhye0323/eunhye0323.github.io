@@ -14,6 +14,7 @@
 <script is:inline>
   function setLang(lang) {
     const root = document.documentElement;
+    root.lang = lang;
     root.classList.remove('show-ko', 'show-en', 'lang-pending');
     root.classList.add('show-' + lang);
 
@@ -29,10 +30,20 @@
       btn.setAttribute('aria-pressed', active ? 'true' : 'false');
     });
 
-    localStorage.setItem('site-lang', lang);
+    try {
+      localStorage.setItem('site-lang', lang);
+    } catch {
+      // The selected language still applies when browser storage is unavailable.
+    }
   }
 
   document.addEventListener('DOMContentLoaded', function () {
-    setLang(localStorage.getItem('site-lang') || 'ko');
+    let lang = 'ko';
+    try {
+      if (localStorage.getItem('site-lang') === 'en') lang = 'en';
+    } catch {
+      // Use the default language when browser storage is unavailable.
+    }
+    setLang(lang);
   });
 </script>

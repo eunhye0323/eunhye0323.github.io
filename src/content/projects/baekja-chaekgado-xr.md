@@ -1,5 +1,6 @@
 ---
 title: "A Generative AI–Based Baekja Painting Style Generation and Multi-User Collaborative Chaekgado Exhibition System"
+titleKo: "백자 제작 및 다중 사용자 XR 책가도 전시 시스템"
 categories: [Generative AI, XR, Media Wall, Cultural Heritage]
 thumbnail: /images/arproj_re.jpg
 summary: |
@@ -9,7 +10,7 @@ summary: |
   </span>
   <br>
   <span style="display:block; text-align:justify; word-break:keep-all;">
-  KAIST 메타버스대학원 증강현실 프로젝트 교과목에서 MBC C&I 산학협력 프로젝트로 "백자 제작과 다중 사용자 XR 책가도 전시 시스템"을 개발했습니다. 팀 리더로서 프로젝트를 총괄하며 생성형 AI 파이프라인을 개발하고 XR 시스템에 통합했습니다. 사용자가 텍스처 생성을 위한 기억을 음성으로 설명하면 STT와 LLM으로 이미지 프롬프트로 변환해 텍스처를 생성하고, 생성 텍스처를 백자에 매핑하는 Unity 파이프라인을 구현해 XR에서 배치하고 감상하도록 연동했습니다.
+  KAIST 메타버스대학원 증강현실 프로젝트 교과목에서 MBC C&I 산학협력 프로젝트로 "백자 제작 및 다중 사용자 XR 책가도 전시 시스템"을 개발했습니다. 팀 리더로서 프로젝트를 총괄하며 생성형 AI 파이프라인을 개발하고 XR 시스템에 통합했습니다. 사용자가 텍스처 생성을 위한 기억을 음성으로 설명하면 STT와 LLM으로 이미지 프롬프트로 변환해 텍스처를 생성하고, 생성 텍스처를 백자에 매핑하는 Unity 파이프라인을 구현해 XR에서 배치하고 감상하도록 연동했습니다.
   </span>
 badge: "Research"
 accent: "research"
