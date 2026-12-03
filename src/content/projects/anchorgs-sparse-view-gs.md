@@ -4,17 +4,17 @@ categories: [Generative AI, Gaussian Splatting, 3D Reconstruction]
 thumbnail: /images/anchorgs_teaser.jpg
 summary: |
   <span style="display:block; text-align:justify; word-break:keep-all;">
-  WarpinGS is my master’s thesis project on reconstructing surfaces from a small number of images. It uses real input views to guide the generation of additional views, then selects depth estimates from those views pixel by pixel for Gaussian initialization and optimization.
+  For my master’s thesis, I developed WarpinGS, a Gaussian splatting method that reconstructs 3D surfaces from a few photographs. I warped the input photos into each target view to preserve observed regions and used a generative model to fill only the missing areas. I then selected depth estimates from the synthesized views pixel by pixel to initialize and optimize the Gaussians. Across eight Replica scenes, WarpinGS reduced surface reconstruction error (Chamfer distance) from 6.47 cm with G4Splat to 5.47 cm.
   </span>
   <br>
   <span style="display:block; text-align:justify; word-break:keep-all;">
-  WarpinGS는 적은 수의 사진으로 장면의 표면을 복원하는 석사 학위 연구입니다. 실제 입력 사진을 기준으로 새로운 시점의 영상을 생성하고, 생성된 영상의 깊이 추정값 중 가우시안의 초기화와 최적화에 사용할 값을 픽셀 단위로 선택합니다.
+  석사 학위 연구로 몇 장의 사진에서 3D 표면을 복원하는 가우시안 스플래팅 방법인 WarpinGS를 개발했습니다. 입력 사진을 목표 시점으로 워핑해 이미 관측된 영역을 보존하고, 빈 영역만 생성 모델로 채웠습니다. 이렇게 합성한 영상에서 깊이 추정값을 픽셀 단위로 선별해 가우시안 초기화와 최적화에 사용했습니다. Replica 데이터셋 8개 장면에서 표면 복원 오차(Chamfer distance)는 5.47 cm로, G4Splat의 6.47 cm보다 1 cm 낮았습니다.
   </span>
 badge: "Research"
 accent: "research"
 date: 2026-09-01
-periodEn: "2026.09 – 2026.11 (3 months)"
-periodKo: "2026.09 – 2026.11 (3개월)"
+periodEn: "2026.07 – 2026.12 (6 months)"
+periodKo: "2026.07 – 2026.12 (6개월)"
 externalUrl: "https://eunhye0323.github.io/WarpinGS/"
 section: "research"
 shortTitle: "WarpinGS"
