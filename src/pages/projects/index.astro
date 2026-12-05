@@ -3,13 +3,10 @@ import { getCollection } from 'astro:content';
 import Layout from '~/layouts/Layout.astro';
 import LangToggle from '~/components/LangToggle.astro';
 import ProjectLabel from '~/components/ProjectLabel.astro';
+import { projectOrder } from '~/utils/projectOrder';
 import { categoryColor } from '~/utils/categoryColors';
 
-const projectOrder = [
-  'anchorgs-sparse-view-gs',
-  'mri-longitudinal-generation',
-  'baekja-chaekgado-xr',
-];
+
 
 const entries = await getCollection('projects', ({ data }) => !data.hidden);
 const projects = projectOrder.flatMap((slug) => {
@@ -28,7 +25,7 @@ function splitSummary(html: string) {
 ---
 
 <Layout title="Projects">
-  <div class="max-w-5xl xl:max-w-[1320px] mx-auto px-4 sm:px-6 py-10">
+  <div class="max-w-5xl xl:max-w-[1240px] mx-auto px-4 sm:px-6 py-10">
     <LangToggle />
 
     <header class="mt-6 mb-10">

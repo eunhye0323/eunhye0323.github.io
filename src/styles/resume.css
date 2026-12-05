@@ -39,7 +39,7 @@
   @apply rounded outline outline-2 outline-offset-4 outline-blue-600;
 }
 .resume .resume-toc-chevron {
-  @apply ml-auto text-slate-500;
+  @apply ml-auto h-4 w-4 shrink-0 text-slate-500;
 }
 .resume .resume-mobile-contents[open] .resume-toc-chevron {
   transform: rotate(180deg);
@@ -49,7 +49,7 @@
     display: grid;
     grid-template-columns: 240px minmax(0, 1fr);
     gap: 3rem;
-    max-width: 1320px;
+    max-width: 1240px;
   }
   .resume .resume-sidebar {
     display: block;
@@ -155,4 +155,15 @@
   .resume .resume-mobile-contents { display: none; }
   .resume .resume-section { margin-top: 2rem; }
   .resume h2, .resume h3, .resume h4 { break-after: avoid; }
+}
+
+.resume .resume-project-header {
+  @apply mb-2 flex flex-wrap items-baseline justify-between gap-x-5 gap-y-1;
+}
+.resume .resume-project-header .resume-publication-title {
+  @apply mb-0 min-w-0;
+  flex: 1 1 16rem;
+}
+.resume .resume-project-period {
+  @apply ml-auto shrink-0 whitespace-nowrap text-right text-sm font-medium tabular-nums text-slate-700;
 }
