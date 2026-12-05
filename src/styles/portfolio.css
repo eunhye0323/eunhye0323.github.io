@@ -1,0 +1,28 @@
+/* Match the resume main column, leaving its sidebar column available. */
+@media (min-width: 1280px) {
+  .portfolio .portfolio-main { grid-column: 2; }
+}
+.portfolio .portfolio-heading {
+  border-bottom: 2px solid #1e293b;
+  padding-bottom: 1rem;
+}
+.portfolio .portfolio-title {
+  font-size: 22px;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.portfolio .portfolio-content { font-size: 14px; }
+.portfolio .portfolio-content h2 {
+  font-size: 22px;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 0.75rem;
+}
+.portfolio .portfolio-content h3 { font-size: 18px; }
+.portfolio .portfolio-content p,
+.portfolio .portfolio-content li { line-height: 1.75; }
+@media (min-width: 640px) {
+  .portfolio .portfolio-title { font-size: 26px; }
+}
+@media print {
+  .portfolio .portfolio-main { grid-column: auto; }
+}

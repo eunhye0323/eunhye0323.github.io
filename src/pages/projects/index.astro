@@ -2,6 +2,8 @@
 import { getCollection } from 'astro:content';
 import Layout from '~/layouts/Layout.astro';
 import LangToggle from '~/components/LangToggle.astro';
+import '~/styles/resume.css';
+import '~/styles/portfolio.css';
 import ProjectLabel from '~/components/ProjectLabel.astro';
 import { projectOrder } from '~/utils/projectOrder';
 import { categoryColor } from '~/utils/categoryColors';
@@ -25,11 +27,12 @@ function splitSummary(html: string) {
 ---
 
 <Layout title="Projects">
-  <div class="max-w-5xl xl:max-w-[1240px] mx-auto px-4 sm:px-6 py-10">
+  <div class="resume resume-layout portfolio">
+    <div class="resume-main portfolio-main">
     <LangToggle />
 
-    <header class="mt-6 mb-10">
-      <h1 class="text-4xl font-bold tracking-tight text-slate-900 mb-2">
+    <header class="portfolio-heading mt-6 mb-6">
+      <h1 class="portfolio-title font-bold tracking-tight text-slate-900 mb-2">
         <span class="lang-en">Projects</span>
         <span class="lang-ko">프로젝트</span>
       </h1>
@@ -40,7 +43,7 @@ function splitSummary(html: string) {
     </header>
 
 
-    <ul role="list" class="flex flex-col gap-6">
+    <ul role="list" class="flex flex-col gap-5">
       {projects.map((p) => (
         <li>
           <a
@@ -48,13 +51,13 @@ function splitSummary(html: string) {
             href={p.externalUrl || `/projects/${p.slug}/`}
             target={p.externalUrl ? '_blank' : undefined}
             rel={p.externalUrl ? 'noopener' : undefined}
-            class="group scroll-mt-20 rounded-xl border border-gray-200 bg-white shadow-sm overflow-hidden hover:shadow-md hover:border-blue-300 transition-all flex flex-col md:flex-row"
+            class="group scroll-mt-20 rounded-xl border border-gray-200 bg-white overflow-hidden hover:border-blue-300 transition-all flex flex-col md:flex-row"
           >
-            <div class="aspect-video md:aspect-auto md:w-2/5 md:min-h-[240px] shrink-0 overflow-hidden bg-white flex items-center justify-center p-3 md:border-r md:border-gray-100">
+            <div class="aspect-video md:aspect-auto md:w-2/5 md:min-h-[200px] shrink-0 overflow-hidden bg-white flex items-center justify-center p-3 md:border-r md:border-gray-100">
               <img src={p.thumbnail} alt="" class="w-full h-full object-contain group-hover:scale-[1.02] transition-transform duration-300" />
             </div>
-            <div class="p-5 md:p-6 flex flex-col gap-3 flex-1">
-              <span class="text-[11px] text-slate-400">
+            <div class="p-4 sm:p-5 flex flex-col gap-3 flex-1 min-w-0">
+              <span class="text-sm font-medium text-slate-700 tabular-nums">
                 {p.periodEn && p.periodKo ? (
                   <>
                     <span class="lang-en">{p.periodEn}</span>
@@ -64,7 +67,7 @@ function splitSummary(html: string) {
                   new Date(p.date).toLocaleDateString('en-US', { year: 'numeric', month: 'short' })
                 )}
               </span>
-              <h2 class="text-lg md:text-xl font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors">
+              <h2 class="text-base font-semibold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors">
                 {p.titleKo ? (
                   <>
                     <span class="lang-en">{p.title}</span>
@@ -75,10 +78,10 @@ function splitSummary(html: string) {
               {p.summary && (
                 <>
                   <div class="lang-en">
-                    <p class="text-sm text-slate-500 leading-relaxed text-justify break-keep [&_br]:hidden" set:html={splitSummary(p.summary).en} />
+                    <p class="text-sm text-slate-700 leading-relaxed text-justify break-keep [&_br]:hidden" set:html={splitSummary(p.summary).en} />
                   </div>
                   <div class="lang-ko">
-                    <p class="text-sm text-slate-500 leading-relaxed text-justify break-keep [&_br]:hidden" set:html={splitSummary(p.summary).ko} />
+                    <p class="text-sm text-slate-700 leading-relaxed text-justify break-keep [&_br]:hidden" set:html={splitSummary(p.summary).ko} />
                   </div>
                 </>
               )}
@@ -92,5 +95,6 @@ function splitSummary(html: string) {
         </li>
       ))}
     </ul>
+    </div>
   </div>
 </Layout>

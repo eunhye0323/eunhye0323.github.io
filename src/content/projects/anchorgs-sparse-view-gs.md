@@ -5,11 +5,11 @@ categories: [Generative AI, Gaussian Splatting, 3D Reconstruction]
 thumbnail: /images/anchorgs_teaser.jpg
 summary: |
   <span style="display:block; text-align:justify; word-break:keep-all;">
-  For my master’s thesis, I developed WarpinGS, a Gaussian splatting method that reconstructs 3D surfaces from a few photographs. I warped the input photos into each target view to preserve observed regions and used a generative model to fill only the missing areas. I then selected depth estimates from the synthesized views pixel by pixel to initialize and optimize the Gaussians.
+  I developed WarPinGS, a sparse-view Gaussian splatting method for 3D surface reconstruction as my master’s thesis. By warping real input images into each target view and preserving observed regions in latent space, it restricts generative synthesis strictly to unobserved areas—mitigating hallucinations and improving cross-view consistency. From these consistent pseudo-views, I selectively extracted reliable pixel-wise depth estimates to initialize and optimize the Gaussians without propagating geometric errors.
   </span>
   <br>
   <span style="display:block; text-align:justify; word-break:keep-all;">
-  석사 학위 연구로 몇 장의 사진에서 3D 표면을 복원하는 가우시안 스플래팅 방법인 WarpinGS를 개발했습니다. 입력 사진을 목표 시점으로 워핑해 이미 관측된 영역을 보존하고, 빈 영역만 생성 모델로 채웠습니다. 이렇게 합성한 영상에서 깊이 추정값을 픽셀 단위로 선별해 가우시안 초기화와 최적화에 사용했습니다.
+  석사 학위 연구로 희소 시점(sparse-view) 입력에서 3D 표면을 복원하는 가우시안 스플래팅 기법인 WarPinGS를 개발했습니다. 실제 입력 영상을 목표 시점으로 워핑한 뒤 잠재 공간에서 관측 영역을 고정하고 미관측 영역만 생성하도록 제어하여, 환각 현상을 완화하고 시점 간 일관성을 확보했습니다. 이후 합성된 가상 시점에서 신뢰할 수 있는 깊이 추정값을 픽셀 단위로 선별해 가우시안 초기화와 최적화의 기하학적 오류를 줄였습니다.
   </span>
 badge: "Research"
 accent: "research"

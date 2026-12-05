@@ -5,7 +5,7 @@ categories: [Generative AI, Medical Imaging]
 thumbnail: /images/iitp_synth.png
 summary: |
   <span style="display:block; text-align:justify; word-break:keep-all;">
-  This IITP-funded project uses conditional diffusion to generate future 3D brain MRI scans from current scans and cortical surface meshes. Work included data preprocessing, model conditioning, training, and evaluation. Responsibilities also included designing, building, and maintaining SSTDV, a website for sharing software, datasets, and demonstration cases from participating institutions, using Astro, TypeScript, and Tailwind CSS. Findings from 60 survey responses on medical synthetic data were compiled into a technical report covering user needs and recommendations for further development.
+  I develop conditional diffusion to generate future 3D brain MRI scans from current scans and cortical surface meshes including data preprocessing, model conditioning, training, and evaluation. I also design and develop SSTDV platform, a website for sharing software, datasets, and demonstration cases from participating institutions, using Astro, TypeScript, and Tailwind CSS. Findings from 60 survey responses on medical synthetic data were analyized into a technical report including user needs and recommendations for further development.
   </span>
   <br>
   <span style="display:block; text-align:justify; word-break:keep-all;">
