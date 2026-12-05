@@ -1,0 +1,31 @@
+---
+interface Props {
+  label: string;
+}
+
+const { label } = Astro.props;
+const koreanLabels: Record<string, string> = {
+  'Generative AI': '생성형 AI',
+  'Gaussian Splatting': '가우시안 스플래팅',
+  '3D Gaussian Splatting': '3D 가우시안 스플래팅',
+  '3D Reconstruction': '3D 재구성',
+  'Novel View Synthesis': '새 시점 합성',
+  'Medical Imaging': '의료영상',
+  XR: '확장현실(XR)',
+  AR: '증강현실(AR)',
+  'Media Wall': '미디어월',
+  'Cultural Heritage': '문화유산',
+  Haptics: '햅틱스',
+  HCI: '인간-컴퓨터 상호작용',
+  BCI: '뇌-컴퓨터 인터페이스',
+  Game: '게임',
+  Neurofeedback: '뉴로피드백',
+  Accessibility: '접근성',
+  Education: '교육',
+  Research: '연구',
+  Award: '수상',
+  Project: '프로젝트',
+};
+---
+
+<span lang="en" class="lang-en">{label}</span><span lang="ko" class="lang-ko">{koreanLabels[label] ?? label}</span>

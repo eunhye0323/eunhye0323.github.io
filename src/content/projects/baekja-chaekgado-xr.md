@@ -1,8 +1,17 @@
 ---
 title: "A Generative AI–Based Baekja Painting Style Generation and Multi-User Collaborative Chaekgado Exhibition System"
+titleKo: "백자 제작 및 다중 사용자 XR 책가도 전시 시스템"
 categories: [Generative AI, XR, Media Wall, Cultural Heritage]
 thumbnail: /images/arproj_re.jpg
-summary: '<span style="display:block; text-align:justify; word-break:keep-all;"><strong>Generative AI–based collaborative XR exhibition system for Baekja and Chaekgado.</strong><br>This project developed a multi-user XR framework that converts users’ spoken memories into personalized Baekja surface textures using a pipeline combining Speech-to-Text (STT), Large Language Models (LLM), and generative visual synthesis. The generated textures are applied to virtual porcelain objects and accumulated within a shared Chaekgado-inspired exhibition space, forming a collective “library of memories” where participants collaboratively create and explore cultural artifacts.</span><br><span style="display:block; text-align:justify; word-break:keep-all;"><strong>백자와 책가도를 위한 생성형 AI 기반 협업형 XR 전시 시스템</strong><br>본 프로젝트는 Speech-to-Text(STT), 대형언어모델(LLM), 생성형 시각 합성 파이프라인을 활용하여 사용자의 음성 기억을 개인화된 백자 표면 텍스처로 변환하는 다중 사용자 XR 프레임워크를 개발하였습니다. 생성된 텍스처는 가상 백자 오브젝트에 적용되고, 책가도에서 영감을 받은 가상 전시 공간에 축적되어 참여자들이 함께 기억을 공유하고 문화적 아카이브를 공동 창작하는 협업형 전시 환경을 형성합니다.</span>'
+summary: |
+  <span style="display:block; text-align:justify; word-break:keep-all;">
+  As part of a "Augmented reality" graduate course at Graduate School of Metaverse, KAIST, our team develop a multi-user XR exhibition inspired by Korean white porcelain and traditional chaekgado paintings with MBC C&I.
+  As team lead, I coordinated requirements and scheduling, developed the generative AI pipeline, and integrated it into the XR system. I used speech-to-text to transcribe the memories visitors shared and a large language model to turn those transcripts into image prompts. I then develop a Unity pipeline that maps the generated textures onto the porcelain vessels so visitors can arrange and view them together in XR.
+  </span>
+  <br>
+  <span style="display:block; text-align:justify; word-break:keep-all;">
+  KAIST 메타버스대학원 증강현실 프로젝트 교과목에서 MBC C&I 산학협력 프로젝트로 "백자 제작 및 다중 사용자 XR 책가도 전시 시스템"을 개발했습니다. 팀 리더로서 프로젝트를 총괄하며 생성형 AI 파이프라인을 개발하고 XR 시스템에 통합했습니다. 사용자가 텍스처 생성을 위한 기억을 음성으로 설명하면 STT와 LLM으로 이미지 프롬프트로 변환해 텍스처를 생성하고, 생성 텍스처를 백자에 매핑하는 Unity 파이프라인을 구현해 XR에서 배치하고 감상하도록 연동했습니다.
+  </span>
 badge: "Research"
 accent: "research"
 date: 2025-12-01
@@ -14,7 +23,7 @@ shortTitleKo: "백자·책가도 XR 전시"
 roleEn: "Worked on the speech → LLM → texture generation pipeline"
 roleKo: "음성 → LLM → 텍스처 생성 파이프라인 작업"
 stack: ["STT", "LLM", "Generative PBR textures", "Custom shader", "Multi-user XR"]
-contribution: 60
+contribution: 50
 ---
 
 **Project Period:** 2025.09 – 2025.12 (4 months)<br>**참여 기간:** 2025.09 – 2025.12 (4개월)

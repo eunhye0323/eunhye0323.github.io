@@ -2,22 +2,20 @@
 import { getCollection } from 'astro:content';
 import Layout from '~/layouts/Layout.astro';
 import LangToggle from '~/components/LangToggle.astro';
+import ProjectLabel from '~/components/ProjectLabel.astro';
 import { categoryColor } from '~/utils/categoryColors';
 
-const SECTIONS = [
-  { key: 'multimodal', en: 'Multimodal Generative AI Services', ko: '멀티모달 생성 AI 서비스' },
-  { key: 'research', en: 'Generative Model Research', ko: '생성 모델 연구' },
-  // { key: 'hci', en: 'HCI & XR', ko: 'HCI·XR' },
+const projectOrder = [
+  'anchorgs-sparse-view-gs',
+  'mri-longitudinal-generation',
+  'baekja-chaekgado-xr',
 ];
 
-const entries = await getCollection('projects');
-const projects = entries
-  .filter((e) => !e.data.hidden)
-  .sort((a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime())
-  .map((e) => ({ slug: e.slug, ...e.data }));
-const groups = SECTIONS.map((s) => ({ ...s, items: projects.filter((p) => p.section === s.key) })).filter(
-  (g) => g.items.length,
-);
+const entries = await getCollection('projects', ({ data }) => !data.hidden);
+const projects = projectOrder.flatMap((slug) => {
+  const entry = entries.find((project) => project.slug === slug);
+  return entry ? [{ slug, ...entry.data }] : [];
+});
 
 function splitSummary(html: string) {
   const parts = [...html.matchAll(/<span[^>]*>([\s\S]*?)<\/span>/g)].map((m) => m[1].trim());
@@ -40,70 +38,62 @@ function splitSummary(html: string) {
       </h1>
       <p class="text-sm text-slate-500">
         <span class="lang-en">Generative AI, 2D/3D Representation Reconstruction Research and Projects</span>
-        <span class="lang-ko">생성형 AI, 2D/3D Representation Reconstruction 연구 및 프로젝트</span>
+        <span class="lang-ko">생성형 AI와 2D·3D 표현 및 복원에 관한 연구와 프로젝트</span>
       </p>
     </header>
 
-    {groups.map((g, index) => (
-      <section id={g.key} aria-labelledby={`${g.key}-title`} class:list={["scroll-mt-20", { "mt-16": index > 0 }]}>
-        <h2 id={`${g.key}-title`} class="text-2xl font-bold text-slate-900 mb-5 pb-2 border-b border-gray-200">
-          <span class="lang-en">{g.en}</span>
-          <span class="lang-ko">{g.ko}</span>
-        </h2>
-        <div class="flex flex-col gap-6">
-          {g.items.map((p) => (
-            <a
-              id={p.slug}
-              href={p.externalUrl || `/projects/${p.slug}/`}
-              target={p.externalUrl ? '_blank' : undefined}
-              rel={p.externalUrl ? 'noopener' : undefined}
-              class="group scroll-mt-20 rounded-xl border border-gray-200 bg-white shadow-sm overflow-hidden hover:shadow-md hover:border-blue-300 transition-all flex flex-col md:flex-row"
-            >
-              <div class="aspect-video md:aspect-auto md:w-2/5 md:min-h-[240px] shrink-0 overflow-hidden bg-white flex items-center justify-center p-3 md:border-r md:border-gray-100">
-                <img src={p.thumbnail} alt="" class="w-full h-full object-contain group-hover:scale-[1.02] transition-transform duration-300" />
-              </div>
-              <div class="p-5 md:p-6 flex flex-col gap-3 flex-1">
-                <div class="flex items-center gap-2">
-                  <span class="inline-block px-2 py-0.5 rounded-full bg-blue-100 text-blue-600 text-[10px] font-bold uppercase tracking-wide">{p.badge}</span>
-                  <span class="text-[11px] text-slate-400">
-                    {p.periodEn && p.periodKo ? (
-                      <>
-                        <span class="lang-en">{p.periodEn}</span>
-                        <span class="lang-ko">{p.periodKo}</span>
-                      </>
-                    ) : (
-                      new Date(p.date).toLocaleDateString('en-US', { year: 'numeric', month: 'short' })
-                    )}
-                  </span>
-                </div>
-                <h3 class="text-lg md:text-xl font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors">
-                  {p.titleKo ? (
-                    <>
-                      <span class="lang-en">{p.title}</span>
-                      <span class="lang-ko">{p.titleKo}</span>
-                    </>
-                  ) : p.title}
-                </h3>
-                {p.summary && (
+
+    <ul role="list" class="flex flex-col gap-6">
+      {projects.map((p) => (
+        <li>
+          <a
+            id={p.slug}
+            href={p.externalUrl || `/projects/${p.slug}/`}
+            target={p.externalUrl ? '_blank' : undefined}
+            rel={p.externalUrl ? 'noopener' : undefined}
+            class="group scroll-mt-20 rounded-xl border border-gray-200 bg-white shadow-sm overflow-hidden hover:shadow-md hover:border-blue-300 transition-all flex flex-col md:flex-row"
+          >
+            <div class="aspect-video md:aspect-auto md:w-2/5 md:min-h-[240px] shrink-0 overflow-hidden bg-white flex items-center justify-center p-3 md:border-r md:border-gray-100">
+              <img src={p.thumbnail} alt="" class="w-full h-full object-contain group-hover:scale-[1.02] transition-transform duration-300" />
+            </div>
+            <div class="p-5 md:p-6 flex flex-col gap-3 flex-1">
+              <span class="text-[11px] text-slate-400">
+                {p.periodEn && p.periodKo ? (
                   <>
-                    <div class="lang-en">
-                      <p class="text-sm text-slate-500 leading-relaxed text-justify break-keep [&_br]:hidden" set:html={splitSummary(p.summary).en} />
-                    </div>
-                    <div class="lang-ko">
-                      <p class="text-sm text-slate-500 leading-relaxed text-justify break-keep [&_br]:hidden" set:html={splitSummary(p.summary).ko} />
-                    </div>
+                    <span class="lang-en">{p.periodEn}</span>
+                    <span class="lang-ko">{p.periodKo}</span>
                   </>
+                ) : (
+                  new Date(p.date).toLocaleDateString('en-US', { year: 'numeric', month: 'short' })
                 )}
-                <div class="flex flex-wrap gap-1.5 mt-auto pt-2">
-                  {p.categories.map((c) => (
-                    <span class={`text-[10px] px-2 py-0.5 rounded-full font-medium ${categoryColor(c)}`}>{c}</span>
-                  ))}
-                </div>
+              </span>
+              <h2 class="text-lg md:text-xl font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors">
+                {p.titleKo ? (
+                  <>
+                    <span class="lang-en">{p.title}</span>
+                    <span class="lang-ko">{p.titleKo}</span>
+                  </>
+                ) : p.title}
+              </h2>
+              {p.summary && (
+                <>
+                  <div class="lang-en">
+                    <p class="text-sm text-slate-500 leading-relaxed text-justify break-keep [&_br]:hidden" set:html={splitSummary(p.summary).en} />
+                  </div>
+                  <div class="lang-ko">
+                    <p class="text-sm text-slate-500 leading-relaxed text-justify break-keep [&_br]:hidden" set:html={splitSummary(p.summary).ko} />
+                  </div>
+                </>
+              )}
+              <div class="flex flex-wrap gap-1.5 mt-auto pt-2">
+                {p.categories.map((c) => (
+                  <span class={`text-[10px] px-2 py-0.5 rounded-full font-medium ${categoryColor(c)}`}><ProjectLabel label={c} /></span>
+                ))}
               </div>
-            </a>
-          ))}
-        </div>
-      </section>
-    ))}
+            </div>
+          </a>
+        </li>
+      ))}
+    </ul>
   </div>
 </Layout>
