@@ -57,6 +57,7 @@
     top: 6rem;
     align-self: start;
     margin-top: 3rem;
+    margin-left: 5rem;
     max-height: calc(100dvh - 8rem);
     overflow-y: auto;
     scrollbar-width: thin;
@@ -166,4 +167,13 @@
 }
 .resume .resume-project-period {
   @apply ml-auto shrink-0 whitespace-nowrap text-right text-sm font-medium tabular-nums text-slate-700;
+}
+
+.resume #awards li + li,
+.resume #scholarships li + li {
+  @apply pt-3;
+}
+.resume #awards li,
+.resume #scholarships li {
+  @apply leading-relaxed;
 }

@@ -32,8 +32,6 @@ const {
   descKo,
   sourceEn,
   sourceKo,
-  sourceLabelEn = 'Funded by',
-  sourceLabelKo = '과제 발주 기관',
   href,
   links = [],
   linksAfterItem,
@@ -45,22 +43,26 @@ const {
   <div class="min-w-0 flex-1 text-sm">
     <div class="resume-project-header">
     <h4 class="resume-publication-title">
-      <span class="lang-en">{titleEn}</span>
-      <span class="lang-ko">{titleKo}</span>
+      {href ? (
+        <a href={href} class="hover:text-blue-600 hover:underline underline-offset-4 transition-colors">
+          <span class="lang-en">{titleEn}</span><span class="lang-ko">{titleKo}</span>
+          <span aria-hidden="true" class="ml-1 text-sm text-blue-600">↗</span>
+        </a>
+      ) : (
+        <><span class="lang-en">{titleEn}</span><span class="lang-ko">{titleKo}</span></>
+      )}
+      {contribution !== undefined && (
+        <>{' '}<span class="lang-en">(Contribution {contribution}%)</span><span class="lang-ko">(기여도 {contribution}%)</span></>
+      )}
     </h4>
     <p class="resume-project-period">
       <span class="lang-en">{periodEn}</span><span class="lang-ko">{periodKo}</span>
     </p>
     </div>
-    <p class="text-[13px] leading-relaxed text-slate-600 break-keep">
-      <span class="lang-en">Role: {tasksEn}</span><span class="lang-ko">담당 역할: {tasksKo}</span>
-      {contribution !== undefined && (
-        <>
-          {' '}
-          <span class="whitespace-nowrap"><span class="lang-en">(Contribution {contribution}%)</span><span class="lang-ko">(기여도 {contribution}%)</span></span>
-        </>
-      )}
+    <p class="mb-1 text-xs text-slate-500">
+      <span class="lang-en">{sourceEn}</span><span class="lang-ko">{sourceKo}</span>
     </p>
+
 
     <div class="lang-en">
       <ul class="mt-3 space-y-1 text-sm leading-7 text-slate-700 break-keep">
@@ -110,13 +112,6 @@ const {
         ))}
       </ul>
     </div>
-    <div class="mt-3 flex flex-wrap items-baseline gap-x-4 gap-y-1 text-xs leading-relaxed text-slate-600">
-      <span><span class="lang-en">{sourceLabelEn}: {sourceEn}</span><span class="lang-ko">{sourceLabelKo}: {sourceKo}</span></span>
-      {href && (
-        <a href={href} class="font-medium text-blue-600 hover:underline underline-offset-2">
-          <span class="lang-en">View project →</span><span class="lang-ko">프로젝트 자세히 보기 →</span>
-        </a>
-      )}
-    </div>
+
   </div>
 </article>

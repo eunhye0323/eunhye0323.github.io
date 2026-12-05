@@ -69,14 +69,6 @@ const projectPreviews = projectOrder.flatMap((slug) => {
           <span class="lang-ko">2D/3D 생성 모델 연구를 기반으로 멀티모달 AI 서비스를 개발하는 KAIST 전산학부 석사과정 최은혜입니다.</span>
         </p>
 
-        <!--
-        <p class="lang-en text-sm leading-relaxed text-slate-800 [word-break:keep-all]">
-          I am an M.S. student at the School of Computing in KAIST, conducting research on 2D/3D generative AI at the Computer Graphics and Visualization Lab. My work focuses on generating 3D scenes and content from a limited number of 2D images captured in real environments, using diffusion models and Gaussian Splatting, and I am also interested in developing VR/AR applications that build on these techniques.
-        </p>
-        <p class="lang-ko text-sm leading-relaxed text-slate-800 [word-break:keep-all]">
-          저는 KAIST 전산학부 석사과정에 재학 중이며, Computer Graphics and Visualization 연구실에서 2D/3D 생성형 AI를 연구하고 있습니다. 특히 실제 환경에서 촬영된 제한된 수의 2D 이미지로부터 Diffusion Model과 Gaussian Splatting을 활용해 3D 공간과 콘텐츠를 생성하는 연구를 수행하고 있으며, 이를 접목한 VR/AR 애플리케이션 개발에도 관심을 두고 있습니다.
-        </p>
-        -->
         <p class="lang-en text-sm leading-relaxed text-slate-800 [word-break:keep-all]">
           I am an M.S. student at the School of Computing in KAIST, researching 3D Reconstruction from sparse input views using Diffusion models and Gaussian Splatting at the Computer Graphics and Visualization Lab. I have also worked on training and evaluating image-conditioned generative models for medical image synthesis, developing a RAG chatbot that combines voice and image inputs, and building a generative AI-based XR exhibition system.
         </p>
@@ -88,16 +80,16 @@ const projectPreviews = projectOrder.flatMap((slug) => {
 
 
     <!-- ── INTERESTS + SKILLS ───────────────────────────── -->
-    <section id="expertise" aria-label="Expertise and skills" class="mt-10">
+    <section id="expertise" aria-label="Expertise and skills" class="mt-6">
       <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
       <div class="rounded-xl border border-gray-200 bg-white shadow-sm overflow-hidden">
-        <div class="bg-blue-600 px-5 py-2.5">
+        <div class="bg-blue-600 px-4 py-2">
           <h3 class="text-sm font-bold uppercase tracking-wider text-white">
             <span class="lang-en">Expertise</span>
             <span class="lang-ko">전문 분야</span>
           </h3>
         </div>
-        <ul class="p-5 space-y-2.5 text-base leading-relaxed text-slate-800">
+        <ul class="p-4 space-y-1.5 text-base leading-relaxed text-slate-800">
           <li class="flex gap-2">
             <span class="mt-2.5 flex-shrink-0 w-1.5 h-1.5 rounded-full bg-blue-500"></span>
             <span>
@@ -123,13 +115,13 @@ const projectPreviews = projectOrder.flatMap((slug) => {
       </div>
 
       <div class="rounded-xl border border-gray-200 bg-white shadow-sm overflow-hidden">
-        <div class="bg-blue-500 px-5 py-2.5">
+        <div class="bg-blue-500 px-4 py-2">
           <h3 class="text-sm font-bold uppercase tracking-wider text-white">
             <span class="lang-en">Skills</span>
             <span class="lang-ko">기술 스택</span>
           </h3>
         </div>
-        <ul class="p-5 space-y-2 text-base leading-relaxed text-slate-800">
+        <ul class="p-4 space-y-1 text-base leading-relaxed text-slate-800">
           <li>
             <strong class="text-slate-800">
               <span class="lang-en">ML / DL:</span>
@@ -288,13 +280,11 @@ const projectPreviews = projectOrder.flatMap((slug) => {
                 "Synthesized longitudinal brain MRI with a conditional diffusion model that applies image conditions to a text-based LDM.",
                 "Developed SSTDV with Astro and TypeScript, bringing together 14 open-source software packages, 7 datasets, and 2 demonstration cases.",
                 "Linked feature descriptions to their source repositories and automated builds and deployment with GitHub Actions CI/CD.",
-                "Designed a survey to assess perceptions of synthetic data use, analyzed responses from 60 medical imaging and AI researchers, and prepared a technical document for inclusion in the project’s final annual report.",
               ]}
               descKo={[
                 "텍스트 기반 LDM에 이미지 조건을 적용한 Conditional Diffusion Model로 종단 뇌 MRI를 합성",
                 "공개 SW 14건, 데이터셋 7건, 실증 사례 2건을 통합한 SSTDV를 Astro, TypeScript로 개발",
                 "기능 설명과 원본 저장소를 연결하고 GitHub Actions 기반 CI/CD로 빌드와 배포를 자동화",
-                "합성데이터 활용 인식 조사를 위한 설문을 기획하고, 의료영상 및 AI 연구자 60명의 응답을 분석해 과제 최종 연차보고서에 반영할 기술 문서를 작성",
               ]}
               sourceEn="Institute of Information & Communications Technology Planning & Evaluation (IITP)"
               sourceKo="정보통신기획평가원(IITP)"
@@ -529,7 +519,7 @@ const projectPreviews = projectOrder.flatMap((slug) => {
             <h4 class="resume-publication-title">The Effects of Personalisation in Exergames: A Systematic Review</h4>
             <p class="text-slate-800 mb-0.5">Dominik Lange-Nawka, Elliott Wen, <strong>Eunhye Choi</strong>, Jinah Park, Burkhard C. Wünsche</p>
             <p class="text-sm text-slate-600">
-              User Modeling and User-Adapted Interaction <span class="font-semibold text-slate-500">(IF 4.5)</span> ·
+              User Modeling and User-Adapted Interaction <span class="font-semibold text-slate-500">(IF 4.5)</span>,
               <span class="lang-en">In Press</span><span class="lang-ko">게재 승인 및 출판 예정</span>
             </p>
           </div>
@@ -564,50 +554,69 @@ const projectPreviews = projectOrder.flatMap((slug) => {
     <!-- ── AWARDS + TRAINING ─────────────────────────────── -->
     <section id="awards" aria-labelledby="awards-title" class="resume-section flex flex-col">
       <ResumeSectionHeading {...resumeSections[3]} />
-      <div class="flex-1 rounded-xl border border-gray-200 bg-white shadow-sm p-5">
-        <ul class="space-y-2.5 text-sm text-slate-800">
-          <li class="flex gap-3">
-            <span class="flex-shrink-0 font-bold text-slate-900 w-12">2024</span>
-            <span>
-              <span class="lang-en">Virtual Convergence Service Developer Competition, Woongjin ThinkBig Award, 3rd Place</span>
-              <span class="lang-ko">가상융합 서비스 개발자 경진대회, 웅진씽크빅 특별상, 3위</span>
-            </span>
+      <div class="flex-1 rounded-xl border border-gray-200 bg-white shadow-sm p-4">
+        <ul class="space-y-2 text-sm text-slate-800">
+          <li>
+            <div class="flex items-baseline justify-between gap-4">
+              <h3 class="min-w-0 text-base font-bold text-slate-900">
+                <span class="lang-en">Virtual Convergence Service Developer Competition - Woongjin ThinkBig Award (3rd Place)</span>
+                <span class="lang-ko">가상융합 서비스 개발자 경진대회 - 웅진씽크빅 특별상(3위)</span>
+              </h3>
+              <span class="shrink-0 text-sm font-semibold text-slate-700 tabular-nums">2024</span>
+            </div>
+            <p class="mt-1 text-xs text-slate-500"><span class="lang-en">National IT Industry Promotion Agency</span><span class="lang-ko">정보통신산업진흥원</span></p>
           </li>
-          <li class="flex gap-3">
-            <span class="flex-shrink-0 font-bold text-slate-900 w-12">2023</span>
-            <span>
-              <span class="lang-en">XR Device Content Makeathon, NIPA President's Award, 2nd Place</span>
-              <span class="lang-ko">XR 디바이스 콘텐츠 메이커톤, 정보통신산업진흥원장상, 2위</span>
-            </span>
+          <li>
+            <div class="flex items-baseline justify-between gap-4">
+              <h3 class="min-w-0 text-base font-bold text-slate-900">
+                <span class="lang-en">XR Device Content Makeathon - NIPA President's Award (2nd Place)</span>
+                <span class="lang-ko">XR 디바이스 콘텐츠 메이커톤 - 정보통신산업진흥원장상(2위)</span>
+              </h3>
+              <span class="shrink-0 text-sm font-semibold text-slate-700 tabular-nums">2023</span>
+            </div>
+            <p class="mt-1 text-xs text-slate-500"><span class="lang-en">National IT Industry Promotion Agency</span><span class="lang-ko">정보통신산업진흥원</span></p>
           </li>
-          <li class="flex gap-3">
-            <span class="flex-shrink-0 font-bold text-slate-900 w-12">2023</span>
-            <span>
-              <span class="lang-en">Korea Game Society Spring Conference, Excellent Paper Award</span>
-              <span class="lang-ko">한국게임학회 춘계학술대회, 우수논문상</span>
-            </span>
+          <li>
+            <div class="flex items-baseline justify-between gap-4">
+              <h3 class="min-w-0 text-base font-bold text-slate-900">
+                <span class="lang-en">Korea Game Society Spring Conference - Excellent Paper Award</span>
+                <span class="lang-ko">한국게임학회 춘계학술대회 - 우수논문상</span>
+              </h3>
+              <span class="shrink-0 text-sm font-semibold text-slate-700 tabular-nums">2023</span>
+            </div>
+            <p class="mt-1 text-xs text-slate-500"><span class="lang-en">Korea Game Society</span><span class="lang-ko">한국게임학회</span></p>
           </li>
-          <li class="flex gap-3">
-            <span class="flex-shrink-0 font-bold text-slate-900 w-12">2022</span>
-            <span>
-              <span class="lang-en">Gyeonggi Culture Technology Academy, Grand Award, 1st Place</span>
-              <span class="lang-ko">경기 문화기술 아카데미, 대상, 1위</span>
-            </span>
+          {/*
+          <li>
+            <div class="flex items-baseline justify-between gap-4">
+              <h3 class="min-w-0 text-base font-bold text-slate-900">
+                <span class="lang-en">Gyeonggi Culture Technology Academy - Grand Award (1st Place)</span>
+                <span class="lang-ko">경기 문화기술 아카데미 - 대상(1위)</span>
+              </h3>
+              <span class="shrink-0 text-sm font-semibold text-slate-700 tabular-nums">2022</span>
+            </div>
+
           </li>
-          <li class="flex gap-3">
-            <span class="flex-shrink-0 font-bold text-slate-900 w-12">2022</span>
-            <span>
-              <span class="lang-en">Gyeonggi Metaverse Academy, Excellence Award, 2nd Place</span>
-              <span class="lang-ko">경기 메타버스 아카데미, 우수상, 2위</span>
-            </span>
+          */}
+          {/*
+          <li>
+            <div class="flex items-baseline justify-between gap-4">
+              <h3 class="min-w-0 text-base font-bold text-slate-900">
+                <span class="lang-en">Gyeonggi Metaverse Academy - Excellence Award (2nd Place)</span>
+                <span class="lang-ko">경기 메타버스 아카데미 - 우수상(2위)</span>
+              </h3>
+              <span class="shrink-0 text-sm font-semibold text-slate-700 tabular-nums">2022</span>
+            </div>
+
           </li>
+          */}
         </ul>
       </div>
     </section>
 
     <section id="training" aria-labelledby="training-title" class="resume-section flex flex-col">
       <ResumeSectionHeading {...resumeSections[4]} />
-      <div class="flex-1 rounded-xl border border-gray-200 bg-white p-5">
+      <div class="flex-1 rounded-xl border border-gray-200 bg-white p-4">
         <article>
           <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2">
             <h3 class="text-base font-bold text-slate-900">
@@ -619,16 +628,18 @@ const projectPreviews = projectOrder.flatMap((slug) => {
               <span class="lang-ko">2026.10 – 현재 (3개월)</span>
             </span>
           </div>
-          <p class="mt-2 text-xs text-slate-500">
+          <div class="mt-1 text-sm leading-relaxed text-slate-600">
+          <p class="mb-1 text-xs text-slate-500">
             <span class="lang-en">Ministry of Science and ICT, Innovation Academy</span>
             <span class="lang-ko">과학기술정보통신부, 이노베이션아카데미</span>
           </p>
-          <p class="mt-3 text-sm leading-7 text-slate-700">
+          <span>
             <span class="lang-en">Docker builds and deployment, and Python programming including CNN kernel operations.</span>
             <span class="lang-ko">Docker 빌드 및 배포, CNN 커널 연산을 포함한 Python 프로그래밍 학습</span>
-          </p>
+          </span>
+          </div>
         </article>
-        <article class="mt-6 border-t border-gray-200 pt-6">
+        <article class="mt-3 border-t border-gray-200 pt-3">
           <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2">
             <h3 class="text-base font-bold text-slate-900">
               <span class="lang-en">LG Aimers, 8th Cohort</span>
@@ -639,15 +650,17 @@ const projectPreviews = projectOrder.flatMap((slug) => {
               <span class="lang-ko">2026.01 – 2026.02 (2개월)</span>
             </span>
           </div>
-          <p class="mt-2 text-xs text-slate-500">
+          <div class="mt-1 text-sm leading-relaxed text-slate-600">
+          <p class="mb-1 text-xs text-slate-500">
             <span class="lang-en">LG Group, LG AI Research</span>
             <span class="lang-ko">LG그룹, LG AI Research</span>
           </p>
-          <div class="lang-en">
-            <p class="mt-4 text-sm leading-7 text-slate-700">EXAONE 4.5 model compression, with comparison and validation of model performance and resource efficiency.</p>
-          </div>
-          <div class="lang-ko">
-            <p class="mt-4 text-sm leading-7 text-slate-700">EXAONE 4.5 모델 경량화 수행, 모델 성능과 자원 효율 비교 및 검증</p>
+          <span class="lang-en">
+            <span>EXAONE 4.5 model compression, with comparison and validation of model performance and resource efficiency.</span>
+          </span>
+          <span class="lang-ko">
+            <span>EXAONE 4.5 모델 경량화 수행, 모델 성능과 자원 효율 비교 및 검증</span>
+          </span>
           </div>
         </article>
       </div>
@@ -691,34 +704,30 @@ const projectPreviews = projectOrder.flatMap((slug) => {
 
     <section id="scholarships" aria-labelledby="scholarships-title" class="resume-section flex flex-col">
       <ResumeSectionHeading {...resumeSections[5]} />
-      <div class="flex-1 rounded-xl border border-gray-200 bg-white shadow-sm p-5">
-        <ul class="space-y-4 text-sm text-slate-800">
+      <div class="flex-1 rounded-xl border border-gray-200 bg-white shadow-sm p-4">
+        <ul class="space-y-3 text-sm text-slate-800">
           <li>
-            <h3 class="text-base font-bold text-slate-900 leading-relaxed">
+            <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1"><h3 class="text-base font-bold text-slate-900 leading-relaxed">
               <span class="lang-en">2025, 2026 National Excellent Scholarship for STEM</span>
               <span class="lang-ko">2025, 2026 이공계 석사우수장학</span>
-            </h3>
-            <p>
+            </h3><p class="text-xs text-slate-500">
+              <span class="lang-en">Oct 2025 – Aug 2026 (11 months)</span>
+              <span class="lang-ko">2025.10 – 2026.08 (11개월)</span>
+            </p></div><p>
               <span class="lang-en">Korea Student Aid Foundation (KOSAF)</span>
               <span class="lang-ko">한국장학재단 (KOSAF) 지원</span>
             </p>
-            <p class="text-xs text-slate-500">
-              <span class="lang-en">Oct 2025 – Aug 2026 (11 months)</span>
-              <span class="lang-ko">2025.10 – 2026.08 (11개월)</span>
-            </p>
           </li>
           <li>
-            <h3 class="text-base font-bold text-slate-900 leading-relaxed">
+            <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1"><h3 class="text-base font-bold text-slate-900 leading-relaxed">
               <span class="lang-en">KB Dream Wave 2030 Talent Development (A-Track)</span>
               <span class="lang-ko">KB Dream Wave 2030 인재육성장학 (A-트랙)</span>
-            </h3>
-            <p>
-              <span class="lang-en">KB Financial Group (Sapiens 4.0)</span>
-              <span class="lang-ko">KB금융그룹 (사피엔스 4.0) 지원</span>
-            </p>
-            <p class="text-xs text-slate-500">
+            </h3><p class="text-xs text-slate-500">
               <span class="lang-en">Jul 2022 – Dec 2022 (6 months)</span>
               <span class="lang-ko">2022.07 – 2022.12 (6개월)</span>
+            </p></div><p>
+              <span class="lang-en">KB Financial Group (Sapiens 4.0)</span>
+              <span class="lang-ko">KB금융그룹 (사피엔스 4.0) 지원</span>
             </p>
           </li>
         </ul>
