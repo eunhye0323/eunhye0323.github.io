@@ -45,15 +45,15 @@ const projectPreviews = projectOrder.flatMap((slug) => {
     <LangToggle />
 
     <!-- ── HERO ─────────────────────────────────────────── -->
-    <header class="grid grid-cols-1 md:grid-cols-[200px_1fr] gap-8 items-start mt-6 mb-4">
-      <div class="flex flex-col gap-3 max-w-[200px]">
+    <header class="grid grid-cols-1 md:grid-cols-[180px_1fr] gap-8 items-start mt-6 mb-4">
+      <div class="flex flex-col gap-3 max-w-[180px]">
         <img
           src="/images/eunhyechoi_profile.jpg"
           alt="Eunhye Choi"
           class="w-full aspect-[3/4] object-cover rounded-2xl border border-gray-200 shadow-sm"
         />
         <div class="flex justify-center gap-2">
-          <a href="mailto:eunhye0323@ac.kr" class="flex-1 inline-flex items-center justify-center px-3 py-1.5 rounded-full border border-gray-300 text-xs text-slate-800 hover:border-blue-500 hover:text-blue-600 transition-colors">Email</a>
+          <a href="mailto:eunhye0323@kaist.ac.kr" class="flex-1 inline-flex items-center justify-center px-3 py-1.5 rounded-full border border-gray-300 text-xs text-slate-800 hover:border-blue-500 hover:text-blue-600 transition-colors">Email</a>
           <a href="https://www.linkedin.com/in/eunhye8348/" target="_blank" class="flex-1 inline-flex items-center justify-center px-3 py-1.5 rounded-full border border-gray-300 text-xs text-slate-800 hover:border-blue-500 hover:text-blue-600 transition-colors">LinkedIn</a>
         </div>
       </div>
@@ -82,7 +82,7 @@ const projectPreviews = projectOrder.flatMap((slug) => {
     <!-- ── INTERESTS + SKILLS ───────────────────────────── -->
     <section id="expertise" aria-label="Expertise and skills" class="mt-6">
       <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-      <div class="w-[calc(100%-10px)] justify-self-center rounded-xl border border-gray-200 bg-white shadow-sm overflow-hidden">
+      <div class="w-[calc(100%-22px)] justify-self-center rounded-xl border border-gray-200 bg-white shadow-sm overflow-hidden">
         <div class="bg-blue-600 px-4 py-2">
           <h3 class="text-base font-bold uppercase tracking-wider text-white">
             <span class="lang-en">Expertise</span>
@@ -114,7 +114,7 @@ const projectPreviews = projectOrder.flatMap((slug) => {
         </ul>
       </div>
 
-      <div class="w-[calc(100%-10px)] justify-self-center rounded-xl border border-gray-200 bg-white shadow-sm overflow-hidden">
+      <div class="w-[calc(100%-22px)] justify-self-center md:-translate-x-4 rounded-xl border border-gray-200 bg-white shadow-sm overflow-hidden">
         <div class="bg-blue-500 px-4 py-2">
           <h3 class="text-base font-bold uppercase tracking-wider text-white">
             <span class="lang-en">Skills</span>
@@ -124,13 +124,6 @@ const projectPreviews = projectOrder.flatMap((slug) => {
         <ul class="p-4 space-y-1 text-sm leading-relaxed text-slate-800">
           <li>
             <strong class="text-slate-800">
-              <span class="lang-en">ML / DL:</span>
-              <span class="lang-ko">머신러닝 / 딥러닝:</span>
-            </strong>
-            PyTorch
-          </li>
-          <li>
-            <strong class="text-slate-800">
               <span class="lang-en">Programming:</span>
               <span class="lang-ko">프로그래밍:</span>
             </strong>
@@ -138,10 +131,10 @@ const projectPreviews = projectOrder.flatMap((slug) => {
           </li>
           <li>
             <strong class="text-slate-800">
-              <span class="lang-en">Systems:</span>
-              <span class="lang-ko">시스템 / 개발:</span>
+              <span class="lang-en">Development Environment / Tools:</span>
+              <span class="lang-ko">개발 환경/도구:</span>
             </strong>
-            Linux, Git, Docker
+            PyTorch, Linux, Git, Docker
           </li>
           <li>
             <strong class="text-slate-800">
@@ -781,16 +774,26 @@ const projectPreviews = projectOrder.flatMap((slug) => {
     const alignDescription = () => {
       cancelAnimationFrame(frame);
       frame = requestAnimationFrame(() => {
-        const visibleText = Array.from(summary.children).find(
-          (element) => getComputedStyle(element).display !== 'none',
-        );
-        if (!visibleText) return;
+        const englishText = summary.querySelector('.lang-en');
+        if (!englishText) return;
+        // Measure English even while the Korean version is displayed.
+        const measurement = summary.cloneNode(false) as HTMLElement;
+        measurement.removeAttribute('id');
+        measurement.setAttribute('aria-hidden', 'true');
+        Object.assign(measurement.style, {
+          position: 'absolute', visibility: 'hidden', pointerEvents: 'none',
+          width: `${summary.clientWidth}px`, maxWidth: 'none',
+        });
+        const text = document.createElement('span');
+        text.textContent = englishText.textContent;
+        measurement.append(text);
+        summary.parentElement?.append(measurement);
         const range = document.createRange();
-        range.selectNodeContents(visibleText);
+        range.selectNodeContents(text);
         const lines = Array.from(range.getClientRects());
-        if (!lines.length) return;
         const rightEdge = Math.max(...lines.map((line) => line.right));
-        const width = Math.min(summary.clientWidth, rightEdge - summary.getBoundingClientRect().left);
+        const width = Math.min(summary.clientWidth, rightEdge - measurement.getBoundingClientRect().left);
+        measurement.remove();
         if (width > 0) descriptions?.forEach((element) => {
           element.style.maxWidth = `${width}px`;
         });

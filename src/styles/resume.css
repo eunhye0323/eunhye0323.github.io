@@ -179,3 +179,27 @@
 .resume #scholarships li {
   @apply leading-relaxed;
 }
+
+/* Consistent, slightly smaller resume typography without changing spacing. */
+.resume [class~="text-4xl"] { font-size: 34px; }
+.resume [class~="text-base"] { font-size: 14px; }
+.resume [class~="text-sm"] { font-size: 13px; }
+.resume [class~="text-xs"] { font-size: 11px; }
+.resume [class~="text-[10px]"] { font-size: 9px; }
+.resume .resume-section-heading h2 { font-size: 22px; }
+.resume .resume-section-number { font-size: 13px; }
+.resume .resume-subtitle { font-size: 16px; }
+.resume .resume-lab-header .resume-subtitle,
+.resume .resume-publication-category { font-size: 18px; }
+.resume .resume-period,
+.resume .resume-publication-title { font-size: 14px; }
+.resume .resume-project-period { font-size: 13px; }
+.resume .resume-publication-number,
+.resume .resume-toc-label { font-size: 11px; }
+.resume .resume-toc a,
+.resume .resume-mobile-contents > summary { font-size: 13px; }
+.resume .resume-toc-index { font-size: 10px; }
+@media (min-width: 640px) {
+  .resume .resume-section-heading h2 { font-size: 26px; }
+  .resume .resume-subtitle { font-size: 18px; }
+}
