@@ -1,11 +1,11 @@
 ---
-title: "A Generative AI–Based Baekja Painting Style Generation and Multi-User Collaborative Chaekgado Exhibition System"
+title: "Generative AI–Based Baekja Painting Style Generation and Multi-User Collaborative Chaekgado Exhibition System"
 titleKo: "백자 제작 및 다중 사용자 XR 책가도 전시 시스템"
 categories: [Generative AI, XR, Media Wall, Cultural Heritage]
 thumbnail: /images/arproj_re.jpg
 summary: |
   <span style="display:block; text-align:justify; word-break:keep-all;">
-  I develop a multi-user XR exhibition inspired by Korean white porcelain and traditional chaekgado paintings with MBC C&I as part of a "Augmented reality" course at Graduate School of Metaverse, KAIST.
+  We proposed a multi-user XR exhibition inspired by Korean white porcelain and traditional chaekgado paintings with MBC C&I as part of a "Augmented reality" course at Graduate School of Metaverse, KAIST.
   As team lead, I developed the generative AI pipeline, and integrated it into the XR system. I used speech-to-text to transcribe the memories visitors shared and a large language model to turn those transcripts into image prompts. I then develop a Unity pipeline that maps the generated textures from generative model onto the porcelain vessels so visitors can arrange and view them together in XR.
   </span>
   <br>

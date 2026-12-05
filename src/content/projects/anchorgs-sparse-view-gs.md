@@ -4,12 +4,13 @@ titleKo: "관측 영상 기반 가상 시점 생성 및 감독을 활용한 희�
 categories: [Generative AI, Gaussian Splatting, 3D Reconstruction]
 thumbnail: /images/anchorgs_teaser.jpg
 summary: |
+summary: |
   <span style="display:block; text-align:justify; word-break:keep-all;">
-  I developed WarPinGS, a sparse-view Gaussian splatting method for 3D surface reconstruction as my master’s thesis. By warping real input images into each target view and preserving observed regions in latent space, it restricts generative synthesis strictly to unobserved areas—mitigating hallucinations and improving cross-view consistency. From these consistent pseudo-views, I selectively extracted reliable pixel-wise depth estimates to initialize and optimize the Gaussians without propagating geometric errors.
+  I proposed WarPinGS, a sparse-view Gaussian splatting method for 3D surface reconstruction as my master’s thesis. By warping real input images into each target view and preserving observed regions in latent space, it guides generative synthesis to complete unobserved areas, mitigating hallucinations and improving cross-view consistency. From these consistent pseudo-views, I selectively extracted pixel-wise depth estimates to initialize and optimize the Gaussians without propagating geometric errors.
   </span>
   <br>
   <span style="display:block; text-align:justify; word-break:keep-all;">
-  석사 학위 연구로 희소 시점(sparse-view) 입력에서 3D 표면을 복원하는 가우시안 스플래팅 기법인 WarPinGS를 개발했습니다. 실제 입력 영상을 목표 시점으로 워핑한 뒤 잠재 공간에서 관측 영역을 고정하고 미관측 영역만 생성하도록 제어하여, 환각 현상을 완화하고 시점 간 일관성을 확보했습니다. 이후 합성된 가상 시점에서 신뢰할 수 있는 깊이 추정값을 픽셀 단위로 선별해 가우시안 초기화와 최적화의 기하학적 오류를 줄였습니다.
+  WarPinGS는 석사 학위 연구로 설계한 희소 시점(sparse-view) 기반의 3D 표면 복원 가우시안 스플래팅 프레임워크입니다. 생성 모델이 이미 관측된 영역까지 변형하거나 환각 현상을 유발하는 문제를 막기 위해, 실제 입력 이미지를 목표 시점으로 워핑하고 잠재 공간(latent space)에서 관측 영역을 고정한 채 미관측 영역만 생성하도록 제어했습니다. 이를 통해 시점 간 일관성을 확보하고, 합성된 영상에서 신뢰도 높은 깊이 추정값을 픽셀 단위로 선별해 가우시안의 초기화와 최적화에 활용했습니다.
   </span>
 badge: "Research"
 accent: "research"
