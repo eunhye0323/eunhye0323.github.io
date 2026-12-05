@@ -47,9 +47,11 @@
 @media (min-width: 1280px) {
   .resume-layout {
     display: grid;
-    grid-template-columns: 240px minmax(0, 1fr);
-    gap: 3rem;
+    grid-template-columns: 192px minmax(0, 1fr);
+    gap: 2rem;
     max-width: 1240px;
+    position: relative;
+    left: -24px;
   }
   .resume .resume-sidebar {
     display: block;
@@ -57,7 +59,7 @@
     top: 6rem;
     align-self: start;
     margin-top: 3rem;
-    margin-left: 5rem;
+    margin-left: 3rem;
     max-height: calc(100dvh - 8rem);
     overflow-y: auto;
     scrollbar-width: thin;

@@ -59,20 +59,20 @@ const projectPreviews = projectOrder.flatMap((slug) => {
       </div>
 
       <div class="min-w-0">
-        <h1 class="text-4xl md:text-5xl font-bold tracking-tight text-slate-900 mb-3">
+        <h1 class="text-4xl font-bold tracking-tight text-slate-900 mb-3">
           <span class="lang-en">Eunhye Choi</span>
           <span class="lang-ko">최은혜</span>
         </h1>
 
-        <p class="text-base font-medium text-blue-600 mb-4">
+        <p id="intro-summary" class="text-base font-medium text-blue-600 mb-4">
           <span class="lang-en">M.S. student in Computer Science at KAIST, developing multimodal AI services based on research in 2D/3D generative models.</span>
           <span class="lang-ko">2D/3D 생성 모델 연구를 기반으로 멀티모달 AI 서비스를 개발하는 KAIST 전산학부 석사과정 최은혜입니다.</span>
         </p>
 
-        <p class="lang-en text-sm leading-relaxed text-slate-800 [word-break:keep-all]">
+        <p class="lang-en text-base leading-relaxed text-slate-800 text-justify [word-break:keep-all]">
           I am an M.S. student at the School of Computing in KAIST, researching 3D Reconstruction from sparse input views using Diffusion models and Gaussian Splatting at the Computer Graphics and Visualization Lab. I have also worked on training and evaluating image-conditioned generative models for medical image synthesis, developing a RAG chatbot that combines voice and image inputs, and building a generative AI-based XR exhibition system.
         </p>
-        <p class="lang-ko text-sm leading-relaxed text-slate-800 [word-break:keep-all]">
+        <p class="lang-ko text-base leading-relaxed text-slate-800 text-justify [word-break:keep-all]">
           KAIST Computer Graphics and Visualization 연구실에서 Diffusion Model과 Gaussian Splatting을 활용해 제한된 수의 이미지로부터 3D 공간을 재구성하는 기술을 연구하고 있습니다. 이미지 조건부 생성 모델을 활용한 의료영상 합성 모델 학습 및 평가, 음성 및 이미지 입력을 결합한 RAG 챗봇, 생성형 AI 기반 XR 전시 시스템 등을 개발해왔습니다.
         </p>
       </div>
@@ -82,30 +82,30 @@ const projectPreviews = projectOrder.flatMap((slug) => {
     <!-- ── INTERESTS + SKILLS ───────────────────────────── -->
     <section id="expertise" aria-label="Expertise and skills" class="mt-6">
       <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-      <div class="rounded-xl border border-gray-200 bg-white shadow-sm overflow-hidden">
+      <div class="w-[calc(100%-10px)] justify-self-center rounded-xl border border-gray-200 bg-white shadow-sm overflow-hidden">
         <div class="bg-blue-600 px-4 py-2">
-          <h3 class="text-sm font-bold uppercase tracking-wider text-white">
+          <h3 class="text-base font-bold uppercase tracking-wider text-white">
             <span class="lang-en">Expertise</span>
             <span class="lang-ko">전문 분야</span>
           </h3>
         </div>
-        <ul class="p-4 space-y-1.5 text-base leading-relaxed text-slate-800">
+        <ul class="p-4 space-y-1.5 text-sm leading-relaxed text-slate-800">
           <li class="flex gap-2">
-            <span class="mt-2.5 flex-shrink-0 w-1.5 h-1.5 rounded-full bg-blue-500"></span>
+            <span class="mt-2 flex-shrink-0 w-1.5 h-1.5 rounded-full bg-blue-500"></span>
             <span>
               <span class="lang-en">LLMs/VLMs</span>
               <span class="lang-ko">대규모 언어 모델(LLMs) / 비전 언어 모델(VLMs)</span>
             </span>
           </li>
           <li class="flex gap-2">
-            <span class="mt-2.5 flex-shrink-0 w-1.5 h-1.5 rounded-full bg-blue-500"></span>
+            <span class="mt-2 flex-shrink-0 w-1.5 h-1.5 rounded-full bg-blue-500"></span>
             <span>
               <span class="lang-en">2D/3D Generative Models (Diffusion Models)</span>
               <span class="lang-ko">2D/3D 생성 모델(Diffusion Models)</span>
             </span>
           </li>
           <li class="flex gap-2">
-            <span class="mt-2.5 flex-shrink-0 w-1.5 h-1.5 rounded-full bg-blue-500"></span>
+            <span class="mt-2 flex-shrink-0 w-1.5 h-1.5 rounded-full bg-blue-500"></span>
             <span>
               <span class="lang-en">Neural Rendering &amp; 3D Reconstruction (3D Gaussian Splatting)</span>
               <span class="lang-ko">뉴럴 렌더링 및 3D 재구성(Gaussian Splatting)</span>
@@ -114,14 +114,14 @@ const projectPreviews = projectOrder.flatMap((slug) => {
         </ul>
       </div>
 
-      <div class="rounded-xl border border-gray-200 bg-white shadow-sm overflow-hidden">
+      <div class="w-[calc(100%-10px)] justify-self-center rounded-xl border border-gray-200 bg-white shadow-sm overflow-hidden">
         <div class="bg-blue-500 px-4 py-2">
-          <h3 class="text-sm font-bold uppercase tracking-wider text-white">
+          <h3 class="text-base font-bold uppercase tracking-wider text-white">
             <span class="lang-en">Skills</span>
             <span class="lang-ko">기술 스택</span>
           </h3>
         </div>
-        <ul class="p-4 space-y-1 text-base leading-relaxed text-slate-800">
+        <ul class="p-4 space-y-1 text-sm leading-relaxed text-slate-800">
           <li>
             <strong class="text-slate-800">
               <span class="lang-en">ML / DL:</span>
@@ -178,7 +178,7 @@ const projectPreviews = projectOrder.flatMap((slug) => {
               <span class="lang-ko">2024.09 – 현재</span>
             </span>
           </div>
-          <ul class="space-y-1.5 text-sm text-slate-800">
+          <ul class="space-y-1.5 text-base text-slate-800">
             <li class="flex gap-2">
               <span class="mt-1.5 flex-shrink-0 w-1.5 h-1.5 rounded-full bg-blue-500"></span>
               <span>
@@ -207,7 +207,7 @@ const projectPreviews = projectOrder.flatMap((slug) => {
               <span class="lang-ko">2020.03 – 2024.08</span>
             </span>
           </div>
-          <ul class="space-y-1.5 text-sm text-slate-800">
+          <ul class="space-y-1.5 text-base text-slate-800">
             <li class="flex gap-2">
               <span class="mt-1.5 flex-shrink-0 w-1.5 h-1.5 rounded-full bg-blue-500"></span>
               <span>
@@ -772,3 +772,35 @@ const projectPreviews = projectOrder.flatMap((slug) => {
     </div>
   </div>
 </Layout>
+
+<script>
+  const summary = document.getElementById('intro-summary');
+  if (summary) {
+    const descriptions = summary.parentElement?.querySelectorAll<HTMLElement>('p.lang-en, p.lang-ko');
+    let frame = 0;
+    const alignDescription = () => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        const visibleText = Array.from(summary.children).find(
+          (element) => getComputedStyle(element).display !== 'none',
+        );
+        if (!visibleText) return;
+        const range = document.createRange();
+        range.selectNodeContents(visibleText);
+        const lines = Array.from(range.getClientRects());
+        if (!lines.length) return;
+        const rightEdge = Math.max(...lines.map((line) => line.right));
+        const width = Math.min(summary.clientWidth, rightEdge - summary.getBoundingClientRect().left);
+        if (width > 0) descriptions?.forEach((element) => {
+          element.style.maxWidth = `${width}px`;
+        });
+      });
+    };
+    new ResizeObserver(alignDescription).observe(summary);
+    new MutationObserver(alignDescription).observe(document.documentElement, {
+      attributes: true, attributeFilter: ['class'],
+    });
+    document.fonts.ready.then(alignDescription);
+    alignDescription();
+  }
+</script>
