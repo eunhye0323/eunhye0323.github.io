@@ -18,8 +18,6 @@ const projects = entries
 const groups = SECTIONS.map((s) => ({ ...s, items: projects.filter((p) => p.section === s.key) })).filter(
   (g) => g.items.length,
 );
-const showContribution = projects.some((p) => p.contribution !== undefined);
-const columnCount = showContribution ? 6 : 5;
 
 function splitSummary(html: string) {
   const parts = [...html.matchAll(/<span[^>]*>([\s\S]*?)<\/span>/g)].map((m) => m[1].trim());
@@ -28,15 +26,11 @@ function splitSummary(html: string) {
   return en && ko ? { en, ko } : { en: html, ko: html };
 }
 
-function dateRange(p: (typeof projects)[number]) {
-  return p.periodEn
-    ? p.periodEn.replace(/\s*\(.*\)\s*$/, '')
-    : new Date(p.date).toLocaleDateString('en-US', { year: 'numeric', month: 'short' });
-}
+
 ---
 
 <Layout title="Projects">
-  <div class="max-w-5xl mx-auto px-4 sm:px-6 py-10">
+  <div class="max-w-5xl xl:max-w-[1320px] mx-auto px-4 sm:px-6 py-10">
     <LangToggle />
 
     <header class="mt-6 mb-10">
@@ -50,69 +44,8 @@ function dateRange(p: (typeof projects)[number]) {
       </p>
     </header>
 
-    <section aria-labelledby="at-a-glance">
-      <h2 id="at-a-glance" class="text-2xl font-bold text-slate-900 mb-5 pb-2 border-b border-gray-200">
-        <span class="lang-en">At a Glance</span>
-        <span class="lang-ko">한눈에 보기</span>
-      </h2>
-      <div class="overflow-x-auto rounded-xl border border-gray-200">
-        <table class="w-full min-w-[760px] text-left text-[13px] leading-relaxed text-slate-600">
-          <thead class="bg-slate-50 text-xs text-slate-500">
-            <tr>
-              <th scope="col" class="px-4 py-2.5 font-semibold"><span class="lang-en">Project</span><span class="lang-ko">프로젝트</span></th>
-              <th scope="col" class="px-4 py-2.5 font-semibold"><span class="lang-en">Period</span><span class="lang-ko">기간</span></th>
-              {showContribution && (
-                <th scope="col" class="px-4 py-2.5 font-semibold"><span class="lang-en">Contribution</span><span class="lang-ko">기여도</span></th>
-              )}
-              <th scope="col" class="px-4 py-2.5 font-semibold"><span class="lang-en">Role</span><span class="lang-ko">역할</span></th>
-              <th scope="col" class="px-4 py-2.5 font-semibold"><span class="lang-en">Tech Stack</span><span class="lang-ko">기술 스택</span></th>
-              <th scope="col" class="px-4 py-2.5 font-semibold"><span class="lang-en">Key Results</span><span class="lang-ko">주요 성과</span></th>
-            </tr>
-          </thead>
-          <tbody>
-            {groups.map((g) => (
-              <>
-                <tr class="border-t border-gray-200 bg-slate-50/60">
-                  <th scope="colgroup" colspan={columnCount} class="px-4 py-1.5 text-[11px] font-bold uppercase tracking-wide text-blue-600">
-                    <a href={`#${g.key}`} class="hover:underline">
-                      <span class="lang-en">{g.en}</span><span class="lang-ko">{g.ko}</span>
-                    </a>
-                  </th>
-                </tr>
-                {g.items.map((p) => (
-                  <tr class="border-t border-gray-100 align-top">
-                    <th scope="row" class="px-4 py-3 min-w-[9rem] font-semibold text-slate-900 break-keep">
-                      <a href={`#${p.slug}`} class="underline decoration-slate-300 underline-offset-4 hover:text-blue-600 hover:decoration-blue-300 transition-colors">
-                        {p.shortTitleKo ? (
-                          <>
-                            <span class="lang-en">{p.shortTitle ?? p.title}</span>
-                            <span class="lang-ko">{p.shortTitleKo}</span>
-                          </>
-                        ) : (p.shortTitle ?? p.title)}
-                      </a>
-                    </th>
-                    <td class="px-4 py-3 whitespace-nowrap tabular-nums">{dateRange(p)}</td>
-                    {showContribution && (
-                      <td class="px-4 py-3 whitespace-nowrap tabular-nums">{p.contribution !== undefined ? `${p.contribution}%` : '—'}</td>
-                    )}
-                    <td class="px-4 py-3 break-keep">
-                      <span class="lang-en">{p.roleEn ?? '—'}</span><span class="lang-ko">{p.roleKo ?? '—'}</span>
-                    </td>
-                    <td class="px-4 py-3">{p.stack.length ? p.stack.join(', ') : '—'}</td>
-                    <td class="px-4 py-3 break-keep">
-                      <span class="lang-en">{p.resultEn ?? '—'}</span><span class="lang-ko">{p.resultKo ?? '—'}</span>
-                    </td>
-                  </tr>
-                ))}
-              </>
-            ))}
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    {groups.map((g) => (
-      <section id={g.key} aria-labelledby={`${g.key}-title`} class="mt-16 scroll-mt-20">
+    {groups.map((g, index) => (
+      <section id={g.key} aria-labelledby={`${g.key}-title`} class:list={["scroll-mt-20", { "mt-16": index > 0 }]}>
         <h2 id={`${g.key}-title`} class="text-2xl font-bold text-slate-900 mb-5 pb-2 border-b border-gray-200">
           <span class="lang-en">{g.en}</span>
           <span class="lang-ko">{g.ko}</span>

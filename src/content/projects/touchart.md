@@ -5,8 +5,8 @@ thumbnail: /images/TouchArt1.jpg
 summary: "Vibrotactile feedback system enabling color perception through touch in virtual painting. Presented at IEEE World Haptics 2025."
 badge: "Research"
 date: 2025-06-01
-periodEn: "2025.06 – 2025.07 (2 months)"
-periodKo: "2025.06 – 2025.07 (2개월)"
+periodEn: "2025.03 – 2025.07 (5 months)"
+periodKo: "2025.03 – 2025.07 (5개월)"
 section: "hci"
 shortTitle: "TouchArt"
 roleEn: "Built the haptic glove and Unity canvas (4-author team)"
@@ -17,7 +17,7 @@ resultKo: "IEEE WHC 2025 Hands-On Demonstration 발표"
 contribution: 30
 ---
 
-**Project Period:** 2025.06 – 2025.07 (2 months)<br>**참여 기간:** 2025.06 – 2025.07 (2개월)
+**Project Period:** 2025.03 – 2025.07 (5 months)<br>**참여 기간:** 2025.03 – 2025.07 (5개월)
 
 ---
 

@@ -1,0 +1,17 @@
+---
+interface Props {
+  id: string;
+  number: string;
+  en: string;
+  ko: string;
+}
+const { id, number, en, ko } = Astro.props;
+---
+
+<div class="resume-section-heading">
+  <h2 id={`${id}-title`}>
+    <span class="resume-section-number" aria-hidden="true">{number}</span>
+    <span><span class="lang-en">{en}</span><span class="lang-ko">{ko}</span></span>
+  </h2>
+  <slot />
+</div>

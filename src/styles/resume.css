@@ -1,0 +1,158 @@
+/* Resume-only hierarchy: section → institution/category → project → details. */
+.resume-layout {
+  @apply mx-auto max-w-5xl px-4 py-10 sm:px-6;
+}
+.resume .resume-main {
+  min-width: 0;
+}
+.resume .resume-sidebar {
+  display: none;
+}
+.resume .resume-toc-label {
+  @apply flex items-center gap-2 text-xs font-semibold tracking-wide text-slate-500;
+}
+.resume .resume-toc ul {
+  @apply mt-4 border-l border-slate-200;
+}
+.resume .resume-toc a {
+  @apply relative -ml-px flex items-baseline gap-3 border-l-2 border-transparent px-3 py-2.5 text-sm leading-relaxed text-slate-600 transition-colors hover:border-slate-300 hover:bg-slate-50 hover:text-slate-900;
+}
+.resume .resume-toc-index {
+  @apply shrink-0 text-[11px] font-medium tabular-nums text-slate-400;
+}
+.resume .resume-toc a[aria-current="location"] {
+  @apply border-blue-600 bg-blue-50/50 font-semibold text-slate-900;
+}
+.resume .resume-toc a[aria-current="location"] .resume-toc-index {
+  @apply text-blue-600;
+}
+.resume .resume-mobile-contents {
+  @apply mb-6 border-b border-slate-200 pb-4;
+}
+.resume .resume-mobile-contents > summary {
+  @apply cursor-pointer list-none text-sm;
+}
+.resume .resume-mobile-contents > summary::-webkit-details-marker {
+  display: none;
+}
+.resume .resume-mobile-contents > summary:focus-visible {
+  @apply rounded outline outline-2 outline-offset-4 outline-blue-600;
+}
+.resume .resume-toc-chevron {
+  @apply ml-auto text-slate-500;
+}
+.resume .resume-mobile-contents[open] .resume-toc-chevron {
+  transform: rotate(180deg);
+}
+@media (min-width: 1280px) {
+  .resume-layout {
+    display: grid;
+    grid-template-columns: 240px minmax(0, 1fr);
+    gap: 3rem;
+    max-width: 1320px;
+  }
+  .resume .resume-sidebar {
+    display: block;
+    position: sticky;
+    top: 6rem;
+    align-self: start;
+    margin-top: 3rem;
+    max-height: calc(100dvh - 8rem);
+    overflow-y: auto;
+    scrollbar-width: thin;
+    padding: 0.25rem;
+  }
+  .resume .resume-mobile-contents {
+    display: none;
+  }
+}
+.resume a:focus-visible {
+  @apply rounded outline outline-2 outline-offset-4 outline-blue-600;
+}
+.resume .resume-section {
+  @apply mt-14 sm:mt-20;
+  scroll-margin-top: 5rem;
+}
+.resume .resume-section-heading {
+  @apply mb-6 flex flex-wrap items-center justify-between gap-x-4 gap-y-3 border-b-2 border-slate-800 pb-4;
+}
+.resume .resume-section-heading h2 {
+  @apply flex min-w-0 items-baseline gap-3 text-2xl font-bold leading-snug tracking-tight text-slate-950 sm:text-[28px];
+  overflow-wrap: anywhere;
+}
+.resume .resume-section-number {
+  @apply shrink-0 text-sm font-semibold tracking-normal tabular-nums text-blue-600;
+}
+.resume .resume-subtitle {
+  @apply text-lg font-bold leading-relaxed text-slate-900 sm:text-xl;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.resume .resume-period {
+  @apply shrink-0 whitespace-nowrap text-base font-semibold tabular-nums text-slate-700;
+}
+.resume .resume-lab-header {
+  @apply mb-3 flex flex-col gap-2;
+}
+.resume .resume-lab-header .resume-subtitle {
+  @apply relative pl-4 text-xl font-bold leading-relaxed text-slate-800;
+}
+.resume .resume-lab-header .resume-subtitle::before {
+  content: '';
+  @apply absolute left-0 top-1.5 h-5 w-1 rounded-full bg-blue-600;
+}
+.resume .resume-lab-projects,
+.resume .resume-lab-topics {
+  @apply flex flex-col;
+}
+.resume .resume-publication-category {
+  @apply mb-4 mt-9 flex items-center gap-3 text-xl font-bold text-slate-800;
+}
+.resume .resume-publication-category::before {
+  content: '';
+  @apply h-5 w-1 rounded-full bg-blue-600;
+}
+.resume .resume-publication-list {
+  @apply mb-6 flex flex-col;
+}
+.resume .resume-publication {
+  @apply flex gap-3 border-b border-slate-200 py-5 sm:gap-4 sm:px-4;
+}
+.resume .resume-publication-title {
+  @apply mb-2 text-base font-semibold leading-relaxed text-slate-900;
+  overflow-wrap: anywhere;
+}
+.resume .resume-publication-number {
+  @apply flex h-6 w-6 items-center justify-center text-xs font-medium tabular-nums text-slate-500;
+}
+.resume #awards li + li,
+.resume #teaching li + li,
+.resume #scholarships li + li {
+  @apply border-t border-slate-100 pt-4;
+}
+.resume #awards li,
+.resume #teaching li,
+.resume #scholarships li {
+  @apply leading-7;
+}
+.resume #education .shadow-sm,
+.resume #awards .shadow-sm,
+.resume #teaching .shadow-sm,
+.resume #scholarships .shadow-sm {
+  @apply shadow-none;
+}
+@media (min-width: 768px) {
+  .resume .resume-lab-header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: baseline;
+    column-gap: 2rem;
+  }
+}
+@media print {
+  .resume-layout { display: block; max-width: 100%; }
+  .resume .resume-sidebar,
+  .resume .resume-mobile-contents { display: none; }
+  .resume .resume-section { margin-top: 2rem; }
+  .resume h2, .resume h3, .resume h4 { break-after: avoid; }
+}
