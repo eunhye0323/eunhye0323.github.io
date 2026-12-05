@@ -4,7 +4,6 @@ titleKo: "관측 영상 기반 가상 시점 생성 및 감독을 활용한 희�
 categories: [Generative AI, Gaussian Splatting, 3D Reconstruction]
 thumbnail: /images/anchorgs_teaser.jpg
 summary: |
-summary: |
   <span style="display:block; text-align:justify; word-break:keep-all;">
   I proposed WarPinGS, a sparse-view Gaussian splatting method for 3D surface reconstruction as my master’s thesis. By warping real input images into each target view and preserving observed regions in latent space, it guides generative synthesis to complete unobserved areas, mitigating hallucinations and improving cross-view consistency. From these consistent pseudo-views, I selectively extracted pixel-wise depth estimates to initialize and optimize the Gaussians without propagating geometric errors.
   </span>
