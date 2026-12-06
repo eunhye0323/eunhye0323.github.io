@@ -36,7 +36,7 @@ const formattedDate = new Date(date).toLocaleDateString('en-US', { year: 'numeri
 
     <header class="portfolio-heading mb-6">
       <div class="flex items-center gap-2 mb-3">
-        <span class="inline-block px-2.5 py-1 rounded-full bg-blue-100 text-blue-600 text-xs font-bold uppercase tracking-wide"><ProjectLabel label={badge} /></span>
+        <span class="portfolio-tag portfolio-tag-detail inline-block px-3 py-1.5 rounded-full bg-blue-100 text-blue-600 font-bold uppercase tracking-wide"><ProjectLabel label={badge} /></span>
         <span class="text-xs text-slate-400">
           {periodEn && periodKo ? (
             <>
@@ -58,14 +58,16 @@ const formattedDate = new Date(date).toLocaleDateString('en-US', { year: 'numeri
       </h1>
       <div class="flex flex-wrap gap-1.5">
         {categories.map((c) => (
-          <span class={`text-xs px-2.5 py-1 rounded-full font-medium ${categoryColor(c)}`}><ProjectLabel label={c} /></span>
+          <span class={`portfolio-tag portfolio-tag-detail px-3 py-1.5 rounded-full font-medium ${categoryColor(c)}`}><ProjectLabel label={c} /></span>
         ))}
       </div>
     </header>
 
-    <div class="rounded-xl border border-gray-200 bg-white overflow-hidden mb-8">
-      <img src={thumbnail} alt={title} class="w-full object-cover" />
-    </div>
+    {entry.slug !== 'baekja-chaekgado-xr' && (
+      <div class="rounded-xl border border-gray-200 bg-white overflow-hidden mb-8">
+        <img src={thumbnail} alt={title} class="w-full object-cover" />
+      </div>
+    )}
 
     <article class="portfolio-content prose prose-slate max-w-none text-justify break-keep prose-headings:font-bold prose-headings:tracking-tight prose-h2:text-xl prose-h2:mt-14 prose-h2:mb-4 prose-h3:text-lg prose-h3:mt-10 prose-h3:mb-3 prose-p:leading-relaxed prose-p:text-slate-600 prose-strong:text-slate-800 prose-img:rounded-xl prose-hr:my-8 prose-a:text-blue-600">
       <Content />
@@ -74,3 +76,7 @@ const formattedDate = new Date(date).toLocaleDateString('en-US', { year: 'numeri
     </div>
   </div>
 </Layout>
+
+<script>
+  import "~/scripts/image-carousel";
+</script>
