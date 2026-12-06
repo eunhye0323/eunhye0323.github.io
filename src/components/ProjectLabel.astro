@@ -4,8 +4,15 @@ interface Props {
 }
 
 const { label } = Astro.props;
+const englishLabels: Record<string, string> = {
+  LLM: 'LLMs',
+  'LLM/VLM': 'LLMs / VLMs',
+};
 const koreanLabels: Record<string, string> = {
   'Generative AI': '생성형 AI',
+  'Diffusion Model': '확산 모델',
+  LLM: '대규모 언어 모델(LLMs)',
+  'LLM/VLM': '대규모 언어 모델(LLMs) / 비전 언어 모델(VLMs)',
   'Gaussian Splatting': '가우시안 스플래팅',
   '3D Gaussian Splatting': '3D 가우시안 스플래팅',
   '3D Reconstruction': '3D 재구성',
@@ -28,4 +35,4 @@ const koreanLabels: Record<string, string> = {
 };
 ---
 
-<span lang="en" class="lang-en">{label}</span><span lang="ko" class="lang-ko">{koreanLabels[label] ?? label}</span>
+<span lang="en" class="lang-en">{englishLabels[label] ?? label}</span><span lang="ko" class="lang-ko">{koreanLabels[label] ?? label}</span>

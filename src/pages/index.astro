@@ -93,7 +93,7 @@ const projectPreviews = projectOrder.flatMap((slug) => {
           <li class="flex gap-2">
             <span class="mt-2 flex-shrink-0 w-1.5 h-1.5 rounded-full bg-blue-500"></span>
             <span>
-              <span class="lang-en">LLMs/VLMs</span>
+              <span class="lang-en">LLMs / VLMs</span>
               <span class="lang-ko">대규모 언어 모델(LLMs) / 비전 언어 모델(VLMs)</span>
             </span>
           </li>
@@ -741,7 +741,7 @@ const projectPreviews = projectOrder.flatMap((slug) => {
         {projectPreviews.map((p) => (
           <a id={p.slug === 'baekja-chaekgado-xr' ? 'industry-projects' : undefined} href={p.externalUrl || `/projects/${p.slug}/`} target={p.externalUrl ? '_blank' : undefined} rel={p.externalUrl ? 'noopener' : undefined} class="group scroll-mt-20 rounded-xl border border-gray-200 bg-white shadow-sm overflow-hidden hover:shadow-md hover:border-blue-300 transition-all">
             <div class="aspect-video overflow-hidden bg-gray-50">
-              <img src={p.thumbnail} alt="" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+              <img src={p.thumbnail} alt="" class:list={["w-full h-full transition-transform duration-300", p.slug === "game-accessibility-ai" ? "object-contain bg-white" : "object-cover group-hover:scale-105"]} />
             </div>
             <div class="p-4">
               <span class="inline-block px-2 py-0.5 rounded-full bg-blue-100 text-blue-600 text-[10px] font-bold uppercase tracking-wide mb-2">

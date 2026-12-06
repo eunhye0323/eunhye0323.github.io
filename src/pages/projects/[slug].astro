@@ -63,7 +63,7 @@ const formattedDate = new Date(date).toLocaleDateString('en-US', { year: 'numeri
       </div>
     </header>
 
-    {entry.slug !== 'baekja-chaekgado-xr' && (
+    {!['baekja-chaekgado-xr', 'game-accessibility-ai', 'mri-longitudinal-generation'].includes(entry.slug) && (
       <div class="rounded-xl border border-gray-200 bg-white overflow-hidden mb-8">
         <img src={thumbnail} alt={title} class="w-full object-cover" />
       </div>

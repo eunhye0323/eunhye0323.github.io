@@ -203,3 +203,7 @@
   .resume .resume-section-heading h2 { font-size: 26px; }
   .resume .resume-subtitle { font-size: 18px; }
 }
+
+.resume img[src="/images/gaia/discord-usage.png"] {
+  clip-path: inset(2% 0 0 0);
+}

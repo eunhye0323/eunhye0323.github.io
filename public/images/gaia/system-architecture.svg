@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 460" role="img" aria-labelledby="title desc">
+<title id="title">GAIA system architecture</title>
+<desc id="desc">Player input through Discord, speech-to-text for voice input, GPT-4 Turbo, a Street Fighter 6 knowledge database with LangChain and FAISS retrieval, and text-to-speech for voice output.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10" fill="#64748b"/></marker></defs>
+<rect width="1400" height="460" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="17" fill="#172033">
+<rect x="20" y="125" width="125" height="66" rx="9" fill="white" stroke="#334155" stroke-width="2"/>
+<text x="82.5" y="158.0" text-anchor="middle" dominant-baseline="middle">Player</text>
+<rect x="168" y="125" width="125" height="66" rx="9" fill="white" stroke="#334155" stroke-width="2"/>
+<text x="230.5" y="158.0" text-anchor="middle" dominant-baseline="middle">Discord Server</text>
+<rect x="316" y="125" width="125" height="66" rx="9" fill="white" stroke="#334155" stroke-width="2"/>
+<text x="378.5" y="158.0" text-anchor="middle" dominant-baseline="middle">User Input</text>
+<path d="M145 158H168" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M293 158H316" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="605" y="125" width="125" height="66" rx="9" fill="white" stroke="#334155" stroke-width="2"/>
+<text x="667.5" y="158.0" text-anchor="middle" dominant-baseline="middle">GAIA</text>
+<rect x="605" y="20" width="125" height="54" rx="9" fill="white" stroke="#334155" stroke-width="2"/>
+<text x="667.5" y="47.0" text-anchor="middle" dominant-baseline="middle">GPT-4 Turbo</text>
+<path d="M667 74V125" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="670" y="101" text-anchor="middle" font-size="15">OpenAI API</text>
+<path d="M441 135H605" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="475" y="129" text-anchor="middle" font-size="15">Text</text>
+<path d="M441 158H605" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="475" y="152" text-anchor="middle" font-size="15">Voice</text>
+<path d="M441 181H605" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="475" y="175" text-anchor="middle" font-size="15">Image</text>
+<rect x="515" y="141" width="60" height="32" rx="9" fill="white" stroke="#334155" stroke-width="2"/>
+<text x="545.0" y="157.0" text-anchor="middle" dominant-baseline="middle">STT</text>
+<path d="M730 158H850" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="789" y="134" text-anchor="middle" font-size="15">Prompt</text>
+<text x="789" y="152" text-anchor="middle" font-size="15">Engineering</text>
+<path d="M850 108V209C850 233 1000 233 1000 209V108" fill="white" stroke="#334155" stroke-width="2"/><ellipse cx="925" cy="108" rx="75" ry="17" fill="white" stroke="#334155" stroke-width="2"/>
+<text x="925" y="164" text-anchor="middle" font-size="15">Street Fighter 6</text>
+<text x="925" y="185" text-anchor="middle" font-size="15">DB</text>
+<rect x="1045" y="125" width="118" height="66" rx="9" fill="white" stroke="#334155" stroke-width="2"/>
+<text x="1104.0" y="158.0" text-anchor="middle" dominant-baseline="middle">Response</text>
+<path d="M1000 158H1045" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="1275" y="125" width="110" height="66" rx="9" fill="white" stroke="#334155" stroke-width="2"/>
+<text x="1330.0" y="158.0" text-anchor="middle" dominant-baseline="middle">GAIA Output</text>
+<path d="M1163 135H1275" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="1185" y="129" text-anchor="middle" font-size="15">Text</text>
+<path d="M1163 158H1275" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="1185" y="152" text-anchor="middle" font-size="15">Voice</text>
+<path d="M1163 181H1275" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="1185" y="175" text-anchor="middle" font-size="15">Image</text>
+<rect x="1210" y="141" width="57" height="32" rx="9" fill="white" stroke="#334155" stroke-width="2"/>
+<text x="1238.5" y="157.0" text-anchor="middle" dominant-baseline="middle">TTS</text>
+<rect x="850" y="292" width="150" height="60" rx="9" fill="white" stroke="#334155" stroke-width="2"/>
+<text x="925.0" y="322.0" text-anchor="middle" dominant-baseline="middle">LangChain</text>
+<rect x="850" y="390" width="150" height="54" rx="9" fill="white" stroke="#334155" stroke-width="2"/>
+<text x="925.0" y="417.0" text-anchor="middle" dominant-baseline="middle">RAG</text>
+<path d="M875 232V292" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M975 292V232" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="790" y="256" text-anchor="middle" font-size="15">Text embedding</text>
+<text x="790" y="277" text-anchor="middle" font-size="15">FAISS vector store</text>
+<path d="M890 352V390" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M975 390V352" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="790" y="377" text-anchor="middle" font-size="15">Retrieve relevant vectors</text>
+</g></svg>

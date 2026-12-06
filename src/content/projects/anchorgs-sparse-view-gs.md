@@ -1,7 +1,7 @@
 ---
 title: "WarpinGS: Real-View-Guided Pseudo-View Generation and Supervision for Sparse-View Gaussian Splatting"
 titleKo: "관측 영상 기반 가상 시점 생성 및 감독을 활용한 희소 시점 가우시안 스플래팅"
-categories: [Generative AI, Gaussian Splatting, 3D Reconstruction]
+categories: [Diffusion Model, Gaussian Splatting, 3D Reconstruction]
 thumbnail: /images/anchorgs_teaser.jpg
 summary: |
   <span style="display:block; text-align:justify; word-break:keep-all;">

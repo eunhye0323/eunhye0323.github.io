@@ -1,6 +1,6 @@
 ---
 title: "GradeS: Geometry-Aware Reliability-Guided Diffusion Supervision for Sparse-View 3D Gaussian Splatting"
-categories: [Generative AI, Gaussian Splatting, Novel View Synthesis]
+categories: [Diffusion Model, Gaussian Splatting, Novel View Synthesis]
 thumbnail: /images/grades_pipeline.png
 summary: |
   <span style="display:block; text-align:justify; word-break:keep-all;">

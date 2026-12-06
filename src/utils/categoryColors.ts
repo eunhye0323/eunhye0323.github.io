@@ -13,6 +13,7 @@
 // renders its category name as text, never color alone.
 const GROUP_COLORS: Record<string, string> = {
   genai: 'bg-[#4a3aa7]/10 text-[#4a3aa7]', // violet — generative AI / foundation models
+  language: 'bg-[#1baf7a]/10 text-[#1baf7a]', // mint — language and vision-language models
   vision3d: 'bg-[#1baf7a]/10 text-[#1baf7a]', // aqua — 3D vision / neural rendering
   reconstruction: 'bg-[#2a78d6]/10 text-[#2a78d6]', // blue — 3D/surface reconstruction
   nvs: 'bg-[#c98500]/10 text-[#c98500]', // amber — novel view synthesis
@@ -27,14 +28,15 @@ const CATEGORY_GROUP: Record<string, keyof typeof GROUP_COLORS> = {
   'Generative AI': 'genai',
   'Diffusion Model': 'genai',
   'Video Diffusion': 'genai',
-  LLM: 'genai',
+  LLM: 'language',
+  'LLM/VLM': 'language',
   RAG: 'genai',
   'Multi-Agent': 'genai',
   'Foundation Model': 'genai',
 
   // 2. 3D Vision & Neural Rendering
-  '3D Gaussian Splatting': 'vision3d',
-  'Gaussian Splatting': 'vision3d', // alias: bare spelling used pre-normalization
+  '3D Gaussian Splatting': 'reconstruction',
+  'Gaussian Splatting': 'reconstruction', // alias: bare spelling used pre-normalization
   'Novel View Synthesis': 'nvs',
   'Neural Rendering': 'vision3d',
   '3D Reconstruction': 'reconstruction',

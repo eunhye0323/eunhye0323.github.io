@@ -5,6 +5,7 @@ Run from the repository root: python3 scripts/render-iitp-slides.py
 from pathlib import Path
 from urllib.parse import quote
 import re
+import argparse
 import pypdfium2 as pdfium
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -15,6 +16,11 @@ DECKS = [
     ('iitp-outcomes', 'IITP_정량성과정리.pdf', 'IITP Quantitative Research Outcomes', 'IITP 정량성과 정리',
      '## 4) Project Reporting and Patent Searches', '## 4) 과제 성과 보고 및 선행 특허 조사'),
 ]
+parser = argparse.ArgumentParser()
+parser.add_argument('--deck', choices=[d[0] for d in DECKS])
+args = parser.parse_args()
+if args.deck:
+    DECKS = [d for d in DECKS if d[0] == args.deck]
 content = CONTENT.read_text()
 for slug, filename, en, ko, en_heading, ko_heading in DECKS:
     output = ROOT / 'public/images' / slug
@@ -33,12 +39,14 @@ for slug, filename, en, ko, en_heading, ko_heading in DECKS:
     doc.close()
     print(f'{filename}: {count} slides')
     for lang, title, heading in [('en', en, en_heading), ('ko', ko, ko_heading)]:
-        previous, nxt, fullscreen, download, open_pdf = (
-            ('Previous', 'Next', 'Full screen', 'Download PDF', 'Open PDF') if lang == 'en' else
-            ('이전', '다음', '전체 화면', 'PDF 다운로드', 'PDF 열기'))
+        previous, nxt, fullscreen, open_pdf = (
+            ('Previous', 'Next', 'Full Screen', 'Open PDF') if lang == 'en' else
+            ('이전', '다음', '전체 화면', 'PDF 열기'))
         url = '/pdf/' + quote(filename)
-        parts = [f'<image-carousel class="sstdv-carousel pdf-slide-deck" data-deck="{slug}" role="region" aria-label="{title}">',
-                 f'  <div class="pdf-deck-title">{title}</div>']
+        width, height = sizes[0]
+        paper_class = ' pdf-paper-deck' if height > width else ''
+        parts = [f'<image-carousel class="sstdv-carousel pdf-slide-deck{paper_class}" style="--pdf-page-ratio:{width} / {height};" data-deck="{slug}" role="region" aria-label="{title}">',
+                 f'  <div class="pdf-deck-header"><div class="pdf-deck-title">{title}</div><button type="button" data-fullscreen aria-pressed="false" hidden>{fullscreen}</button></div>']
         for i, (w, h) in enumerate(sizes, 1):
             alt = f'{title} — {i} / {count}'
             parts.append(f'  <figure class="sstdv-slide"><img src="/images/{slug}/page-{i:02}.webp" alt="{alt}" width="{w}" height="{h}" loading="lazy" /></figure>')
@@ -46,11 +54,9 @@ for slug, filename, en, ko, en_heading, ko_heading in DECKS:
     <button type="button" data-prev>← {previous}</button>
     <span data-status aria-live="polite" aria-atomic="true">1 / {count}</span>
     <button type="button" data-next>{nxt} →</button>
-    <button type="button" data-fullscreen aria-pressed="false">{fullscreen}</button>
   </div>
   <div class="technical-report-actions">
     <a href="{url}" target="_blank" rel="noopener noreferrer">{open_pdf} ↗</a>
-    <a href="{url}" download>{download}</a>
   </div>
 </image-carousel>''']
         start_marker = f'<!-- {slug}-{lang}:start -->'

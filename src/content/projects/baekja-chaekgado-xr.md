@@ -1,7 +1,7 @@
 ---
 title: "Generative AI–Based Baekja Painting Style Generation and Multi-User Collaborative Chaekgado Exhibition System"
 titleKo: "백자 제작 및 다중 사용자 XR 책가도 전시 시스템"
-categories: [Generative AI, XR, Media Wall, Cultural Heritage]
+categories: [Diffusion Model, LLM, XR]
 thumbnail: /images/arproj_re.jpg
 summary: |
   <span style="display:block; text-align:justify; word-break:keep-all;">

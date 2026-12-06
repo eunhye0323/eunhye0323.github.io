@@ -1,7 +1,7 @@
 ---
 title: "Longitudinal T1 Brain MRI Generation with Cortical Surface Priors"
 titleKo: "의료영상 합성 연구 및 연구성과 플랫폼 개발"
-categories: [Generative AI, Medical Imaging]
+categories: [Diffusion Model, Medical Imaging]
 thumbnail: /images/iitp_synth.png
 summary: |
   <span style="display:block; text-align:justify; word-break:keep-all;">
@@ -33,9 +33,17 @@ contribution: 40
 
 This work was part of an IITP-funded project on purpose-specific synthetic data generation and evaluation. Responsibilities covered longitudinal brain MRI generation, project coordination, and research outcome management. The work also included building SSTDV, a website for sharing outputs from participating institutions, and preparing a technical report based on a survey of medical synthetic data needs.
 
+<figure class="project-overview-teaser">
+  <img src="/images/iitp_synth.png" alt="Medical synthetic data research overview" width="3035" height="1719" />
+</figure>
+
 ## 프로젝트 개요
 
 IITP ‘목적 맞춤형 합성데이터 생성 및 평가 기술 개발’ 과제에서 종단 뇌 MRI 합성 연구와 과제 운영, 기관별 연구성과 관리를 담당했습니다. 현재 MRI와 피질 표면 구조를 조건으로 미래 MRI를 생성하는 모델을 구현하고 평가했으며, 연구성과를 공개하는 SSTDV 플랫폼의 기획, 개발, 운영도 맡았습니다. 의료 합성 데이터의 활용 수요를 조사하고, 분석 결과를 후속 개발 방향과 함께 기술문서로 작성했습니다.
+
+<figure class="project-overview-teaser">
+  <img src="/images/iitp_synth.png" alt="의료영상 합성 데이터 연구 개요" width="3035" height="1719" />
+</figure>
 
 ## 1) Longitudinal Brain MRI Generation
 
@@ -136,7 +144,7 @@ Surveys were planned and conducted at a KSIIM event and the KAIST biomedical ima
 
 <!-- iitp-survey-en:start -->
 <image-carousel class="sstdv-carousel pdf-slide-deck" data-deck="iitp-survey" role="region" aria-label="IITP Survey Analysis">
-  <div class="pdf-deck-title">IITP Survey Analysis</div>
+  <div class="pdf-deck-header"><div class="pdf-deck-title">IITP Survey Analysis</div><button type="button" data-fullscreen aria-pressed="false" hidden>Full Screen</button></div>
   <figure class="sstdv-slide"><img src="/images/iitp-survey/page-01.webp" alt="IITP Survey Analysis — 1 / 15" width="1920" height="1080" loading="lazy" /></figure>
   <figure class="sstdv-slide"><img src="/images/iitp-survey/page-02.webp" alt="IITP Survey Analysis — 2 / 15" width="1920" height="1080" loading="lazy" /></figure>
   <figure class="sstdv-slide"><img src="/images/iitp-survey/page-03.webp" alt="IITP Survey Analysis — 3 / 15" width="1920" height="1080" loading="lazy" /></figure>
@@ -156,24 +164,24 @@ Surveys were planned and conducted at a KSIIM event and the KAIST biomedical ima
     <button type="button" data-prev>← Previous</button>
     <span data-status aria-live="polite" aria-atomic="true">1 / 15</span>
     <button type="button" data-next>Next →</button>
-    <button type="button" data-fullscreen aria-pressed="false">Full screen</button>
   </div>
   <div class="technical-report-actions">
     <a href="/pdf/IITP_%EC%84%A4%EB%AC%B8%EC%A1%B0%EC%82%AC%EB%B6%84%EC%84%9D.pdf" target="_blank" rel="noopener noreferrer">Open PDF ↗</a>
-    <a href="/pdf/IITP_%EC%84%A4%EB%AC%B8%EC%A1%B0%EC%82%AC%EB%B6%84%EC%84%9D.pdf" download>Download PDF</a>
   </div>
 </image-carousel>
 <!-- iitp-survey-en:end -->
 
 [KAIST School of Computing Technical Report](https://cs.kaist.ac.kr/research/techReport)
 
-<div class="technical-report-viewer">
-  <iframe src="/pdf/%EC%9D%98%EB%A3%8C%20%EC%98%81%EC%83%81%20%EB%B6%84%EC%95%BC%20%ED%95%A9%EC%84%B1%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EA%B8%B0%EC%88%A0%20%EC%9D%B8%EC%8B%9D%20%EB%B0%8F%20%ED%99%9C%EC%9A%A9%20%EC%88%98%EC%9A%94%20%EC%A1%B0%EC%82%AC%20%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf#view=FitH&toolbar=1" title="Survey Report on Awareness and Application Needs for Synthetic Data Technology in Medical Imaging (Korean)" loading="lazy"></iframe>
+<!-- iitp-technical-report-en:start -->
+<div class="technical-report-viewer" data-document="iitp-technical-report">
+  <div class="pdf-deck-header"><div class="pdf-deck-title">Survey Report on Awareness and Application Needs for Synthetic Data Technology in Medical Imaging</div></div>
+  <iframe src="/pdf/%EC%9D%98%EB%A3%8C%20%EC%98%81%EC%83%81%20%EB%B6%84%EC%95%BC%20%ED%95%A9%EC%84%B1%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EA%B8%B0%EC%88%A0%20%EC%9D%B8%EC%8B%9D%20%EB%B0%8F%20%ED%99%9C%EC%9A%A9%20%EC%88%98%EC%9A%94%20%EC%A1%B0%EC%82%AC%20%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf" title="Survey Report on Awareness and Application Needs for Synthetic Data Technology in Medical Imaging" loading="lazy"></iframe>
   <div class="technical-report-actions">
-    <a href="/pdf/%EC%9D%98%EB%A3%8C%20%EC%98%81%EC%83%81%20%EB%B6%84%EC%95%BC%20%ED%95%A9%EC%84%B1%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EA%B8%B0%EC%88%A0%20%EC%9D%B8%EC%8B%9D%20%EB%B0%8F%20%ED%99%9C%EC%9A%A9%20%EC%88%98%EC%9A%94%20%EC%A1%B0%EC%82%AC%20%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf" target="_blank" rel="noopener noreferrer">Open PDF in a new tab ↗</a>
-    <a href="/pdf/%EC%9D%98%EB%A3%8C%20%EC%98%81%EC%83%81%20%EB%B6%84%EC%95%BC%20%ED%95%A9%EC%84%B1%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EA%B8%B0%EC%88%A0%20%EC%9D%B8%EC%8B%9D%20%EB%B0%8F%20%ED%99%9C%EC%9A%A9%20%EC%88%98%EC%9A%94%20%EC%A1%B0%EC%82%AC%20%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf" download>Download PDF</a>
+    <a href="/pdf/%EC%9D%98%EB%A3%8C%20%EC%98%81%EC%83%81%20%EB%B6%84%EC%95%BC%20%ED%95%A9%EC%84%B1%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EA%B8%B0%EC%88%A0%20%EC%9D%B8%EC%8B%9D%20%EB%B0%8F%20%ED%99%9C%EC%9A%A9%20%EC%88%98%EC%9A%94%20%EC%A1%B0%EC%82%AC%20%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf" target="_blank" rel="noopener noreferrer">Open PDF ↗</a>
   </div>
 </div>
+<!-- iitp-technical-report-en:end -->
 
 ## 3) 활용 수요 조사 및 기술문서 작성
 
@@ -182,7 +190,7 @@ Surveys were planned and conducted at a KSIIM event and the KAIST biomedical ima
 
 <!-- iitp-survey-ko:start -->
 <image-carousel class="sstdv-carousel pdf-slide-deck" data-deck="iitp-survey" role="region" aria-label="IITP 설문조사 분석">
-  <div class="pdf-deck-title">IITP 설문조사 분석</div>
+  <div class="pdf-deck-header"><div class="pdf-deck-title">IITP 설문조사 분석</div><button type="button" data-fullscreen aria-pressed="false" hidden>전체 화면</button></div>
   <figure class="sstdv-slide"><img src="/images/iitp-survey/page-01.webp" alt="IITP 설문조사 분석 — 1 / 15" width="1920" height="1080" loading="lazy" /></figure>
   <figure class="sstdv-slide"><img src="/images/iitp-survey/page-02.webp" alt="IITP 설문조사 분석 — 2 / 15" width="1920" height="1080" loading="lazy" /></figure>
   <figure class="sstdv-slide"><img src="/images/iitp-survey/page-03.webp" alt="IITP 설문조사 분석 — 3 / 15" width="1920" height="1080" loading="lazy" /></figure>
@@ -202,24 +210,24 @@ Surveys were planned and conducted at a KSIIM event and the KAIST biomedical ima
     <button type="button" data-prev>← 이전</button>
     <span data-status aria-live="polite" aria-atomic="true">1 / 15</span>
     <button type="button" data-next>다음 →</button>
-    <button type="button" data-fullscreen aria-pressed="false">전체 화면</button>
   </div>
   <div class="technical-report-actions">
     <a href="/pdf/IITP_%EC%84%A4%EB%AC%B8%EC%A1%B0%EC%82%AC%EB%B6%84%EC%84%9D.pdf" target="_blank" rel="noopener noreferrer">PDF 열기 ↗</a>
-    <a href="/pdf/IITP_%EC%84%A4%EB%AC%B8%EC%A1%B0%EC%82%AC%EB%B6%84%EC%84%9D.pdf" download>PDF 다운로드</a>
   </div>
 </image-carousel>
 <!-- iitp-survey-ko:end -->
 
 [KAIST 전산학부 Technical Report](https://cs.kaist.ac.kr/research/techReport)
 
-<div class="technical-report-viewer">
-  <iframe src="/pdf/%EC%9D%98%EB%A3%8C%20%EC%98%81%EC%83%81%20%EB%B6%84%EC%95%BC%20%ED%95%A9%EC%84%B1%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EA%B8%B0%EC%88%A0%20%EC%9D%B8%EC%8B%9D%20%EB%B0%8F%20%ED%99%9C%EC%9A%A9%20%EC%88%98%EC%9A%94%20%EC%A1%B0%EC%82%AC%20%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf#view=FitH&toolbar=1" title="의료 영상 분야 합성 데이터 기술 인식 및 활용 수요 조사 보고서" loading="lazy"></iframe>
+<!-- iitp-technical-report-ko:start -->
+<div class="technical-report-viewer" data-document="iitp-technical-report">
+  <div class="pdf-deck-header"><div class="pdf-deck-title">의료 영상 분야 합성 데이터 기술 인식 및 활용 수요 조사 보고서</div></div>
+  <iframe src="/pdf/%EC%9D%98%EB%A3%8C%20%EC%98%81%EC%83%81%20%EB%B6%84%EC%95%BC%20%ED%95%A9%EC%84%B1%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EA%B8%B0%EC%88%A0%20%EC%9D%B8%EC%8B%9D%20%EB%B0%8F%20%ED%99%9C%EC%9A%A9%20%EC%88%98%EC%9A%94%20%EC%A1%B0%EC%82%AC%20%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf" title="의료 영상 분야 합성 데이터 기술 인식 및 활용 수요 조사 보고서" loading="lazy"></iframe>
   <div class="technical-report-actions">
-    <a href="/pdf/%EC%9D%98%EB%A3%8C%20%EC%98%81%EC%83%81%20%EB%B6%84%EC%95%BC%20%ED%95%A9%EC%84%B1%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EA%B8%B0%EC%88%A0%20%EC%9D%B8%EC%8B%9D%20%EB%B0%8F%20%ED%99%9C%EC%9A%A9%20%EC%88%98%EC%9A%94%20%EC%A1%B0%EC%82%AC%20%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf" target="_blank" rel="noopener noreferrer">PDF 새 탭에서 열기 ↗</a>
-    <a href="/pdf/%EC%9D%98%EB%A3%8C%20%EC%98%81%EC%83%81%20%EB%B6%84%EC%95%BC%20%ED%95%A9%EC%84%B1%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EA%B8%B0%EC%88%A0%20%EC%9D%B8%EC%8B%9D%20%EB%B0%8F%20%ED%99%9C%EC%9A%A9%20%EC%88%98%EC%9A%94%20%EC%A1%B0%EC%82%AC%20%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf" download>PDF 다운로드</a>
+    <a href="/pdf/%EC%9D%98%EB%A3%8C%20%EC%98%81%EC%83%81%20%EB%B6%84%EC%95%BC%20%ED%95%A9%EC%84%B1%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EA%B8%B0%EC%88%A0%20%EC%9D%B8%EC%8B%9D%20%EB%B0%8F%20%ED%99%9C%EC%9A%A9%20%EC%88%98%EC%9A%94%20%EC%A1%B0%EC%82%AC%20%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf" target="_blank" rel="noopener noreferrer">PDF 열기 ↗</a>
   </div>
 </div>
+<!-- iitp-technical-report-ko:end -->
 
 ## 4) Project Reporting and Patent Searches
 
@@ -227,7 +235,7 @@ Project coordination also included compiling patent filings, software registrati
 
 <!-- iitp-outcomes-en:start -->
 <image-carousel class="sstdv-carousel pdf-slide-deck" data-deck="iitp-outcomes" role="region" aria-label="IITP Quantitative Research Outcomes">
-  <div class="pdf-deck-title">IITP Quantitative Research Outcomes</div>
+  <div class="pdf-deck-header"><div class="pdf-deck-title">IITP Quantitative Research Outcomes</div><button type="button" data-fullscreen aria-pressed="false" hidden>Full Screen</button></div>
   <figure class="sstdv-slide"><img src="/images/iitp-outcomes/page-01.webp" alt="IITP Quantitative Research Outcomes — 1 / 14" width="1920" height="1080" loading="lazy" /></figure>
   <figure class="sstdv-slide"><img src="/images/iitp-outcomes/page-02.webp" alt="IITP Quantitative Research Outcomes — 2 / 14" width="1920" height="1080" loading="lazy" /></figure>
   <figure class="sstdv-slide"><img src="/images/iitp-outcomes/page-03.webp" alt="IITP Quantitative Research Outcomes — 3 / 14" width="1920" height="1080" loading="lazy" /></figure>
@@ -246,11 +254,9 @@ Project coordination also included compiling patent filings, software registrati
     <button type="button" data-prev>← Previous</button>
     <span data-status aria-live="polite" aria-atomic="true">1 / 14</span>
     <button type="button" data-next>Next →</button>
-    <button type="button" data-fullscreen aria-pressed="false">Full screen</button>
   </div>
   <div class="technical-report-actions">
     <a href="/pdf/IITP_%EC%A0%95%EB%9F%89%EC%84%B1%EA%B3%BC%EC%A0%95%EB%A6%AC.pdf" target="_blank" rel="noopener noreferrer">Open PDF ↗</a>
-    <a href="/pdf/IITP_%EC%A0%95%EB%9F%89%EC%84%B1%EA%B3%BC%EC%A0%95%EB%A6%AC.pdf" download>Download PDF</a>
   </div>
 </image-carousel>
 <!-- iitp-outcomes-en:end -->
@@ -261,7 +267,7 @@ Project coordination also included compiling patent filings, software registrati
 
 <!-- iitp-outcomes-ko:start -->
 <image-carousel class="sstdv-carousel pdf-slide-deck" data-deck="iitp-outcomes" role="region" aria-label="IITP 정량성과 정리">
-  <div class="pdf-deck-title">IITP 정량성과 정리</div>
+  <div class="pdf-deck-header"><div class="pdf-deck-title">IITP 정량성과 정리</div><button type="button" data-fullscreen aria-pressed="false" hidden>전체 화면</button></div>
   <figure class="sstdv-slide"><img src="/images/iitp-outcomes/page-01.webp" alt="IITP 정량성과 정리 — 1 / 14" width="1920" height="1080" loading="lazy" /></figure>
   <figure class="sstdv-slide"><img src="/images/iitp-outcomes/page-02.webp" alt="IITP 정량성과 정리 — 2 / 14" width="1920" height="1080" loading="lazy" /></figure>
   <figure class="sstdv-slide"><img src="/images/iitp-outcomes/page-03.webp" alt="IITP 정량성과 정리 — 3 / 14" width="1920" height="1080" loading="lazy" /></figure>
@@ -280,11 +286,9 @@ Project coordination also included compiling patent filings, software registrati
     <button type="button" data-prev>← 이전</button>
     <span data-status aria-live="polite" aria-atomic="true">1 / 14</span>
     <button type="button" data-next>다음 →</button>
-    <button type="button" data-fullscreen aria-pressed="false">전체 화면</button>
   </div>
   <div class="technical-report-actions">
     <a href="/pdf/IITP_%EC%A0%95%EB%9F%89%EC%84%B1%EA%B3%BC%EC%A0%95%EB%A6%AC.pdf" target="_blank" rel="noopener noreferrer">PDF 열기 ↗</a>
-    <a href="/pdf/IITP_%EC%A0%95%EB%9F%89%EC%84%B1%EA%B3%BC%EC%A0%95%EB%A6%AC.pdf" download>PDF 다운로드</a>
   </div>
 </image-carousel>
 <!-- iitp-outcomes-ko:end -->
