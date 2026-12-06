@@ -5,12 +5,12 @@ categories: [Diffusion Model, LLM, XR]
 thumbnail: /images/arproj_re.jpg
 summary: |
   <span style="display:block; text-align:justify; word-break:keep-all;">
-  We proposed a multi-user XR exhibition inspired by Korean white porcelain and traditional chaekgado paintings with MBC C&I as part of a "Augmented reality" course at Graduate School of Metaverse, KAIST.
-  As team lead, I developed the generative AI pipeline, and integrated it into the XR system. I used speech-to-text to transcribe the memories visitors shared and a large language model to turn those transcripts into image prompts. I then develop a Unity pipeline that maps the generated textures from generative model onto the porcelain vessels so visitors can arrange and view them together in XR.
+  In collaboration with MBC C&I, we proposed a multi-user XR exhibition inspired by Korean white porcelain and traditional Chaekgado paintings as part of an augmented reality course at the Graduate School of Metaverse, KAIST.
+  As team lead, I developed the generative AI pipeline and integrated it into the XR system. I used speech-to-text to transcribe the memories visitors shared and a large language model to turn those transcripts into image prompts. I then developed a Unity pipeline that maps AI-generated textures onto porcelain vessels so visitors can arrange and view them together in XR.
   </span>
   <br>
   <span style="display:block; text-align:justify; word-break:keep-all;">
-  KAIST 메타버스대학원 증강현실 프로젝트 교과목에서 MBC C&I 산학협력 프로젝트로 "백자 제작 및 다중 사용자 XR 책가도 전시 시스템"을 개발했습니다. 팀 리더로서 프로젝트를 총괄하며 생성형 AI 파이프라인을 개발하고 XR 시스템에 통합했습니다. 사용자가 텍스처 생성을 위한 기억을 음성으로 설명하면 STT와 LLM으로 이미지 프롬프트로 변환해 생성 모델로 텍스처를 생성하고, 생성 텍스처를 백자에 매핑하는 Unity 파이프라인을 구현해 XR에서 배치하고 감상하도록 연동했습니다.
+  KAIST 메타버스대학원 증강현실 프로젝트 교과목에서 MBC C&I 산학협력 프로젝트로 "백자 제작 및 다중 사용자 XR 책가도 전시 시스템"을 개발했습니다. 팀 리더로서 프로젝트를 총괄하며 생성형 AI 파이프라인을 개발하고 XR 시스템에 통합했습니다. 사용자가 자신의 기억을 음성으로 설명하면 STT와 LLM을 통해 이미지 프롬프트로 변환하고, 생성 모델로 텍스처를 만드는 파이프라인을 구현했습니다. 생성된 텍스처를 백자에 매핑하는 Unity 파이프라인과 연동해 XR에서 작품을 배치하고 감상할 수 있도록 했습니다.
   </span>
 badge: "Research"
 accent: "research"
@@ -30,12 +30,12 @@ contribution: 50
 <div>
   <section class="lang-en">
     <h2>Project Overview</h2>
-    <p>This research proposes a collaborative exntended reality content framework based on traditional Korean artifacts, namely Baekja, a Korean white porcelain, and Chaekgado, a Korean painting style featuring books and scholarly objects. Users’ spoken memories are transcribed into text using a speech-to-text(STT) model and subsequently employed as prompts for a generative artificial intelligence (AI) to create artworks in various artistic styles that reflect individual memories. The proposed system enables a meaningful multi-user collaborative extended reality (XR) experience by integrating users’ meaningful memory with Korean cultural heritage.</p>
+    <p>This research proposes a collaborative extended reality content framework based on traditional Korean artifacts, namely Baekja, Korean white porcelain, and Chaekgado, a Korean painting style featuring books and scholarly objects. Users’ spoken memories are transcribed into text using a speech-to-text (STT) model and subsequently employed as prompts for a generative artificial intelligence (AI) model to create artworks in various artistic styles that reflect individual memories. The proposed system enables a meaningful multi-user collaborative extended reality (XR) experience by integrating users’ meaningful memories with Korean cultural heritage.</p>
     <p>Baekja (Korean white porcelain) and Chaekgado (paintings of books and scholarly objects on shelves) meet generative AI in this collaborative XR exhibition system. Instead of viewing artifacts passively, visitors speak about a personal memory; the system turns that narrative into an AI-generated texture and paints it onto a virtual porcelain vessel. Each finished piece is shelved in a shared Chaekgado-inspired bookcase, so the multi-user exhibition gradually accumulates into a collective “library of memories.”</p>
   </section>
   <section class="lang-ko">
     <h2>프로젝트 개요</h2>
-    <p>본 프로젝트는 한국의 전통 백자와 책·문방구를 그린 회화 양식인 책가도를 기반으로 협업형 가상현실 콘텐츠 프레임워크를 제안합니다. 사용자가 말로 전달한 기억을 음성 인식(STT) 모델로 텍스트로 변환하고, 이를 생성형 AI의 프롬프트로 활용해 개인의 기억을 반영한 다양한 화풍의 작품을 제작합니다. 제안하는 시스템은 사용자에게 의미 있는 기억과 한국 문화유산을 결합해 다중 사용자 협업형 확장현실(XR) 경험을 제공합니다.</p>
+    <p>본 프로젝트는 한국의 전통 백자와 책·문방구를 그린 회화 양식인 책가도를 기반으로 협업형 가상현실 콘텐츠 프레임워크를 제안합니다. 사용자가 말로 전달한 기억을 음성 인식(STT) 모델을 통해 텍스트로 변환하고, 이를 생성형 AI의 프롬프트로 활용해 개인의 기억을 반영한 다양한 화풍의 작품을 제작합니다. 제안하는 시스템은 사용자에게 의미 있는 기억과 한국 문화유산을 결합해 다중 사용자 협업형 확장현실(XR) 경험을 제공합니다.</p>
     <p>한국 전통의 백자와 책가도를 생성형 AI와 몰입형 인터랙션으로 재해석한 협업형 XR 전시 시스템입니다. 관람자는 전시를 눈으로만 감상하는 대신 자신의 기억을 음성으로 들려주고, 시스템은 그 이야기를 AI 텍스처로 변환해 가상 백자 표면에 입힙니다. 완성된 백자는 책가도에서 영감을 받은 가상 책장에 하나씩 쌓이고, 다중 사용자 XR 공간은 점차 공동의 “기억의 도서관”이 되어 갑니다.</p>
   </section>
 </div>
@@ -63,7 +63,7 @@ contribution: 50
 
 ### Chaekgado and Baekja
 
-Chaekgado is a genre of Joseon-dynasty painting that depicts shelves filled with books alongside treasured scholarly and everyday objects, as if an entire bookcase had been carefully transplanted onto a folding screen. Historically, artists drew two major compositional types: one that explicitly draws a bookshelf structure across multi-panel screens, commonly eight or ten panels, and another that omits the shelf framework to present an orderly arrangement of books and objects across the picture plane. The genre was created by court painters and by artists recognized for everyday-life scenes, and it became popular across many social classes, showing it wasn’t limited to elites.
+Chaekgado is a genre of Joseon-dynasty painting that depicts shelves filled with books alongside treasured scholarly and everyday objects, as if an entire bookcase had been carefully transplanted onto a folding screen. Historically, artists used two major compositional types: one that explicitly depicted a bookshelf structure across screens of eight or ten panels, and another that omitted the shelf framework to present an orderly arrangement of books and objects across the picture plane. The genre was created by court painters and by artists recognized for everyday-life scenes, and it became popular across many social classes, showing it wasn’t limited to elites.
 
 Baekja similarly originated as a practical vessel for storing food and daily items, but its role expanded over time as fabrication techniques and appreciation practices evolved. Defined by its muted whiteness and gentle sheen, Baekja provides a relatively open surface that does not prescribe a single, explicit narrative. This receptivity makes Baekja not only a functional container but also a medium through which meanings, such as emotions and personal memories, can be absorbed and consolidated. Leveraging these historical and cultural contexts, we present a connection between Chaekgado’s self-representational features and Baekja’s receptive surface, and develop a pipeline for applying memory-driven generative textures to porcelain to deliver personalized experiences.
 
@@ -130,7 +130,7 @@ These maps are then applied to a 3D digital model of Baekja via a custom shader,
 ## 4) Style Variation Control
 
 We present example textures generated using the memory-driven prompting approach described above. The first two samples demonstrate Western painting references: The Kiss by Gustav Klimt and Woman with a Parasol by Claude Monet. A key component of our system is that users can explicitly control the style variation, for example, the degree to which the generated output adheres to the original artwork’s visual identity.
-In the example based on the style of The Kiss, the generation emphasizes Klimt’s signature gold-toned ornamentation and decorative patterns, resulting in a texture where the reference style remains clearly recognizable. In contrast, the example based on Woman with a Parasol places greater emphasis on the woman and the user’s memory rather than reconstructing the original background composition. The output is reconfigured primarily around colors and atmosphere derived from the user’s personal memory, producing a more interpretive result.
+In the example based on the style of The Kiss, the generated texture emphasizes Klimt’s signature gold-toned ornamentation and decorative patterns, resulting in a texture where the reference style remains clearly recognizable. In contrast, the example based on Woman with a Parasol emphasizes the woman and the user’s memory rather than reproducing the original background composition. The output is reconfigured primarily around colors and atmosphere derived from the user’s personal memory, producing a more interpretive result.
 
 <figure style="width:81%;margin-left:auto;margin-right:auto;">
   <img src="/images/Fig4-1.png" alt="Gustav Klimt’s The Kiss Style" loading="lazy" style="width:100%;height:auto;margin-bottom:0;" />

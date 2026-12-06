@@ -23,7 +23,7 @@ resultKo: "2023 XR 디바이스 콘텐츠 메이커톤 우수상"
 
 ## Project Overview
 
-Hi! Medi is AR meditation content that helps elementary school children recognize and regulate their emotions. It pairs an application with a physical guidebook, and uses AR to make the normally invisible breath something a child can actually see, helping them understand the practice and stay engaged. The project was built in Unity (C#) and won the **Excellence Award** at the 2023 XR Device Content Makeathon.
+Hi! Medi is AR meditation content that helps elementary school children recognize and regulate their emotions. It pairs an application with a physical guidebook and uses AR to visualize breathing, helping children understand the practice and stay engaged. The project was built in Unity (C#) and won the **Excellence Award** at the 2023 XR Device Content Makeathon.
 
 Hi! Medi는 초등학생이 자신의 감정을 알아차리고 조절하는 힘을 기를 수 있도록 만든 AR 명상 콘텐츠입니다. 애플리케이션과 실물 가이드북을 함께 사용하는 구성으로, 눈에 보이지 않는 호흡을 AR로 시각화해 아이들이 명상 과정을 직관적으로 따라가며 몰입할 수 있게 했습니다. Unity(C#)로 개발했으며, 2023 XR 디바이스 콘텐츠 메이커톤에서 **우수상**을 수상했습니다.
 

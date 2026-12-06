@@ -5,11 +5,11 @@ categories: [Diffusion Model, Gaussian Splatting, 3D Reconstruction]
 thumbnail: /images/anchorgs_teaser.jpg
 summary: |
   <span style="display:block; text-align:justify; word-break:keep-all;">
-  I proposed WarPinGS, a sparse-view Gaussian splatting method for 3D surface reconstruction as my master’s thesis. By warping real input images into each target view and preserving observed regions in latent space, it guides generative synthesis to complete unobserved areas, mitigating hallucinations and improving cross-view consistency. From these consistent pseudo-views, I selectively extracted pixel-wise depth estimates to initialize and optimize the Gaussians without propagating geometric errors.
+  I proposed WarpinGS, a sparse-view Gaussian splatting method for 3D surface reconstruction, as part of my master’s thesis research. By warping real input images into each target view and preserving observed regions in latent space, it guides generative synthesis to complete unobserved areas, mitigating hallucinations and improving cross-view consistency. From these consistent pseudo-views, I selectively extracted pixel-wise depth estimates to initialize and optimize the Gaussians without propagating geometric errors.
   </span>
   <br>
   <span style="display:block; text-align:justify; word-break:keep-all;">
-  WarPinGS는 석사 학위 연구로 설계한 희소 시점(sparse-view) 기반의 3D 표면 복원 가우시안 스플래팅 프레임워크입니다. 생성 모델이 이미 관측된 영역까지 변형하거나 환각 현상을 유발하는 문제를 막기 위해, 실제 입력 이미지를 목표 시점으로 워핑하고 잠재 공간(latent space)에서 관측 영역을 고정한 채 미관측 영역만 생성하도록 제어했습니다. 이를 통해 시점 간 일관성을 확보하고, 합성된 영상에서 신뢰도 높은 깊이 추정값을 픽셀 단위로 선별해 가우시안의 초기화와 최적화에 활용했습니다.
+  WarpinGS는 석사 학위 연구로 설계한 희소 시점(sparse-view) 기반의 3D 표면 복원 가우시안 스플래팅 프레임워크입니다. 생성 모델이 이미 관측된 영역까지 변형하거나 환각 현상을 유발하는 문제를 막기 위해, 실제 입력 이미지를 목표 시점으로 워핑하고 잠재 공간(latent space)에서 관측 영역을 고정한 채 미관측 영역만 생성하도록 제어했습니다. 이를 통해 시점 간 일관성을 확보하고, 합성된 영상에서 신뢰도 높은 깊이 추정값을 픽셀 단위로 선별해 가우시안의 초기화와 최적화에 활용했습니다.
   </span>
 badge: "Research"
 accent: "research"

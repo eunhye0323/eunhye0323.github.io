@@ -48,7 +48,7 @@ hidden: true
 
 ## 프로젝트 개요
 
-제한된 수의 입력 이미지로부터 새로운 시점의 영상을 생성하는 **Novel View Synthesis (NVS)** 는 VR/AR, 디지털 트윈, 로보틱스, 자율주행 시뮬레이션 등 다양한 분야에 활용되는 핵심 과제입니다. 최근 **3D Gaussian Splatting (3DGS)** 은 높은 렌더링 품질과 실시간 렌더링 성능을 바탕으로 NVS를 위한 효과적인 장면 표현 방식으로 주목받고 있습니다. 그러나 입력 뷰가 제한적인 sparse-view 환경에서는 안정적인 scene geometry를 복원하기 어렵습니다. 특히 unbounded outdoor scene에서는 제한적인 view overlap과 넓은 unobserved regions으로 인해 기하 추정이 불안정해지고, geometric distortion이나 floaters와 같은 artifacts가 발생할 수 있습니다.
+제한된 수의 입력 이미지로부터 새로운 시점의 영상을 생성하는 **Novel View Synthesis (NVS)**는 VR/AR, 디지털 트윈, 로보틱스, 자율주행 시뮬레이션 등 다양한 분야에 활용되는 핵심 과제입니다. 최근 **3D Gaussian Splatting (3DGS)**은 높은 렌더링 품질과 실시간 렌더링 성능을 바탕으로 NVS를 위한 효과적인 장면 표현 방식으로 주목받고 있습니다. 그러나 입력 뷰가 제한적인 sparse-view 환경에서는 안정적인 scene geometry를 복원하기 어렵습니다. 특히 unbounded outdoor scene에서는 제한적인 view overlap과 넓은 미관측 영역으로 인해 기하 추정이 불안정해지고, geometric distortion이나 floaters와 같은 artifacts가 발생할 수 있습니다.
 
 **GradeS**는 장면의 기하 구조를 안정화하는 과정과 생성 결과의 신뢰도를 고려한 diffusion supervision을 결합하여, 부족한 관측 정보를 pseudo-view로 보완하면서도 부정확한 생성 정보가 3DGS 학습에 미치는 영향을 줄이는 것을 목표로 합니다. 먼저, **장면을 렌더링하는 Baseline 3DGS에 Depth-Consistency Regularization을 적용하여 관측된 영역의 기하 구조를 안정화합니다.** 이렇게 안정화된 3DGS에서 새로운 시점의 영상을 렌더링하고, 이를 **Scene-Grounding Guidance**로 활용하여 diffusion model이 기존 장면의 구조와 외형을 유지한 상태에서 새로운 시점을 생성하도록 유도합니다. 생성 과정에서는 **stage-wise latent blending**을 적용해 입력 영상에서 충분히 관측된 영역은 최대한 보존하고, 관측되지 않았거나 정보가 부족한 영역을 중심으로 새로운 내용을 보완합니다. 마지막으로 **생성된 pseudo-view의 신뢰도를 추정하고, 신뢰도가 높은 영역에 더 큰 가중치를 부여하여 3DGS 학습에 반영합니다.** 이를 통해 기존에 안정적으로 복원된 장면 구조는 유지하면서도 부족한 관측 영역을 효과적으로 보완하여 sparse-view 환경에서의 Novel View Synthesis 성능을 향상시킵니다.
 
@@ -58,7 +58,7 @@ hidden: true
 
 ## Problem & Motivation
 
-Existing sparse-view 3DGS approaches mainly address insufficient observations through two directions: **depth regularization** and **diffusion-based pseudo-view supervision**. Depth-Regularized 3DGS methods use depth priors to reduce geometric inconsistencies caused by sparse observations, helping stabilize scene geometry and improve structural consistency in observed regions. This can suppress geometric distortions and texture degradation. However, these approaches primarily regularize geometry inferred from existing observations and therefore have limited ability to recover missing appearance and geometry cues in largely unobserved regions.
+Existing sparse-view 3DGS approaches mainly address insufficient observations through two approaches: **depth regularization** and **diffusion-based pseudo-view supervision**. Depth-Regularized 3DGS methods use depth priors to reduce geometric inconsistencies caused by sparse observations, helping stabilize scene geometry and improve structural consistency in observed regions. This can suppress geometric distortions and texture degradation. However, these approaches primarily regularize geometry inferred from existing observations and therefore have limited ability to recover missing appearance and geometry cues in largely unobserved regions.
 
 In contrast, Diffusion-Based Pseudo-View Supervision generates additional views to provide visual cues for regions that are not sufficiently covered by the input views. However, sparse observations provide weak constraints for the generation process, which can lead to hallucinated appearance or geometry inconsistent with the input views, as well as multi-view inconsistencies among generated pseudo-views. Moreover, uniformly using unreliable generated regions as supervision can introduce erroneous information into 3DGS optimization and cause errors to accumulate. Therefore, reliable pseudo-view supervision under sparse-view conditions requires determining **where additional generation is needed** and **how strongly generated information should influence 3DGS optimization**.
 
@@ -105,7 +105,7 @@ GradeS is evaluated on the Mip-NeRF 360 and Tanks & Temples benchmarks under 3/4
 
 ## 정량적 결과
 
-GradeS는 Mip-NeRF 360 과 Tanks & Temples 벤치마크에서 3/4-, 6-, 9-view 입력 조건을 사용하여 평가하였습니다. 성능은 테스트 뷰에 대한 PSNR, SSIM, LPIPS 지표로 측정하였습니다. Depth-Regularization 기반 Sparse-view 3DGS 방법인 <strong>FSGS (ECCV 2024)</strong>와 Diffusion-Supervision 기반 <strong>GuidedVD (CVPR 2025)</strong>를 비교 대상으로 하였으며, GradeS는 모든 장면과 평가 지표에서 일관된 성능 개선을 보였습니다.
+GradeS는 Mip-NeRF 360과 Tanks & Temples 벤치마크에서 3/4-, 6-, 9-view 입력 조건을 사용하여 평가하였습니다. 성능은 테스트 뷰에 대한 PSNR, SSIM, LPIPS 지표로 측정하였습니다. Depth-Regularization 기반 Sparse-view 3DGS 방법인 <strong>FSGS (ECCV 2024)</strong>와 Diffusion-Supervision 기반 <strong>GuidedVD (CVPR 2025)</strong>를 비교 대상으로 하였으며, GradeS는 모든 장면과 평가 지표에서 일관된 성능 개선을 보였습니다.
 
 | Scene | FSGS (ECCV 2024) | GuidedVD (CVPR 2025) | **GradeS (Ours)** |
 |---|---|---|---|
@@ -113,7 +113,7 @@ GradeS는 Mip-NeRF 360 과 Tanks & Temples 벤치마크에서 3/4-, 6-, 9-view �
 | Mip-NeRF 360 · Bicycle | 15.44 / 0.262 / 0.528 | 17.51 / 0.339 / 0.507 | **17.74 / 0.354 / 0.480** |
 | Tanks & Temples · Truck | 14.80 / 0.502 / 0.402 | 16.44 / 0.551 / 0.399 | **16.50 / 0.559 / 0.384** |
 
-<p style="font-size: 0.9em; color: #64748b;">PSNR↑ / SSIM↑ / LPIPS↓. Additional per-scene results and ablations beyond these are available on the <a href="https://eunhye0323.github.io/GradeS/">project page</a>.<br>이 외 scene별 result와 ablation은 <a href="https://eunhye0323.github.io/GradeS/">프로젝트 페이지</a>에서 확인할 수 있습니다.</p>
+<p style="font-size: 0.9em; color: #64748b;">PSNR↑ / SSIM↑ / LPIPS↓. Additional per-scene results and ablations beyond these are available on the <a href="https://eunhye0323.github.io/GradeS/">project page</a>.<br>그 밖의 장면별 결과와 절제 실험은 <a href="https://eunhye0323.github.io/GradeS/">프로젝트 페이지</a>에서 확인할 수 있습니다.</p>
 
 ---
 
@@ -123,7 +123,7 @@ Qualitatively, GradeS preserves scene appearance while recovering more stable ge
 
 ### 정성적 결과
 
-정성적 비교 결과, GradeS는 sparse-view 환경에서도 장면의 외형을 유지하면서 보다 안정적인 geometry를 복원하고 floating artifacts를 감소시키는 것을 확인할 수 있습니다.
+정성적 비교 결과, GradeS가 sparse-view 환경에서도 장면의 외형을 유지하면서 보다 안정적인 기하 구조를 복원하고 floating artifacts를 줄이는 것을 확인할 수 있습니다.
 
 360° orbit renderings, GuidedVD vs. GradeS (Ours):<br>360° 궤도 렌더링, GuidedVD와 GradeS(Ours) 비교:
 
@@ -131,7 +131,7 @@ Qualitatively, GradeS preserves scene appearance while recovering more stable ge
 
 <video controls muted loop playsinline style="width:100%; border-radius:12px;" src="https://eunhye0323.github.io/GradeS/static/videos/train_gvd_vs_ours_s9.mp4"></video>
 
-Interactive slider comparisons, including baseline comparisons and a Kitchen-scene ablation, are available on the [project page](https://eunhye0323.github.io/GradeS/).<br>베이스라인 비교와 Kitchen 장면 ablation을 포함한 인터랙티브 슬라이더 비교는 [프로젝트 페이지](https://eunhye0323.github.io/GradeS/)에서 볼 수 있습니다.
+Interactive slider comparisons, including baseline comparisons and a Kitchen-scene ablation, are available on the [project page](https://eunhye0323.github.io/GradeS/).<br>베이스라인 비교와 Kitchen 장면의 절제 실험을 포함한 인터랙티브 슬라이더 비교는 [프로젝트 페이지](https://eunhye0323.github.io/GradeS/)에서 볼 수 있습니다.
 
 <!--
 ---

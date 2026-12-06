@@ -1,5 +1,5 @@
 ---
-title: "BCI Neurofeedback Game based on Attention and Relaxation Training"
+title: "BCI Neurofeedback Game Based on Attention and Relaxation Training"
 categories: [BCI, Game, Neurofeedback]
 thumbnail: /images/dead_or_calm.png
 summary: "A Unity-based BCI neurofeedback game that enables attention and relaxation training through gamified gameplay mechanics."
@@ -23,7 +23,7 @@ resultKo: "한국게임학회 2023 춘계 논문·우수논문상, 2024 메타�
 
 ### Project Overview
 
-A Unity game that turns attention and relaxation training into play. I started by analyzing eight prior BCI neurofeedback studies, then built the neurofeedback system around the kind of engaging mechanics found in commercial games. During play, EEG signals measure the player's attention and relaxation levels and feed directly into the gameplay, the training happens while playing, not as a separate exercise.
+A Unity game that turns attention and relaxation training into play. I started by analyzing eight prior BCI neurofeedback studies, then built the neurofeedback system around the kind of engaging mechanics found in commercial games. During play, the player's attention and relaxation levels are measured using EEG signals and fed directly into the gameplay. Training takes place through play rather than as a separate exercise.
 
 집중·이완 훈련을 게임 플레이로 풀어낸 Unity 기반 BCI 뉴로피드백 게임입니다. 8건의 BCI 뉴로피드백 선행 연구를 분석한 결과를 바탕으로, 상용 게임이 가진 재미와 몰입 요소를 뉴로피드백 시스템에 반영했습니다. 플레이 중 EEG 신호로 측정한 집중도와 이완 상태가 게임 플레이에 그대로 반영되기 때문에, 별도의 훈련 과정 없이 게임을 즐기는 것만으로 자연스럽게 훈련이 이루어집니다.
 
@@ -33,8 +33,8 @@ A Unity game that turns attention and relaxation training into play. I started b
 ### Achievements
 
 - Paper published at the **2023 Spring Conference of the Korean Society for Game Science**
-- Received **Best Paper Award** at the conference
-- Awarded **Encouragement Prize (3rd Place)** in the *2024 Metaverse Developer Competition* (Woongjin ThinkBig Award)
+- Received the **Best Paper Award** at the conference
+- Awarded the **Encouragement Prize (3rd Place)** in the *2024 Metaverse Developer Competition* (Woongjin ThinkBig Award)
 
 - **한국게임학회 2023 춘계 학술발표대회 논문 게재**
 - **우수논문상 수상**
@@ -88,7 +88,7 @@ allowfullscreen>
 
 ### System Design
 
-The game is built in Unity (C#). Attention and relaxation levels are read from EEG in real time and mapped to game mechanics and player interactions, with gamified feedback that nudges players toward maintaining or raising the target cognitive state. Doing well at the game and doing well at the training end up being the same thing.
+The game is built in Unity (C#). Attention and relaxation levels are derived from EEG signals in real time and mapped to game mechanics and player interactions, with gamified feedback that nudges players toward maintaining or raising the target cognitive state. Doing well at the game and doing well at the training end up being the same thing.
 
 게임은 Unity(C#)로 구현했습니다. EEG로 측정한 집중도와 이완 상태를 실시간으로 게임 메커니즘과 플레이어 인터랙션에 연결하고, 목표 인지 상태를 유지하거나 끌어올리도록 유도하는 게임화 피드백을 설계했습니다. 결과적으로 게임을 잘 플레이하는 것이 곧 집중과 이완을 조절하는 훈련이 되는 구조입니다.
 

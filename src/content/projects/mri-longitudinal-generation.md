@@ -5,11 +5,11 @@ categories: [Diffusion Model, Medical Imaging]
 thumbnail: /images/iitp_synth.png
 summary: |
   <span style="display:block; text-align:justify; word-break:keep-all;">
-  I develop an end-to-end conditional diffusion pipeline including data preprocessing, conditioning, training, and evaluation to synthesize future 3D brain MRI scans from baseline scans and cortical surface meshes. I also designed and built SSTDV platform using Astro, TypeScript, and Tailwind CSS to share software, datasets, and demos from participating institutions. In addition, I analyzed 60 survey responses on medical synthetic data into a technical report outlining user needs and development guidelines.
+  I developed an end-to-end conditional diffusion pipeline covering data preprocessing, conditioning, training, and evaluation to synthesize future 3D brain MRI scans from baseline scans and cortical surface meshes. I also designed and built the SSTDV platform using Astro, TypeScript, and Tailwind CSS to share software, datasets, and demos from participating institutions. In addition, I analyzed 60 survey responses on synthetic data for medical imaging and compiled the findings into a technical report outlining user needs and development guidelines.
   </span>
   <br>
   <span style="display:block; text-align:justify; word-break:keep-all;">
-  IITP '목적 맞춤형 합성데이터 생성 및 평가기술 개발' 연구과제에서 현재 뇌 MRI와 Cortical Surface Mesh를 조건으로 미래 시점의 3D MRI를 생성하는 Conditional Diffusion 연구를 수행했습니다. 데이터 전처리부터 Conditioning 구성, 모델 학습과 평가를 담당했습니다. 또한 기관별 공개 SW, 데이터셋, 실증 사례를 모은 SSTDV 플랫폼을 Astro, TypeScript, Tailwind CSS로 기획, 개발, 운영했습니다. 의료 합성 데이터 활용에 관한 설문 응답 60건을 분석하고, 활용 수요와 후속 개발 방향을 정리한 Technical Report를 작성했습니다.
+  IITP '목적 맞춤형 합성데이터 생성 및 평가기술 개발' 연구과제에서 현재 시점의 뇌 MRI와 피질 표면 메시를 조건으로 미래 시점의 3D MRI를 생성하는 Conditional Diffusion 연구를 수행했습니다. 데이터 전처리, 조건 정보 구성, 모델 학습 및 평가를 담당했습니다. 또한 기관별 공개 SW, 데이터셋, 실증 사례를 모은 SSTDV 플랫폼을 Astro, TypeScript, Tailwind CSS로 기획, 개발, 운영했습니다. 의료 합성 데이터 활용에 관한 설문 응답 60건을 분석하고, 활용 수요와 후속 개발 방향을 정리한 기술보고서를 작성했습니다.
   </span>
 badge: "Research"
 accent: "research"
@@ -22,7 +22,7 @@ shortTitleKo: "뇌 MRI 생성 및 SSTDV"
 roleEn: "IITP project: MRI generation research, SSTDV platform development and operation, survey analysis"
 roleKo: "IITP 과제: MRI 생성 연구, SSTDV 플랫폼 기획·개발·운영, 설문 분석"
 stack: ["Conditional diffusion", "Astro", "TypeScript", "Tailwind CSS"]
-resultEn: "Analyzed 60 survey responses into a technical report; evaluated generated MRI with Dice and FID"
+resultEn: "Analyzed 60 survey responses and compiled a technical report; evaluated generated MRI scans using Dice and FID"
 resultKo: "설문 응답 60건 분석·기술보고서 작성, Dice·FID로 생성 MRI 평가"
 contribution: 40
 ---
@@ -55,7 +55,7 @@ Cortical structure information derived from the pial and white matter surfaces w
 
 ### (2) Training and Evaluation
 
-The current MRI and structural information served as conditions, with the follow-up T1 MRI used as the training target. At inference, the model generated a future scan from the current-timepoint inputs.Generated scans were evaluated for both anatomical agreement and image distribution similarity. Dice Score measured cortical region overlap with the reference follow-up scans, while FID measured differences between the feature distributions of generated and reference images. These evaluations assessed generation quality rather than clinical prediction accuracy.
+The current MRI and structural information served as conditions, with the follow-up T1 MRI used as the training target. At inference, the model generated a future scan from the current-timepoint inputs. Generated scans were evaluated for both anatomical agreement and image distribution similarity. The Dice score measured cortical region overlap with the reference follow-up scans, while FID measured differences between the feature distributions of generated and reference images. These evaluations assessed generation quality rather than clinical prediction accuracy.
 
 ## 1) 종단 뇌 MRI 합성 연구
 
@@ -67,11 +67,11 @@ Pial surface와 white matter surface에서 얻은 피질 구조 정보를 Volume
 
 ### (2) 학습 및 평가
 
-현재 MRI와 구조 정보를 입력 조건으로 구성하고, 실제 후속 시점의 T1 MRI를 학습 타깃으로 사용했습니다. 추론에서는 현재 시점의 입력을 조건으로 미래 MRI를 생성했습니다. 평가에서는 해부학적 구조의 일치도와 영상 분포의 유사성을 구분했습니다. Dice Score로 생성 영상과 실제 후속 시점 영상의 피질 영역 일치도를 측정하고, FID로 두 영상 집합의 특징 분포 차이를 비교했습니다. 평가 범위는 생성 영상의 품질이며, 임상적 예측 성능을 검증한 것은 아닙니다.
+현재 MRI와 구조 정보를 입력 조건으로 구성하고, 실제 후속 시점의 T1 MRI를 학습 타깃으로 사용했습니다. 추론에서는 현재 시점의 입력을 조건으로 미래 MRI를 생성했습니다. 평가에서는 해부학적 구조의 일치도와 영상 분포의 유사성을 구분했습니다. Dice score로 생성 영상과 실제 후속 시점 영상의 피질 영역 일치도를 측정하고, FID로 두 영상 집합의 특징 분포 차이를 비교했습니다. 평가 범위는 생성 영상의 품질이며, 임상적 예측 성능을 검증한 것은 아닙니다.
 
 ## 2) SSTDV Platform Development
 
-In 2026, changes to the project budget and agreement led to changes in participating institutions, leaving a gap in platform development and maintenance. Based on experience managing the project’s research outputs, responsibilities were extended to planning, building, and operating Synthetic Spatio-Temporal Data Vault (SSTDV). Built with Astro, TypeScript, and Tailwind CSS, SSTDV brings together software, datasets, and demonstration cases from universities, companies, and research institutes. Outputs from different institutions were organized into a common content structure, with software descriptions linked to their GitHub repositories. The work covered content organization, website development, and updates during operation. The archive included the following outputs.
+In 2026, changes to the project budget and agreement led to changes in participating institutions, leaving a gap in platform development and maintenance. Based on experience managing the project’s research outputs, responsibilities were extended to planning, building, and operating the Synthetic Spatio-Temporal Data Vault (SSTDV). Built with Astro, TypeScript, and Tailwind CSS, SSTDV brings together software, datasets, and demonstration cases from universities, companies, and research institutes. Outputs from different institutions were organized into a common content structure, with software descriptions linked to their GitHub repositories. The work covered content organization, website development, and updates during operation. The screenshots below show the platform’s main sections.
 
 [SSTDV Platform](https://sstdv-project.github.io/en/)
 

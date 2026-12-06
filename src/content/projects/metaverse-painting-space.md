@@ -71,7 +71,7 @@ A 2D artwork was first converted into a spatial representation, then layered wit
 
 ## Cultural Exchange Scenario
 
-One scenario placed audiences in New York and Korea inside the same metaverse space. Paintings from MoMA in New York and works from the KAIST Art Museum in Daejeon were reconstructed as interactive environments, and visitors from both cities explored the artworks together, a way of sharing cultural heritage and artistic narratives across distance through immersive technology.
+One scenario placed audiences in New York and Korea inside the same metaverse space. Paintings from MoMA in New York and works from the KAIST Art Museum in Daejeon were reconstructed as interactive environments, and visitors from both cities explored the artworks together. This offered a way to share cultural heritage and artistic narratives across distance through immersive technology.
 
 ---
 
