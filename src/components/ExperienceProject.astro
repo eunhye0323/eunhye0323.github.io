@@ -44,9 +44,9 @@ const {
     <div class="resume-project-header">
     <h4 class="resume-publication-title">
       {href ? (
-        <a href={href} class="hover:text-blue-600 hover:underline underline-offset-4 transition-colors">
+        <a href={href} class="hover:text-accent-ink hover:underline underline-offset-4 transition-colors">
           <span class="lang-en">{titleEn}</span><span class="lang-ko">{titleKo}</span>
-          <span aria-hidden="true" class="ml-1 text-sm text-blue-600">↗</span>
+          <span aria-hidden="true" class="ml-1 text-sm text-accent-ink">↗</span>
         </a>
       ) : (
         <><span class="lang-en">{titleEn}</span><span class="lang-ko">{titleKo}</span></>
@@ -77,7 +77,7 @@ const {
                   {links.map((link, linkIndex) => (
                     <>
                       {linkIndex > 0 && ', '}
-                      <a href={link.href} target="_blank" rel="noopener noreferrer" class="font-medium text-blue-600 hover:underline underline-offset-2">{link.labelEn}</a>
+                      <a href={link.href} target="_blank" rel="noopener noreferrer" class="font-medium text-accent-ink hover:underline underline-offset-2">{link.labelEn}</a>
                     </>
                   ))}
                   {')'}
@@ -101,7 +101,7 @@ const {
                   {links.map((link, linkIndex) => (
                     <>
                       {linkIndex > 0 && ', '}
-                      <a href={link.href} target="_blank" rel="noopener noreferrer" class="font-medium text-blue-600 hover:underline underline-offset-2">{link.labelKo}</a>
+                      <a href={link.href} target="_blank" rel="noopener noreferrer" class="font-medium text-accent-ink hover:underline underline-offset-2">{link.labelKo}</a>
                     </>
                   ))}
                   {')'}

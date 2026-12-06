@@ -21,10 +21,10 @@
   @apply shrink-0 text-[11px] font-medium tabular-nums text-slate-400;
 }
 .resume .resume-toc a[aria-current="location"] {
-  @apply border-blue-600 bg-blue-50/50 font-semibold text-slate-900;
+  @apply border-accent bg-accent-light font-semibold text-slate-900;
 }
 .resume .resume-toc a[aria-current="location"] .resume-toc-index {
-  @apply text-blue-600;
+  @apply text-accent-ink;
 }
 .resume .resume-mobile-contents {
   @apply mb-6 border-b border-slate-200 pb-4;
@@ -36,7 +36,7 @@
   display: none;
 }
 .resume .resume-mobile-contents > summary:focus-visible {
-  @apply rounded outline outline-2 outline-offset-4 outline-blue-600;
+  @apply rounded outline outline-2 outline-offset-4 outline-accent-ink;
 }
 .resume .resume-toc-chevron {
   @apply ml-auto h-4 w-4 shrink-0 text-slate-500;
@@ -70,7 +70,7 @@
   }
 }
 .resume a:focus-visible {
-  @apply rounded outline outline-2 outline-offset-4 outline-blue-600;
+  @apply rounded outline outline-2 outline-offset-4 outline-accent-ink;
 }
 .resume .resume-section {
   @apply mt-14 sm:mt-20;
@@ -84,7 +84,7 @@
   overflow-wrap: anywhere;
 }
 .resume .resume-section-number {
-  @apply shrink-0 text-sm font-semibold tracking-normal tabular-nums text-blue-600;
+  @apply shrink-0 text-sm font-semibold tracking-normal tabular-nums text-accent-ink;
 }
 .resume .resume-subtitle {
   @apply text-lg font-bold leading-relaxed text-slate-900 sm:text-xl;
@@ -102,7 +102,7 @@
 }
 .resume .resume-lab-header .resume-subtitle::before {
   content: '';
-  @apply absolute left-0 top-1.5 h-5 w-1 rounded-full bg-blue-600;
+  @apply absolute left-0 top-1.5 h-5 w-1 rounded-full bg-accent;
 }
 .resume .resume-lab-projects,
 .resume .resume-lab-topics {
@@ -113,7 +113,7 @@
 }
 .resume .resume-publication-category::before {
   content: '';
-  @apply h-5 w-1 rounded-full bg-blue-600;
+  @apply h-5 w-1 rounded-full bg-accent;
 }
 .resume .resume-publication-list {
   @apply mb-6 flex flex-col;

@@ -51,7 +51,7 @@ function splitSummary(html: string) {
             href={p.externalUrl || `/projects/${p.slug}/`}
             target={p.externalUrl ? '_blank' : undefined}
             rel={p.externalUrl ? 'noopener' : undefined}
-            class="group scroll-mt-20 rounded-xl border border-gray-200 bg-white overflow-hidden hover:border-blue-300 transition-all flex flex-col md:flex-row"
+            class="group scroll-mt-20 rounded-xl border border-gray-200 bg-white overflow-hidden hover:border-accent transition-all flex flex-col md:flex-row"
           >
             <div class="aspect-video md:aspect-auto md:w-2/5 md:min-h-[200px] shrink-0 overflow-hidden bg-white flex items-center justify-center p-3 md:border-r md:border-gray-100">
               <img src={p.thumbnail} alt="" class="w-full h-full object-contain group-hover:scale-[1.02] transition-transform duration-300" />
@@ -67,7 +67,7 @@ function splitSummary(html: string) {
                   new Date(p.date).toLocaleDateString('en-US', { year: 'numeric', month: 'short' })
                 )}
               </span>
-              <h2 class="text-base font-semibold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors">
+              <h2 class="text-base font-semibold text-slate-900 leading-snug group-hover:text-accent-ink transition-colors">
                 {p.titleKo ? (
                   <>
                     <span class="lang-en">{p.title}</span>

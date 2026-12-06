@@ -11,7 +11,12 @@ export default {
         heading: ['InterVariable', 'Inter', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', ...defaultTheme.fontFamily.sans],
       },
       colors: {
-        primary: '#2563eb',
+        primary: '#087CB0',
+        accent: {
+          DEFAULT: '#38BDF8',
+          light: '#E8F7FF',
+          ink: '#087CB0',
+        },
       },
     },
   },

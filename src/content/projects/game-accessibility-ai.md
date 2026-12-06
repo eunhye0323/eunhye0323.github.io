@@ -2,11 +2,12 @@
 title: "Conversational AI Service for Game Accessibility"
 titleKo: "게임 접근성 향상을 위한 RAG 기반 대화형 AI GAIA 개발 및 평가"
 categories: [LLM/VLM, HCI, Accessibility]
+badge: Research
 summary: |
-  <span style="display:block; text-align:justify; word-break:keep-all;">I developed and evaluated Game AI Assistant (GAIA), a RAG-based LLM chatbot that supports information seeking by players with disabilities to improve game accessibility. Through an accessibility panel session with players with disabilities, I identified their information needs and accessibility requirements during gameplay, then collected game and accessibility data to build a domain-specific database. Using Python, LangChain, and FAISS, I implemented a RAG pipeline that retrieves information relevant to user questions and incorporates the retrieved context into the LLM’s response generation. I also integrated voice input and output and game-screen image analysis into the Discord interface, extending GAIA into a conversational AI system that uses text, audio, and visual information during gameplay. In pilot testing, I quantitatively evaluated generated responses using ROUGE-1 and RDASS to assess content alignment and semantic similarity, and compared the results across metrics to analyze response characteristics.</span>
+  <span style="display:block; text-align:justify; word-break:keep-all;">We developed and evaluated Game AI Assistant (GAIA), a RAG-based LLM chatbot that supports information seeking by players with disabilities to improve game accessibility. Through an accessibility panel session with players with disabilities, We identified their information needs and accessibility requirements during gameplay, then collected game and accessibility data to build a domain-specific database. Using Python, LangChain, and FAISS, We implemented a RAG pipeline that retrieves information relevant to user questions and incorporates the retrieved context into the LLM’s response generation. We also integrated voice input and output and game-screen image analysis into the Discord interface, extending GAIA into a conversational AI system that uses text, audio, and visual information during gameplay. In pilot testing, We quantitatively evaluated generated responses using ROUGE-1 and RDASS to assess content alignment and semantic similarity, and compared the results across metrics to analyze response characteristics.</span>
   <br>
   <span style="display:block; text-align:justify; word-break:keep-all;">게임 접근성 향상을 위해 장애 플레이어의 정보 탐색을 지원하는 RAG 기반 LLM 챗봇 Game AI Assistant(GAIA)를 개발하고 평가했습니다. 장애 플레이어 접근성 패널 세션을 통해 실제 플레이 과정에서 필요한 정보와 접근성 요구를 파악하고, 이를 바탕으로 게임 및 접근성 데이터를 직접 수집해 도메인 DB를 구축했습니다. 이후 Python, LangChain, FAISS를 활용해 사용자 질문과 관련된 정보를 검색하고, 검색 결과를 LLM의 답변 생성에 반영하는 RAG 파이프라인을 구현했습니다. 또한 실제 게임 플레이 중 사용할 수 있도록 Discord 인터페이스에 음성 입출력과 게임 화면 이미지 분석 기능을 연동해 텍스트, 음성, 시각 정보를 활용할 수 있는 대화형 AI 시스템으로 확장했습니다. 파일럿 테스트를 통해 생성 응답을 ROUGE-1과 RDASS로 정량 평가하여 응답의 내용 일치도와 의미적 유사성을 검증하고, 지표별 결과를 비교해 응답 특성을 분석했습니다.</span>
-thumbnail: /images/gaia/discord-usage.png
+thumbnail: /images/gaia/teaser.svg
 date: 2025-02-01
 periodEn: "2024.09 – 2025.02 (6 months)"
 periodKo: "2024.09 – 2025.02 (6개월)"
@@ -23,11 +24,10 @@ contribution: 40
 
 ## Project Overview
 
-I developed and evaluated Game AI Assistant (GAIA), a RAG-based LLM chatbot that supports information seeking by players with disabilities to improve game accessibility. Through an accessibility panel session with players with disabilities, I identified their information needs and accessibility requirements during gameplay, then collected game and accessibility data to build a domain-specific database. Using Python, LangChain, and FAISS, I implemented a RAG pipeline that retrieves information relevant to user questions and incorporates the retrieved context into the LLM’s response generation. I also integrated voice input and output and game-screen image analysis into the Discord interface, extending GAIA into a conversational AI system that uses text, audio, and visual information during gameplay. In pilot testing, I quantitatively evaluated generated responses using ROUGE-1 and RDASS to assess content alignment and semantic similarity, and compared the results across metrics to analyze response characteristics.
+We developed and evaluated Game AI Assistant (GAIA), a RAG-based LLM chatbot that supports information seeking by players with disabilities to improve game accessibility. Through an accessibility panel session with players with disabilities, we analyzed their information needs and accessibility requirements during gameplay, then collected game and accessibility data to build a domain-specific database. Using Python, LangChain, and FAISS, I implemented a RAG pipeline that retrieves information relevant to user questions and incorporates the retrieved context into the LLM’s response generation. We also integrated voice input and output and game-screen image analysis into the Discord interface, extending GAIA into a conversational AI system that uses text, audio, and visual information during gameplay. In pilot testing, we quantitatively evaluated generated responses using ROUGE-1 and RDASS to assess content alignment and semantic similarity, and compared the results across metrics to analyze response characteristics.
 
 <figure class="gaia-teaser" aria-label="GAIA usage and system architecture">
-  <img src="/images/gaia/discord-usage.png" alt="GAIA Discord commands and interaction example" width="1600" height="531" />
-  <img src="/images/gaia/system-architecture.svg" alt="GAIA architecture: STT input, GPT-4 Turbo, RAG retrieval, and TTS output" width="1400" height="460" />
+  <img src="/images/gaia/teaser.svg" alt="GAIA Discord usage example and system architecture with RAG retrieval, voice input and output" width="1600" height="1100" />
 </figure>
 
 <!--
@@ -42,8 +42,7 @@ I developed and evaluated Game AI Assistant (GAIA), a RAG-based LLM chatbot that
 게임 접근성 향상을 위해 장애 플레이어의 정보 탐색을 지원하는 RAG 기반 LLM 챗봇 Game AI Assistant(GAIA)를 개발하고 평가했습니다. 장애 플레이어 접근성 패널 세션을 통해 실제 플레이 과정에서 필요한 정보와 접근성 요구를 파악하고, 이를 바탕으로 게임 및 접근성 데이터를 직접 수집해 도메인 DB를 구축했습니다. 이후 Python, LangChain, FAISS를 활용해 사용자 질문과 관련된 정보를 검색하고, 검색 결과를 LLM의 답변 생성에 반영하는 RAG 파이프라인을 구현했습니다. 또한 실제 게임 플레이 중 사용할 수 있도록 Discord 인터페이스에 음성 입출력과 게임 화면 이미지 분석 기능을 연동해 텍스트, 음성, 시각 정보를 활용할 수 있는 대화형 AI 시스템으로 확장했습니다. 파일럿 테스트를 통해 생성 응답을 ROUGE-1과 RDASS로 정량 평가하여 응답의 내용 일치도와 의미적 유사성을 검증하고, 지표별 결과를 비교해 응답 특성을 분석했습니다.
 
 <figure class="gaia-teaser" aria-label="GAIA 사용 예시 및 시스템 구조">
-  <img src="/images/gaia/discord-usage.png" alt="GAIA Discord 명령어와 사용 예시" width="1600" height="531" />
-  <img src="/images/gaia/system-architecture.svg" alt="GAIA 시스템 구조: STT 입력, GPT-4 Turbo, RAG 검색 및 TTS 출력" width="1400" height="460" />
+  <img src="/images/gaia/teaser.svg" alt="GAIA Discord 사용 예시와 RAG 검색 및 음성 입출력 시스템 플로우" width="1600" height="1100" />
 </figure>
 
 <!--
@@ -111,7 +110,7 @@ Players invite GAIA to a Discord channel and use `/ask` to request information a
 
 The `/voice` command supports spoken questions and spoken responses through Google speech-to-text and text-to-speech. This provides an alternative to typing while operating a game controller.
 
-### (3) Multimedia Assistance
+### (3) Image and Video Search Assistance
 
 The `/youtube` command searches for relevant tutorial videos using YoutubeSearch. Image-related commands support screenshot analysis and related-image search. These features complement text-based guidance when players want visual examples or help interpreting a game screen.
 
@@ -125,7 +124,7 @@ The `/youtube` command searches for relevant tutorial videos using YoutubeSearch
 
 `/voice` 명령어로 질문을 말하고 답변을 음성으로 들을 수 있도록 Google 음성 인식(STT)과 음성 합성(TTS)을 연동했습니다. 게임 컨트롤러를 조작하는 상황에서 텍스트 입력을 대신할 수 있는 상호작용 방식입니다.
 
-### (3) 멀티미디어 지원
+### (3) 이미지 및 영상 검색 지원
 
 `/youtube` 명령어는 YoutubeSearch를 이용해 관련 튜토리얼 영상을 검색합니다. 이미지 관련 명령어로 스크린샷 분석과 관련 이미지 검색도 지원합니다. 시각적 예시나 게임 화면 해석이 필요한 상황에서 텍스트 설명을 보완하도록 구성했습니다.
 

@@ -28,7 +28,7 @@ const formattedDate = new Date(date).toLocaleDateString('en-US', { year: 'numeri
     <div class="resume-main portfolio-main">
 
     <div class="flex items-center justify-between gap-4 mb-6">
-      <a href="/projects/" class="inline-flex items-center gap-1 text-sm text-slate-500 hover:text-blue-600 transition-colors">
+      <a href="/projects/" class="inline-flex items-center gap-1 text-sm text-slate-500 hover:text-accent-ink transition-colors">
         ← <span class="lang-en">Back to Projects</span><span class="lang-ko">프로젝트 목록으로</span>
       </a>
       <LangToggle />
@@ -36,7 +36,7 @@ const formattedDate = new Date(date).toLocaleDateString('en-US', { year: 'numeri
 
     <header class="portfolio-heading mb-6">
       <div class="flex items-center gap-2 mb-3">
-        <span class="portfolio-tag portfolio-tag-detail inline-block px-3 py-1.5 rounded-full bg-blue-100 text-blue-600 font-bold uppercase tracking-wide"><ProjectLabel label={badge} /></span>
+        <span class="portfolio-tag portfolio-tag-detail inline-block px-3 py-1.5 rounded-full bg-accent-light text-accent-ink font-bold uppercase tracking-wide"><ProjectLabel label={badge} /></span>
         <span class="text-xs text-slate-400">
           {periodEn && periodKo ? (
             <>
@@ -69,7 +69,7 @@ const formattedDate = new Date(date).toLocaleDateString('en-US', { year: 'numeri
       </div>
     )}
 
-    <article class="portfolio-content prose prose-slate max-w-none text-justify break-keep prose-headings:font-bold prose-headings:tracking-tight prose-h2:text-xl prose-h2:mt-14 prose-h2:mb-4 prose-h3:text-lg prose-h3:mt-10 prose-h3:mb-3 prose-p:leading-relaxed prose-p:text-slate-600 prose-strong:text-slate-800 prose-img:rounded-xl prose-hr:my-8 prose-a:text-blue-600">
+    <article class="portfolio-content prose prose-slate max-w-none text-justify break-keep prose-headings:font-bold prose-headings:tracking-tight prose-h2:text-xl prose-h2:mt-14 prose-h2:mb-4 prose-h3:text-lg prose-h3:mt-10 prose-h3:mb-3 prose-p:leading-relaxed prose-p:text-slate-600 prose-strong:text-slate-800 prose-img:rounded-xl prose-hr:my-8 prose-a:text-accent-ink">
       <Content />
     </article>
 
